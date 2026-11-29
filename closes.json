@@ -10832,6 +10832,20 @@
           "url_spa": null,
           "published_at_et": null,
           "added_at_kst": "2026-11-28 07:11:49 KST"
+        },
+        {
+          "text_kor": "비스타 에너지 ADR은 11월 27일 정규장 종가 51.75달러 이후 시간외에서 54.54달러(+5.40%)까지 올랐다.",
+          "text_eng": "Vista Energy's ADR rose to $54.54 (+5.40%) in after-hours trading on Nov 27, after closing at $51.75 in the regular session.",
+          "text_jpn": "ビスタ・エナジーADRは11月27日の通常取引終値51.75ドルの後、時間外取引で54.54ドル(+5.40%)まで上昇した。",
+          "text_spa": "El ADR de Vista Energy subió a 54,54 dólares (+5,40%) en la sesión extendida del 27 de noviembre, tras cerrar en 51,75 dólares en la sesión regular.",
+          "source": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/VIST/history/",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-11-27 16:34:36 EST",
+          "added_at_kst": "2026-11-30 08:14:05 KST"
         }
       ]
     },
@@ -19664,6 +19678,20 @@
       "close_time_et": null,
       "currency": "USD",
       "news": [
+        {
+          "text_kor": "미국 '전략 비트코인 비축' 법안이 하원 본회의 상정을 기다리고 있으며, 비축분은 20년간 매각이 금지된다.",
+          "text_eng": "A US 'Strategic Bitcoin Reserve' bill awaits a House floor vote, and the reserve would be barred from sale for 20 years.",
+          "text_jpn": "米国の「戦略的ビットコイン準備」法案が下院本会議への上程待ちで、準備金は20年間売却が禁止される。",
+          "text_spa": "Un proyecto de ley de 'Reserva Estratégica de Bitcoin' de EE. UU. espera votación en el pleno de la Cámara y prohibiría vender la reserva durante 20 años.",
+          "source": "디지털투데이",
+          "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719029",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-11-29 06:28:54 EST",
+          "added_at_kst": "2026-11-30 08:14:06 KST"
+        },
         {
           "text_kor": "비트코인이 29일 오후 5시 24분 기준 5만8783달러로 1시간 새 1.31% 하락했고, 주요 거래소에서 롱 포지션 1459만달러가 청산됐다.",
           "text_eng": "Bitcoin fell 1.31% in an hour to about $58,783 on Nov. 29, with roughly $14.59 million of long positions liquidated across major exchanges.",
