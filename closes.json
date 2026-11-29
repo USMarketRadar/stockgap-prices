@@ -1,7 +1,7 @@
 {
   "close_date": "2026-11-27",
   "source": "stock_gap_finance_v7_quote.regularMarketPrice",
-  "fetched_at_kst": "2026-11-28T14:05:57.816991+09:00",
+  "fetched_at_kst": "2026-11-28T16:10:21.478298+09:00",
   "quotes": {
     "CVCO": {
       "close": 710.08,
@@ -91,7 +91,22 @@
       "close": 13.45,
       "close_time_et": "2026-11-27 09:30:01 EST",
       "currency": "USD",
-      "news": []
+      "news": [
+        {
+          "text_kor": "리버티 글로벌 B주는 11월 24일 회사 뉴스 없이 6.2% 하락했음.",
+          "text_eng": "Liberty Global Class B fell 6.2% on Nov. 24 without company news.",
+          "text_jpn": "リバティ・グローバルB株は11月24日、企業ニュースなしに6.2%下落した。",
+          "text_spa": "Las acciones Clase B de Liberty Global cayeron un 6,2% el 24 de nov. sin noticias de la empresa.",
+          "source": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/liberty-global-lbtyb-stock-down-173102557.html",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-11-24 12:31:02 EST",
+          "added_at_kst": "2026-11-28 16:11:21 KST"
+        }
+      ]
     },
     "FCBC": {
       "close": 44.32,
@@ -3976,7 +3991,22 @@
       "close": 51.158,
       "close_time_et": "2026-11-19 10:49:26 EST",
       "currency": "USD",
-      "news": []
+      "news": [
+        {
+          "text_kor": "11월 24일 하락은 거래가 드문 B주가 A주 하락을 뒤늦게 따라간 것으로, 회사 고유 재료는 없었음.",
+          "text_eng": "Nov. 24 sell-off: thinly traded Class B shares caught up with the Class A decline, with no company-specific news.",
+          "text_jpn": "11月24日の下落は、取引の薄いB株がA株の下落に遅れて追随したもので、企業固有の材料はなかった。",
+          "text_spa": "La caída del 24 de nov. fue las acciones Clase B, poco negociadas, alcanzando la baja de la Clase A, sin noticias específicas de la empresa.",
+          "source": "Tickeron",
+          "url": "https://tickeron.com/blogs/why-is-john-wiley-sons-inc-wlyb-stock-down-9-32-today-45956/",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-11-24 11:20:24 EST",
+          "added_at_kst": "2026-11-28 16:11:21 KST"
+        }
+      ]
     },
     "SSMR": {
       "close": 12.24,
@@ -13841,22 +13871,7 @@
       "close": 48.85,
       "close_time_et": "2026-11-27 13:00:00 EST",
       "currency": "USD",
-      "news": [
-        {
-          "text_kor": "나스닥이 5.28% 폭락하고 나스닥100이 5.61% 내리면서 TQQQ도 큰 폭으로 하락했다.",
-          "text_eng": "The Nasdaq Composite fell 5.28% and the Nasdaq 100 fell 5.61%, driving TQQQ sharply lower.",
-          "text_jpn": null,
-          "text_spa": null,
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261121009252072",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-20 17:22:00 EST",
-          "added_at_kst": "2026-11-21 23:13:45 KST"
-        }
-      ]
+      "news": []
     },
     "MIDD": {
       "close": 136.21,
@@ -14018,22 +14033,7 @@
       "close": 1.88,
       "close_time_et": "2026-11-27 13:00:01 EST",
       "currency": "USD",
-      "news": [
-        {
-          "text_kor": "FDA가 뒤쉔 근이영양증 치료제 deramiocel을 임상 데이터 문제를 이유로 두 번째로 거부해 시간외 주가가 약 80% 급락했다.",
-          "text_eng": "The FDA rejected its Duchenne muscular dystrophy drug deramiocel a second time, citing clinical trial data-integrity problems; shares fell about 80% after hours.",
-          "text_jpn": null,
-          "text_spa": null,
-          "source": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-20/capricor-gets-second-fda-rejection-for-muscular-dystrophy-drug",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": null,
-          "added_at_kst": "2026-11-21 18:07:57 KST"
-        }
-      ]
+      "news": []
     },
     "MELI": {
       "close": 1532.92,
@@ -16420,20 +16420,6 @@
           "added_at_kst": "2026-11-23 09:10:45 KST"
         },
         {
-          "text_kor": "엔비디아 SEC 회계 조사 보도와 AI 투자 우려로 반도체주가 급락하며 SOXL이 20일 약 32% 하락했다.",
-          "text_eng": "Chip stocks plunged on reports of an SEC accounting probe of Nvidia and AI-spending worries, sending SOXL down about 32% on Nov 20.",
-          "text_jpn": null,
-          "text_spa": null,
-          "source": "Investing.com",
-          "url": "https://kr.investing.com/news/stock-market-news/article-93CH-2185361",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": null,
-          "added_at_kst": "2026-11-21 23:13:45 KST"
-        },
-        {
           "text_kor": "SOXL이 11월 20일 하루 32% 폭락해 지난 6월 고점 대비 약 90% 하락했다. 나스닥은 주간 10% 급락했다.",
           "text_eng": "SOXL plunged 32% on Nov 20, about 90% below its June peak, as the Nasdaq fell 10% on the week.",
           "text_jpn": null,
@@ -16446,34 +16432,6 @@
           "url_spa": null,
           "published_at_et": "2026-11-20 20:44:53 EST",
           "added_at_kst": "2026-11-24 01:12:25 KST"
-        },
-        {
-          "text_kor": "11월 20일 뉴욕증시에서 반도체 ETF가 10% 넘게 급락하는 가운데 SOXL은 31.83% 폭락했다. 토큰은 정규장 종가 30.88달러보다 8.06% 높다.",
-          "text_eng": "On Nov 20 semiconductor ETFs fell more than 10% on Wall Street and SOXL crashed 31.83%. The token is 8.06% above the $30.88 regular close.",
-          "text_jpn": null,
-          "text_spa": null,
-          "source": "핀포인트뉴스",
-          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=506530",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-20 17:52:00 EST",
-          "added_at_kst": "2026-11-21 17:11:54 KST"
-        },
-        {
-          "text_kor": "11월 20일 AI·반도체 급락으로 SOXL이 하루 32% 하락한 30.92달러에 마감했다. 토큰은 정규장 종가보다 8.06% 높다.",
-          "text_eng": "SOXL fell 32% on Nov. 20 to close at $30.92 amid the AI/chip rout. The token is 8.06% above the regular close.",
-          "text_jpn": null,
-          "text_spa": null,
-          "source": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/11/20/soxl-crashes-32-in-its-third-worst-day-ever-and-is-down-90-from-its-june-record-the-chip-index-it-tracks-is-down-43/",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-20 17:03:00 EST",
-          "added_at_kst": "2026-11-21 21:09:18 KST"
         }
       ]
     },
@@ -18466,22 +18424,7 @@
       "close": 239.49,
       "close_time_et": "2026-11-27 13:00:00 EST",
       "currency": "USD",
-      "news": [
-        {
-          "text_kor": "크라우드스트라이크가 인수를 협의 중이라는 보도에 시간외 주가가 급등했다.",
-          "text_eng": "Shares jumped after hours on a report that CrowdStrike is in talks to acquire the company.",
-          "text_jpn": null,
-          "text_spa": null,
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/20/zscaler-crowdstrike-deal.html",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-20 16:11:32 EST",
-          "added_at_kst": "2026-11-21 18:07:57 KST"
-        }
-      ]
+      "news": []
     },
     "KBR": {
       "close": 34.59,
@@ -19932,6 +19875,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "11월 28일 비트코인은 약 59,915달러로 24시간 기준 2.19% 하락하며 6만 달러 아래에 머물렀음.",
+          "text_eng": "Bitcoin traded near $59,915 on Nov. 28, down 2.19% in 24 hours and below $60,000.",
+          "text_jpn": "11月28日、ビットコインは24時間で2.19%下落し、約59,915ドルで6万ドルを割り込んでいる。",
+          "text_spa": "El 28 de nov. Bitcoin cotizaba cerca de 59.915 dólares, con una baja del 2,19% en 24 horas, por debajo de 60.000.",
+          "source": "토큰포스트",
+          "url": "https://www.tokenpost.kr/news/briefing/445724",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-11-27 22:02:00 EST",
+          "added_at_kst": "2026-11-28 16:11:22 KST"
+        },
+        {
           "text_kor": "28일 오전 9시 비트코인은 5만9902달러로 24시간 전보다 1.0% 하락했고, 미국 현물 ETF는 25일까지 7거래일 연속 순유출을 기록했다.",
           "text_eng": "Bitcoin fell 1.0% over 24 hours to $59,902 at 9 a.m. KST on Nov. 28, while US spot Bitcoin ETFs logged a seventh straight session of net outflows through Nov. 25.",
           "text_jpn": "11月28日午前9時(韓国時間)のビットコインは24時間前比1.0%安の5万9902ドルとなり、米国の現物ETFは25日まで7営業日連続の純流出となった。",
@@ -19972,6 +19929,20 @@
           "url_spa": null,
           "published_at_et": "2026-11-27 10:04:00 EST",
           "added_at_kst": "2026-11-28 04:07:48 KST"
+        },
+        {
+          "text_kor": "블랙프라이데이 증시는 반등했지만 비트코인은 엇갈렸고, 현물 ETF는 11월 약 53.9억 달러 순유출을 기록했음.",
+          "text_eng": "Stocks rebounded on Black Friday while Bitcoin diverged; spot ETFs logged about $5.39B of net outflows in November.",
+          "text_jpn": "ブラックフライデーに株式は反発したがビットコインは逆行し、11月の現物ETFは約53.9億ドルの純流出となった。",
+          "text_spa": "Las bolsas rebotaron en el Black Friday pero Bitcoin se desacopló; los ETF spot registraron salidas netas de unos 5.390 millones de dólares en noviembre.",
+          "source": "큐비랩",
+          "url": "https://qblab.kr/posts/261128-black-friday-decouple-etf-outflow/",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-11-27 10:00:00 EST",
+          "added_at_kst": "2026-11-28 16:11:22 KST"
         },
         {
           "text_kor": "비트코인이 27일 오후 11시 40분 기준 6만294달러로 한 시간 새 1.85% 하락했습니다. 같은 시간 롱 포지션 청산액은 1,902만 달러로 숏(25만 달러)을 크게 웃돌았습니다.",
@@ -20828,20 +20799,6 @@
           "added_at_kst": "2026-11-23 02:13:47 KST"
         },
         {
-          "text_kor": "비트코인이 장중 5만5000달러대(2024년 9월 이후 최저)까지 떨어진 뒤 저점 대비 9% 넘게 반등해 6만달러선을 회복했다. 최근 24시간 동안 약 18억달러의 레버리지 포지션이 청산됐으며, 미국 증시가 다시 열리는 23일이 반등 지속 여부의 분기점으로 거론됐다.",
-          "text_eng": "Bitcoin recovered the $60,000 level after falling as low as the mid-$55,000s, its weakest since September 2024, bouncing more than 9% off the low. About $1.8 billion in leveraged positions was liquidated over 24 hours, and Monday's U.S. stock open is seen as the next test for whether the rebound holds.",
-          "text_jpn": null,
-          "text_spa": null,
-          "source": "블록미디어",
-          "url": "https://www.blockmedia.co.kr/archives/1169043",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-21 14:12:53 EST",
-          "added_at_kst": "2026-11-22 05:05:45 KST"
-        },
-        {
           "text_kor": "비트코인이 2년 만의 최저점(약 5만5천 달러)에서 9% 반등해 6만 달러를 회복했으며, 24시간 동안 약 18억 달러 규모의 레버리지 포지션이 청산됐다.",
           "text_eng": "Bitcoin rebounded about 9% from a two-year low near $55,000 to reclaim $60,000, with roughly $1.8 billion of leveraged positions liquidated over 24 hours.",
           "text_jpn": null,
@@ -20854,34 +20811,6 @@
           "url_spa": null,
           "published_at_et": "2026-11-21 12:52:00 EST",
           "added_at_kst": "2026-11-23 12:10:06 KST"
-        },
-        {
-          "text_kor": "비트코인이 6만달러 아래로 내려가 JP모건이 추정한 채굴 생산비 8만6000달러와의 격차가 2만6000달러를 넘어섰다. JP모건은 고비용 채굴업체가 운영 자금이나 AI 사업 전환을 위해 보유 비트코인을 매도할 수 있다고 봤고, ETF 유출의 상당 부분은 개인 투자자가 이끌었을 가능성이 크다고 분석했다.",
-          "text_eng": "Bitcoin slipped below $60,000, widening the gap with JPMorgan's estimated $86,000 production cost to more than $26,000. JPMorgan said higher-cost miners may sell holdings to raise cash or fund a shift into AI, and that retail investors likely drove most of the crypto ETF outflows.",
-          "text_jpn": null,
-          "text_spa": null,
-          "source": "토큰포스트",
-          "url": "https://www.tokenpost.kr/news/breaking/441933",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-20 19:40:44 EST",
-          "added_at_kst": "2026-11-22 05:05:45 KST"
-        },
-        {
-          "text_kor": "비트코인이 20일(현지시간) 4개월 만에 6만달러선 아래로 내려가 장중 5만8678달러까지 떨어졌고, 7주 연속 하락으로 2022년 이후 최장 약세를 기록했다. 전날 현물 ETF에서 5억8200만달러가 순유출됐으며, 연준 금리 인상 우려와 앤트로픽 IPO에 따른 자금 이탈이 배경으로 거론됐다.",
-          "text_eng": "Bitcoin fell below $60,000 for the first time in four months on Nov. 20, dropping as low as $58,678.48 and extending its losing streak to seven weeks, the longest since 2022. Spot bitcoin ETFs saw $582 million in net outflows the previous day, with Fed rate-hike concerns and the Anthropic IPO cited as factors.",
-          "text_jpn": null,
-          "text_spa": null,
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261121005500091",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-20 14:00:32 EST",
-          "added_at_kst": "2026-11-22 05:05:45 KST"
         }
       ]
     }
