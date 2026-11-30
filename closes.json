@@ -16112,6 +16112,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "11월 30일 AI 반등 속에 반도체주가 강세를 보이며 SOXL이 8.18% 상승한 39.56달러에 마감했습니다. 마이크론은 6.73% 올랐습니다.",
+          "text_eng": "SOXL closed up 8.18% at $39.56 on Nov. 30 as chip stocks led an AI rebound; Micron gained 6.73%.",
+          "text_jpn": "11月30日、AI反発で半導体株が上昇し、SOXLは8.18%高の39.56ドルで終えました。マイクロンは6.73%上昇しました。",
+          "text_spa": "SOXL cerró el 30 de noviembre con un alza del 8,18% hasta 39,56 dólares, con los chips liderando el rebote de la IA; Micron subió un 6,73%.",
+          "source": "Schwab Network",
+          "url": "https://schwabnetwork.com/articles/closing-bell-ai-rebound-lifts-tech-to-close-volatile-november",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": null,
+          "added_at_kst": "2026-12-01 08:15:02 KST"
+        },
+        {
           "text_kor": "11월 27일 미국 증시에서 저가 매수세로 마이크론이 7.6% 오르는 등 필라델피아 반도체지수가 4.69% 반등했다.",
           "text_eng": "On Nov 27, dip buying lifted Micron 7.6% and the Philadelphia Semiconductor Index rebounded 4.69%.",
           "text_jpn": "11月27日の米国株式市場では押し目買いでマイクロンが7.6%上昇し、フィラデルフィア半導体指数が4.69%反発した。",
@@ -19617,6 +19631,20 @@
           "url_spa": null,
           "published_at_et": "2026-11-30 02:13:00 EST",
           "added_at_kst": "2026-11-30 20:22:18 KST"
+        },
+        {
+          "text_kor": "11월 30일 코스피가 6.21% 급등하며 3배 레버리지 한국 ETF KORU가 약 18.5% 올랐습니다. 증시안정기금 확대 기대가 상승을 이끌었습니다.",
+          "text_eng": "KORU, the 3x leveraged Korea ETF, climbed about 18.5% on Nov. 30 as the KOSPI jumped 6.21% on hopes of an expanded stock-market stabilization fund.",
+          "text_jpn": "11月30日、KOSPIが6.21%急騰し、3倍レバレッジの韓国ETF「KORU」は約18.5%上昇しました。株式市場安定化基金の拡大期待が背景です。",
+          "text_spa": "El 30 de noviembre, KORU, el ETF apalancado 3x de Corea, subió cerca de un 18,5% tras el alza del 6,21% del KOSPI por expectativas de ampliar el fondo de estabilización bursátil.",
+          "source": "The Korea Herald",
+          "url": "https://www.koreaherald.com/article/10954181",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-11-30 01:22:51 EST",
+          "added_at_kst": "2026-12-01 08:15:02 KST"
         }
       ]
     },
