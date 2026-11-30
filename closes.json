@@ -2339,6 +2339,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "샌디스크가 미국 증시 장 초반 10% 넘게 올랐고 SK하이닉스도 7% 웃돌며 메모리 반도체 반등에 동참했습니다.",
+          "text_eng": "Sandisk jumped over 10% early in the US session as SK Hynix gained more than 7%, extending the memory-chip rebound.",
+          "text_jpn": "サンディスクは米国株の序盤で10%超上昇し、SKハイニックスも7%超上昇するなど、メモリー半導体の反発が続きました。",
+          "text_spa": "Sandisk subió más de un 10% al inicio de la sesión en EE. UU. y SK Hynix avanzó más de un 7%, ampliando el rebote de los chips de memoria.",
+          "source": "토큰포스트",
+          "url": "https://www.tokenpost.kr/news/breaking/446655",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": null,
+          "added_at_kst": "2026-12-01 04:19:39 KST"
+        },
+        {
           "text_kor": "샌디스크는 11월 27일 15.96% 급등한 85.36달러로 마감했으며, 키옥시아·엔비디아의 플래시 AI 메모리 테스트가 투자심리를 자극했다.",
           "text_eng": "SanDisk surged 15.96% to $85.36 on Nov 27 as the Kioxia/Nvidia flash-as-AI-memory test lifted sentiment.",
           "text_jpn": "サンディスクは11月27日に15.96%急騰し85.36ドルで引け、キオクシアとエヌビディアのフラッシュAIメモリ試験が投資家心理を押し上げた。",
@@ -16112,6 +16126,20 @@
           "added_at_kst": "2026-11-30 14:20:52 KST"
         },
         {
+          "text_kor": "AI 반등 기대 속에 서학개미가 최근 급락 구간에서 반도체 3배 ETF(SOXL)를 약 6.93억 달러 순매수했습니다.",
+          "text_eng": "Korean retail investors net bought about $693M of the 3x semiconductor ETF (SOXL) during the recent plunge, betting on an AI rebound.",
+          "text_jpn": "韓国の個人投資家は、AI反発に賭けて、最近の急落局面で半導体3倍ETF(SOXL)を約6.93億ドル買い越しました。",
+          "text_spa": "Los inversores minoristas coreanos compraron en neto unos 693 millones de dólares del ETF de semiconductores 3x (SOXL) durante la reciente caída, apostando por un rebote de la IA.",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/index.php/world/2026/11/30/2026112918032692571",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-11-29 20:43:16 EST",
+          "added_at_kst": "2026-12-01 04:19:39 KST"
+        },
+        {
           "text_kor": "키옥시아가 엔비디아와 SSD 기반 GPU 메모리 확장 실증을 발표하며 최대 14% 급등해 반도체주가 반등했고, 3배 레버리지 SOXL 토큰도 상승했습니다.",
           "text_eng": "Kioxia jumped as much as 14% after announcing an Nvidia SSD-based GPU memory expansion proof of concept, lifting chip stocks and the 3x-leveraged SOXL token.",
           "text_jpn": "キオクシアがNVIDIAとのSSD活用によるGPUメモリ拡張の実証開始を発表して一時14%急騰し、半導体株が反発しました。",
@@ -19749,6 +19777,20 @@
       "close_time_et": null,
       "currency": "USD",
       "news": [
+        {
+          "text_kor": "비트코인이 11월 약 23% 하락해 2022년 6월 이후 최악의 월간 마감이 예상되며, 미국 현물 ETF는 11월 57억 8천만 달러 순유출을 기록했습니다. Deribit에서는 풋옵션 거래량이 콜의 거의 두 배입니다.",
+          "text_eng": "Bitcoin is set for its worst month since June 2022, down about 23% in November, with US spot ETFs seeing $5.78B of outflows. Put volume on Deribit was nearly double calls.",
+          "text_jpn": "ビットコインは11月に約23%下落し、2022年6月以来最悪の月間パフォーマンスとなる見通しです。米国の現物ETFは57.8億ドルの純流出で、Deribitではプット取引量がコールのほぼ2倍でした。",
+          "text_spa": "Bitcoin cerraría noviembre con una caída de cerca del 23%, su peor mes desde junio de 2022, con salidas de 5.780 millones de dólares de los ETF spot de EE. UU. El volumen de opciones put en Deribit fue casi el doble que el de calls.",
+          "source": "코인데스크코리아",
+          "url": "https://www.coindesk.com/ko/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-11-30 06:30:00 EST",
+          "added_at_kst": "2026-12-01 04:19:39 KST"
+        },
         {
           "text_kor": "비트코인이 AI주 반등에도 6만달러선을 재이탈해 5만9천달러대에서 거래됐다. 미국 현물 ETF는 8거래일 연속 순유출, 11월 누적 약 57.8억달러가 빠졌다.",
           "text_eng": "Bitcoin slipped back below $60,000 (~$59,570) despite an AI-stock rebound; US spot Bitcoin ETFs saw an 8th straight day of outflows, about $5.78B in November.",
