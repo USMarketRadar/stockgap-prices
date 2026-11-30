@@ -19589,7 +19589,22 @@
       "close": 6.01,
       "close_time_et": "2026-11-27 13:00:00 EST",
       "currency": "USD",
-      "news": []
+      "news": [
+        {
+          "text_kor": "30일 코스피가 6.21% 급등한 5221.17에 마감했고, SK하이닉스 단일종목 레버리지 ETF는 하루 만에 약 20% 올랐다. 반도체 강세로 국내 레버리지 ETF 수익률이 급등했다.",
+          "text_eng": "KOSPI surged 6.21% to close at 5,221.17 on Nov. 30, and SK hynix single-stock leveraged ETFs jumped about 20% in a day, led by chip strength.",
+          "text_jpn": "11月30日、KOSPIは6.21%急騰して5,221.17で引け、SKハイニックス単一銘柄レバレッジETFは1日で約20%上昇した。半導体株の強さが牽引した。",
+          "text_spa": "El 30 de noviembre el KOSPI se disparó un 6,21% hasta 5.221,17 y los ETF apalancados de SK hynix subieron cerca de un 20% en un día, impulsados por los chips.",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261130001094",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-11-30 02:13:00 EST",
+          "added_at_kst": "2026-11-30 20:22:18 KST"
+        }
+      ]
     },
     "VKTX": {
       "close": 31.41,
@@ -19734,6 +19749,20 @@
       "close_time_et": null,
       "currency": "USD",
       "news": [
+        {
+          "text_kor": "비트코인이 AI주 반등에도 6만달러선을 재이탈해 5만9천달러대에서 거래됐다. 미국 현물 ETF는 8거래일 연속 순유출, 11월 누적 약 57.8억달러가 빠졌다.",
+          "text_eng": "Bitcoin slipped back below $60,000 (~$59,570) despite an AI-stock rebound; US spot Bitcoin ETFs saw an 8th straight day of outflows, about $5.78B in November.",
+          "text_jpn": "ビットコインはAI株の反発にもかかわらず6万ドルを再び割り込み、5万9千ドル台で推移。米国の現物ETFは8営業日連続の純流出で、11月累計は約57.8億ドル。",
+          "text_spa": "Bitcoin volvió a caer por debajo de 60.000 dólares pese al rebote de las acciones de IA; los ETF spot de EE. UU. suman ocho jornadas de salidas y unos 5.780 millones en noviembre.",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261130001331",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-11-30 05:41:00 EST",
+          "added_at_kst": "2026-11-30 20:22:18 KST"
+        },
         {
           "text_kor": "비트코인이 30일 오전 5만8000달러까지 밀렸다가 6만달러선을 회복했다. 미국 현물 ETF는 8거래일 연속 순유출로 11월 월간 최대 유출을 기록했고 공포·탐욕지수는 10(극도의 공포)이다.",
           "text_eng": "Bitcoin dipped to $58,000 on Nov. 30 before recovering above $60,000. US spot ETFs saw an 8th straight session of outflows, a record monthly exit for November, and the Fear & Greed index sits at 10 (extreme fear).",
