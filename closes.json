@@ -19735,6 +19735,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "비트코인이 30일 오전 5만8000달러까지 밀렸다가 6만달러선을 회복했다. 미국 현물 ETF는 8거래일 연속 순유출로 11월 월간 최대 유출을 기록했고 공포·탐욕지수는 10(극도의 공포)이다.",
+          "text_eng": "Bitcoin dipped to $58,000 on Nov. 30 before recovering above $60,000. US spot ETFs saw an 8th straight session of outflows, a record monthly exit for November, and the Fear & Greed index sits at 10 (extreme fear).",
+          "text_jpn": "ビットコインは11月30日午前に5万8000ドルまで下落した後、6万ドル台を回復した。米国現物ETFは8営業日連続の純流出で、11月として月間過去最大の流出となり、恐怖・強欲指数は10（極度の恐怖）。",
+          "text_spa": "Bitcoin cayó a 58.000 dólares el 30 de noviembre antes de recuperar los 60.000. Los ETF spot de EE. UU. acumulan 8 sesiones seguidas de salidas, un récord mensual, y el índice de miedo y codicia marca 10 (miedo extremo).",
+          "source": "아시아투데이",
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261130010011657",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-11-30 01:36:00 EST",
+          "added_at_kst": "2026-11-30 18:14:36 KST"
+        },
+        {
           "text_kor": "손실 상태인 비트코인이 1110만 개에 달해 바닥에 근접했다는 전망이 나왔다.",
           "text_eng": "About 11.1 million Bitcoin are held at a loss, which some analysts read as a sign the market is nearing a bottom.",
           "text_jpn": "含み損の状態にあるビットコインが1,110万BTCに達し、底に近いとの見方が出ている。",
