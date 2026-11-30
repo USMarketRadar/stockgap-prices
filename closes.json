@@ -2353,6 +2353,20 @@
           "added_at_kst": "2026-11-30 10:18:06 KST"
         },
         {
+          "text_kor": "샌디스크가 11월 27일 16% 급등하는 등 메모리주가 '이익절벽' 우려 속에서도 주간 반등했다.",
+          "text_eng": "Sandisk jumped 16% on Nov 27 as memory stocks rebounded for the week despite 'profit cliff' worries.",
+          "text_jpn": "サンディスクは11月27日に16%急騰し、メモリー株は「利益の崖」への懸念の中でも週間で反発した。",
+          "text_spa": "Sandisk se disparó un 16% el 27 de noviembre y las acciones de memoria rebotaron en la semana pese a los temores de un 'precipicio de beneficios'.",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261128008900009",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-11-27 16:42:01 EST",
+          "added_at_kst": "2026-11-30 14:20:52 KST"
+        },
+        {
           "text_kor": "샌디스크가 블랙프라이데이 단축장 초반 6.2% 급등했다. RSI 약 27의 과매도와 PER 약 4.7배의 낮은 밸류에이션, 키옥시아의 엔비디아 연계 SSD 검증 소식이 반등 배경으로 꼽혔다.",
           "text_eng": "Sandisk jumped 6.2% early in the Black Friday shortened session, helped by an RSI near 27 (oversold), a trailing P/E of about 4.7x and Kioxia's Nvidia-linked SSD proof of concept.",
           "text_jpn": "サンディスク株はブラックフライデーの短縮取引序盤に6.2%急伸した。RSI約27の売られ過ぎ、PER約4.7倍の割安感、キオクシアのエヌビディア連携SSD検証が背景とされた。",
@@ -16084,6 +16098,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "11월 27일 미국 증시에서 저가 매수세로 마이크론이 7.6% 오르는 등 필라델피아 반도체지수가 4.69% 반등했다.",
+          "text_eng": "On Nov 27, dip buying lifted Micron 7.6% and the Philadelphia Semiconductor Index rebounded 4.69%.",
+          "text_jpn": "11月27日の米国株式市場では押し目買いでマイクロンが7.6%上昇し、フィラデルフィア半導体指数が4.69%反発した。",
+          "text_spa": "El 27 de noviembre, las compras tras la caída impulsaron a Micron un 7,6% y el índice de semiconductores de Filadelfia rebotó un 4,69%.",
+          "source": "비즈워치",
+          "url": "https://news.bizwatch.co.kr/article/market/2026/11/30/0012",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-11-29 20:51:00 EST",
+          "added_at_kst": "2026-11-30 14:20:52 KST"
+        },
+        {
           "text_kor": "키옥시아가 엔비디아와 SSD 기반 GPU 메모리 확장 실증을 발표하며 최대 14% 급등해 반도체주가 반등했고, 3배 레버리지 SOXL 토큰도 상승했습니다.",
           "text_eng": "Kioxia jumped as much as 14% after announcing an Nvidia SSD-based GPU memory expansion proof of concept, lifting chip stocks and the 3x-leveraged SOXL token.",
           "text_jpn": "キオクシアがNVIDIAとのSSD活用によるGPUメモリ拡張の実証開始を発表して一時14%急騰し、半導体株が反発しました。",
@@ -19706,6 +19734,20 @@
       "close_time_et": null,
       "currency": "USD",
       "news": [
+        {
+          "text_kor": "손실 상태인 비트코인이 1110만 개에 달해 바닥에 근접했다는 전망이 나왔다.",
+          "text_eng": "About 11.1 million Bitcoin are held at a loss, which some analysts read as a sign the market is nearing a bottom.",
+          "text_jpn": "含み損の状態にあるビットコインが1,110万BTCに達し、底に近いとの見方が出ている。",
+          "text_spa": "Unos 11,1 millones de bitcoins están en pérdidas, lo que algunos analistas interpretan como señal de que el mercado se acerca a un piso.",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202611301015512380",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-11-29 20:15:38 EST",
+          "added_at_kst": "2026-11-30 14:20:53 KST"
+        },
         {
           "text_kor": "미국 '전략 비트코인 비축' 법안이 하원 본회의 상정을 기다리고 있으며, 비축분은 20년간 매각이 금지된다.",
           "text_eng": "A US 'Strategic Bitcoin Reserve' bill awaits a House floor vote, and the reserve would be barred from sale for 20 years.",
