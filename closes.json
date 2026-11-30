@@ -2257,6 +2257,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "CLSA가 테슬라와 스페이스X의 합병 기대감을 반영해 목표주가를 400달러에서 520달러로 올렸고, 테슬라는 4~5% 상승했습니다.",
+          "text_eng": "CLSA raised its Tesla price target from $400 to $520 on expectations of a merger with SpaceX, and the stock rose about 4–5%.",
+          "text_jpn": "CLSAはスペースXとの合併期待を反映してテスラの目標株価を400ドルから520ドルに引き上げ、株価は4~5%上昇しました。",
+          "text_spa": "CLSA elevó el precio objetivo de Tesla de 400 a 520 dólares ante las expectativas de fusión con SpaceX, y la acción subió entre un 4% y un 5%.",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202611300248i",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-11-30 09:05:00 EST",
+          "added_at_kst": "2026-12-01 06:12:51 KST"
+        },
+        {
           "text_kor": "테슬라가 독일 연방카르텔청에 제출한 기업결합 신고서를 통해 독일 정밀가공장비업체 EMAG 인수를 추진하는 사실이 공개되며 주가가 장중 5% 안팎 올랐습니다. EMAG는 옵티머스 로봇 구동장치 생산에 쓰이는 기어 절삭 장비를 만듭니다.",
           "text_eng": "Tesla shares rose about 5% intraday after a filing with Germany's Federal Cartel Office revealed its bid to acquire precision-machining maker EMAG, whose gear-cutting equipment is used in humanoid robot actuators like those for Optimus.",
           "text_jpn": "テスラはドイツ連邦カルテル庁への企業結合届出で、精密加工装置メーカーEMAGの買収を進めていることが明らかになり、株価が日中5%前後上昇した。EMAGはオプティマス向けなどヒューマノイドロボットの駆動装置に使うギア切削装置を手がける。",
@@ -19777,6 +19791,20 @@
       "close_time_et": null,
       "currency": "USD",
       "news": [
+        {
+          "text_kor": "12월 1일 오전 5시 기준 비트코인은 58,106달러로 전일 대비 3.86% 하락했고, 이더리움은 1,622달러를 기록했습니다.",
+          "text_eng": "As of 5 AM KST on Dec 1, Bitcoin fell 3.86% to $58,106 while Ethereum traded at $1,622.",
+          "text_jpn": "12月1日午前5時時点で、ビットコインは前日比3.86%安の58,106ドル、イーサリアムは1,622ドルでした。",
+          "text_spa": "A las 5:00 (KST) del 1 de diciembre, Bitcoin cayó un 3,86% hasta 58.106 dólares y Ethereum cotizaba a 1.622 dólares.",
+          "source": "토큰포스트",
+          "url": "https://www.tokenpost.kr/news/briefing/446770",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": null,
+          "added_at_kst": "2026-12-01 06:12:51 KST"
+        },
         {
           "text_kor": "비트코인이 11월 약 23% 하락해 2022년 6월 이후 최악의 월간 마감이 예상되며, 미국 현물 ETF는 11월 57억 8천만 달러 순유출을 기록했습니다. Deribit에서는 풋옵션 거래량이 콜의 거의 두 배입니다.",
           "text_eng": "Bitcoin is set for its worst month since June 2022, down about 23% in November, with US spot ETFs seeing $5.78B of outflows. Put volume on Deribit was nearly double calls.",
