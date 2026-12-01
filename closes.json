@@ -1,7 +1,7 @@
 {
   "close_date": "2026-11-30",
   "source": "stock_gap_finance_v7_quote.regularMarketPrice",
-  "fetched_at_kst": "2026-12-01T14:19:20.088117+09:00",
+  "fetched_at_kst": "2026-12-01T16:21:59.186191+09:00",
   "quotes": {
     "CVCO": {
       "close": 705.67,
@@ -7520,22 +7520,7 @@
       "close": 170.55,
       "close_time_et": "2026-11-30 16:00:01 EST",
       "currency": "USD",
-      "news": [
-        {
-          "text_kor": "사노피가 주당 175달러, 약 410억 달러 현금으로 인스메드를 인수하기로 해 야간 거래에서 주가가 약 17% 올랐습니다.",
-          "text_eng": "Sanofi agreed to acquire Insmed for $175 per share in cash (about $41B), sending the stock up about 17% overnight.",
-          "text_jpn": null,
-          "text_spa": null,
-          "source": "Source",
-          "url": "https://www.rttnews.com/3717368/sanofi-agrees-to-acquire-insmed-in-41-bln-cash-deal-insmed-stock-up-17-in-overnight.aspx",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-24 01:46:49 EST",
-          "added_at_kst": "2026-11-24 16:09:04 KST"
-        }
-      ]
+      "news": []
     },
     "ENTG": {
       "close": 146.33,
@@ -9222,20 +9207,6 @@
           "url_spa": null,
           "published_at_et": "2026-11-24 07:43:00 EST",
           "added_at_kst": "2026-11-24 22:09:19 KST"
-        },
-        {
-          "text_kor": "4분기 수주가 사상 최대 35억 달러, 수주잔고 89억 달러를 기록했으나 분기 순손실 1억3,780만 달러를 냈고, 시간외에서 약 17% 급등했습니다.",
-          "text_eng": "Record $3.5B Q4 order intake and an $8.9B backlog, but a $137.8M quarterly loss; shares jumped about 17% after hours.",
-          "text_jpn": null,
-          "text_spa": null,
-          "source": "Source",
-          "url": "https://www.benzinga.com/markets/equities/26/11/63568171/fluence-energy-flnc-stock-jumps-over-17-after-hours-whats-going-on",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-24 00:23:00 EST",
-          "added_at_kst": "2026-11-24 16:09:04 KST"
         }
       ]
     },
@@ -16512,22 +16483,7 @@
       "close": 44.65,
       "close_time_et": "2026-11-30 16:03:20 EST",
       "currency": "USD",
-      "news": [
-        {
-          "text_kor": "4분기 매출이 50% 늘어 사상 최대를 기록했지만 메모리 공급난이 2028년 하반기까지 이어질 것이라는 전망과 가이던스 부진으로 시간외에서 7% 하락했습니다.",
-          "text_eng": "Q4 revenue rose 50% to a record, but the CEO said memory supply constraints will last until at least late 2028 and guidance disappointed, sending shares down about 7% after hours.",
-          "text_jpn": null,
-          "text_spa": null,
-          "source": "Source",
-          "url": "https://www.yna.co.kr/view/AKR20261124120300009?section=market-plus%2Fall",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-24 00:28:00 EST",
-          "added_at_kst": "2026-11-24 15:10:32 KST"
-        }
-      ]
+      "news": []
     },
     "CE": {
       "close": 47.45,
@@ -19690,6 +19646,24 @@
       "currency": "USD",
       "news": []
     },
+    "ANTO": {
+      "close": 20.4,
+      "close_time_et": "2026-11-30 16:00:01 EST",
+      "currency": "USD",
+      "news": []
+    },
+    "ANTD": {
+      "close": 9.39,
+      "close_time_et": "2026-11-30 16:00:01 EST",
+      "currency": "USD",
+      "news": []
+    },
+    "ARTY": {
+      "close": 61.09,
+      "close_time_et": "2026-11-30 16:00:00 EST",
+      "currency": "USD",
+      "news": []
+    },
     "BTC": {
       "close": null,
       "close_time_et": null,
@@ -20422,20 +20396,6 @@
           "url_spa": null,
           "published_at_et": "2026-11-24 02:03:00 EST",
           "added_at_kst": "2026-11-24 17:08:16 KST"
-        },
-        {
-          "text_kor": "미국 현물 비트코인 ETF에서 지난주 17억9000만달러가 순유출돼 4주 연속 순유출(누적 43억4000만달러)을 기록했고, IBIT가 유출의 약 76%를 차지했습니다.",
-          "text_eng": "US spot Bitcoin ETFs saw $1.79B of net outflows last week, a fourth straight week of outflows (about $4.34B cumulative), with BlackRock's IBIT accounting for roughly 76%.",
-          "text_jpn": null,
-          "text_spa": null,
-          "source": "디지털투데이",
-          "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=717721",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-23 23:35:00 EST",
-          "added_at_kst": "2026-11-24 15:10:32 KST"
         }
       ]
     }
