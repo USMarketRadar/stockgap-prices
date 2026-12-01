@@ -19599,6 +19599,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "비트코인이 12월 1일 한때 6만1000달러를 넘어섰지만 미국 현물 ETF는 9거래일 연속 순유출(하루 4억2350만달러)을 기록했고, 11월 ETF 순유출은 약 62억달러로 사상 최대입니다.",
+          "text_eng": "Bitcoin briefly topped $61,000 on Dec. 1, but U.S. spot ETFs saw a ninth straight day of outflows ($423.5M), bringing November outflows to a record ~$6.2B.",
+          "text_jpn": "ビットコインは12月1日に一時6万1,000ドルを超えましたが、米国の現物ETFは9営業日連続の流出(4億2,345万ドル)となり、11月の純流出は過去最高の約62億ドルに達しました。",
+          "text_spa": "Bitcoin superó brevemente los 61.000 dólares el 1 de diciembre, pero los ETF spot de EE. UU. sumaron nueve días seguidos de salidas (423,5 M$) y las de noviembre alcanzaron un récord de unos 6.200 M$.",
+          "source": "토큰포스트",
+          "url": "https://www.tokenpost.kr/news/cryptocurrency/447252",
+          "source_jpn": "Bitcoin News Japan",
+          "url_jpn": "https://news.bitcoin.com/ja/bitcoin-etf/burakkurokku-kako-saiko-no-62oku-doru-bittokoin-etf-ryushutsu-no-52-4oku-doru-o-shimeru/",
+          "source_spa": "Crypto Economy",
+          "url_spa": "https://crypto-economy.com/es/etf-de-bitcoin-salida-record-6-2b/",
+          "published_at_et": "2026-12-01 09:01:00 EST",
+          "added_at_kst": "2026-12-02 00:18:24 KST"
+        },
+        {
           "text_kor": "12월 1일 오전 5시 기준 비트코인은 58,106달러로 전일 대비 3.86% 하락했고, 이더리움은 1,622달러를 기록했습니다.",
           "text_eng": "As of 5 AM KST on Dec 1, Bitcoin fell 3.86% to $58,106 while Ethereum traded at $1,622.",
           "text_jpn": "12月1日午前5時時点で、ビットコインは前日比3.86%安の58,106ドル、イーサリアムは1,622ドルでした。",
