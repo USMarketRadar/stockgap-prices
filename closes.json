@@ -9044,7 +9044,22 @@
       "close": 65.04,
       "close_time_et": "2026-11-30 16:00:01 EST",
       "currency": "USD",
-      "news": []
+      "news": [
+        {
+          "text_kor": "백식스(PCVX)가 12월 1일 VAX-31 영유아 2상 3차 접종 후 데이터 발표 콜을 예고하자 시간외에서 약 18% 급등했다.",
+          "text_eng": "Vaxcyte (PCVX) surged about 18% after hours after scheduling a Dec 1 call to present post-dose-3 data from its VAX-31 infant Phase 2 study.",
+          "text_jpn": "ヴァクサイト(PCVX)は、VAX-31乳幼児第2相試験の3回接種後データを12月1日に発表すると予告し、時間外で約18%急伸した。",
+          "text_spa": "Vaxcyte (PCVX) se disparó cerca de un 18% fuera de horario tras anunciar para el 1 de dic. una llamada con datos de la fase 2 infantil de VAX-31.",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/vaxcyte-shares-rally-on-scheduled-call-for-vaccine-study-results-b2b7771a",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-11-30 17:39:00 EST",
+          "added_at_kst": "2026-12-01 10:21:07 KST"
+        }
+      ]
     },
     "GGAL": {
       "close": 29.2,
@@ -14367,7 +14382,22 @@
       "close": 116.73,
       "close_time_et": "2026-11-30 16:00:02 EST",
       "currency": "USD",
-      "news": []
+      "news": [
+        {
+          "text_kor": "루브릭(RBRK)은 3분기 매출 4.615억 달러(+32%)와 가이던스 상향에도 4분기 매출 우려로 시간외에서 약 14~15% 하락했다.",
+          "text_eng": "Rubrik (RBRK) fell about 14%-15% after hours despite Q3 revenue of $461.5M (+32%) and raised guidance, on Q4 revenue concerns.",
+          "text_jpn": "ルーブリック(RBRK)は、第3四半期売上4.615億ドル(+32%)と見通し引き上げにもかかわらず、第4四半期への懸念から時間外で約14〜15%下落した。",
+          "text_spa": "Rubrik (RBRK) cayó cerca de un 14%-15% fuera de horario pese a ingresos del 3T de 461,5 M$ (+32%) y una guía al alza, por dudas sobre el 4T.",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/rubrik-shares-fall-despite-lifted-outlook-3q-beat-a6b14691",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-11-30 17:31:00 EST",
+          "added_at_kst": "2026-12-01 10:21:07 KST"
+        }
+      ]
     },
     "TU": {
       "close": 10.56,
@@ -19748,6 +19778,20 @@
           "url_spa": null,
           "published_at_et": null,
           "added_at_kst": "2026-12-01 06:12:51 KST"
+        },
+        {
+          "text_kor": "비트코인이 11월 한 달간 24% 넘게 하락해 2022년 6월 이후 최대 월간 낙폭을 기록했고, 미국 현물 ETF에서는 사상 최대인 58억 달러가 순유출됐다.",
+          "text_eng": "Bitcoin fell over 24% in November, its biggest monthly drop since June 2022, with a record $5.8B of outflows from US spot ETFs.",
+          "text_jpn": "ビットコインは11月に24%超下落し、2022年6月以来最大の月間下落率となった。米国の現物ETFからは過去最大の58億ドルが流出した。",
+          "text_spa": "Bitcoin cayó más de un 24% en noviembre, su mayor caída mensual desde junio de 2022, con salidas récord de 5.800 M$ de los ETF spot de EE. UU.",
+          "source": "이코노미스트",
+          "url": "https://economist.co.kr/article/view/ecn202612010012",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-11-30 19:50:00 EST",
+          "added_at_kst": "2026-12-01 10:21:09 KST"
         },
         {
           "text_kor": "비트코인이 11월 약 23% 하락해 2022년 6월 이후 최악의 월간 마감이 예상되며, 미국 현물 ETF는 11월 57억 8천만 달러 순유출을 기록했습니다. Deribit에서는 풋옵션 거래량이 콜의 거의 두 배입니다.",
