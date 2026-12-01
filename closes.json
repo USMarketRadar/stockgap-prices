@@ -19515,6 +19515,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "비트코인이 12월 2일 오전 6만달러 아래(5만9,921달러)로 내려섰고 공포탐욕지수는 전날 19에서 12로 떨어져 '극도의 공포' 구간에 머물렀다.",
+          "text_eng": "Bitcoin slipped below $60,000 (to $59,921) on the morning of Dec. 2, while the Fear & Greed Index fell to 12 from 19, deep in 'extreme fear'.",
+          "text_jpn": "ビットコインは12月2日朝に6万ドルを割り込み(5万9,921ドル)、恐怖・強欲指数は前日の19から12に低下して「極度の恐怖」圏にある。",
+          "text_spa": "Bitcoin cayó por debajo de 60.000 dólares (59.921) en la mañana del 2 de diciembre y el índice de miedo y codicia bajó a 12 desde 19, en 'miedo extremo'.",
+          "source": "토큰포스트",
+          "url": "https://www.tokenpost.kr/news/cryptocurrency/447533",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-01 17:30:00 EST",
+          "added_at_kst": "2026-12-02 08:16:56 KST"
+        },
+        {
           "text_kor": "12월 2일 0시 기준 비트코인은 전일 대비 2.79% 오른 약 6만670달러에 거래됐으며 국내 김치 프리미엄은 1.16%를 기록했다.",
           "text_eng": "As of 12:00 AM KST on Dec. 2, Bitcoin traded around $60,670, up 2.79% on the day, with the Korean Kimchi premium at 1.16%.",
           "text_jpn": "12月2日0時(KST)時点でビットコインは前日比2.79%高の約6万670ドルで取引され、韓国のキムチプレミアムは1.16%だった。",
