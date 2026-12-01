@@ -12837,7 +12837,22 @@
       "close": 79.55,
       "close_time_et": "2026-11-30 16:00:01 EST",
       "currency": "USD",
-      "news": []
+      "news": [
+        {
+          "text_kor": "MSCI 지수 제외를 앞두고 스트래티지가 1,195 BTC(약 7,150만 달러)를 추가 매수해 총 852,500 BTC를 보유하게 됐다. 11월 30일 종가는 79.55달러(-2.54%)였다.",
+          "text_eng": "Ahead of its MSCI index removal, Strategy bought another 1,195 BTC (~$71.5M), bringing holdings to 852,500 BTC; MSTR closed at $79.55 (-2.54%) on Nov. 30.",
+          "text_jpn": "MSCI指数除外を控え、ストラテジーは1,195BTC(約7,150万ドル)を買い増し、保有総量は852,500BTCとなった。MSTRの11月30日終値は79.55ドル(-2.54%)。",
+          "text_spa": "Ante su salida del índice MSCI, Strategy compró otros 1.195 BTC (~71,5 M$) y alcanzó 852.500 BTC; MSTR cerró a 79,55 $ (-2,54%) el 30 de nov.",
+          "source": "Yonhap Infomax",
+          "url": "https://en.infomaxai.com/news/articleView.html?idxno=151022",
+          "source_jpn": "CoinPost",
+          "url_jpn": "https://coinpost.jp/?p=750053",
+          "source_spa": "Bitcoin News",
+          "url_spa": "https://news.bitcoin.com/es/crypto-news/strategy-compra-1-195-bitcoins-antes-de-salir-del-indice-msci/",
+          "published_at_et": "2026-11-30 22:57:00 EST",
+          "added_at_kst": "2026-12-01 16:23:23 KST"
+        }
+      ]
     },
     "GDS": {
       "close": 13.54,
