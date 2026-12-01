@@ -1900,6 +1900,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "엔비디아가 신규 오픈웨이트 AI 모델 네모트론4를 공개하고 미국 정부의 지분 확보 가능성이 거론되며 개장 전 약 4% 상승했다.",
+          "text_eng": "Nvidia rose about 4% pre-market after unveiling its new open-weight AI model Nemotron 4 and reports the US government may take a stake.",
+          "text_jpn": "エヌビディアは新たなオープンウェイトAIモデル「Nemotron 4」の公開と米政府による出資観測を受け、寄り付き前に約4%上昇した。",
+          "text_spa": "Nvidia subió cerca de un 4% antes de la apertura tras presentar su nuevo modelo de IA de pesos abiertos Nemotron 4 y por informes de que el gobierno de EE. UU. podría tomar una participación.",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612012994i",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-01 07:53:00 EST",
+          "added_at_kst": "2026-12-01 22:14:55 KST"
+        },
+        {
           "text_kor": "엔비디아 AI 서버의 미판매 재고가 늘고 장기 임대료가 최대 40% 하락해 수요·가격 부담이 커지고 있다는 보도가 나왔다.",
           "text_eng": "Reports say unsold Nvidia AI server inventory is rising and long-term rental rates have fallen by up to 40%, adding pressure on demand and pricing.",
           "text_jpn": "エヌビディアのAIサーバーの在庫が積み上がり、長期レンタル料が最大40%下落して、需要と価格への圧力が強まっていると報じられた。",
@@ -19640,6 +19654,20 @@
           "url_spa": null,
           "published_at_et": "2026-12-01 04:00:32 EST",
           "added_at_kst": "2026-12-01 20:21:21 KST"
+        },
+        {
+          "text_kor": "비트코인은 12월 1일 저녁 약 6만 달러 중반에서 거래되며 6만 달러선을 지켰고, 11월 현물 ETF 순유출이 사상 최대를 기록했다.",
+          "text_eng": "Bitcoin held around the $60,000 level on the evening of Dec. 1 as November spot-ETF net outflows hit a record.",
+          "text_jpn": "ビットコインは12月1日夕方、6万ドル近辺を維持し、11月の現物ETFの純流出は過去最大となった。",
+          "text_spa": "Bitcoin se mantuvo en torno a los 60.000 dólares la tarde del 1 de diciembre, mientras las salidas netas de ETF al contado en noviembre marcaron un récord.",
+          "source": "토큰포스트",
+          "url": "https://www.tokenpost.kr/news/briefing/447046",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-01 02:01:59 EST",
+          "added_at_kst": "2026-12-01 22:14:55 KST"
         },
         {
           "text_kor": "비트코인이 금리 인상 우려와 ETF 자금 이탈 속에 8000만원대 초반에 갇혀 있다. 11월 미국 현물 ETF에서는 사상 최대 규모의 순유출이 발생했다.",
