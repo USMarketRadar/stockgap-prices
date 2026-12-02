@@ -2282,6 +2282,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "크레도 테크놀로지는 매출 5억4,020만 달러·조정 EPS 1.36달러로 예상을 웃돌았지만, 3분기 비GAAP 매출총이익률 가이던스(65~67%)가 직전 분기 67.6%보다 낮아 시간외에서 8% 안팎 하락했다.",
+          "text_eng": "Credo beat estimates with $540.2M revenue and $1.36 adjusted EPS, but fell about 8% after hours as its Q3 non-GAAP gross-margin guide of 65–67% came in below Q2's 67.6%.",
+          "text_jpn": "クレド・テクノロジーは売上高5億4,020万ドル、調整後EPS1.36ドルと予想を上回ったが、第3四半期の非GAAP粗利益率見通し65〜67%が前四半期の67.6%を下回り、時間外で約8%下落した。",
+          "text_spa": "Credo superó las previsiones con ingresos de 540,2 millones de dólares y BPA ajustado de 1,36, pero cayó cerca de un 8% fuera de horario porque su guía de margen bruto no-GAAP del tercer trimestre (65–67%) quedó por debajo del 67,6% del segundo.",
+          "source": "Investing.com 한국",
+          "url": "https://kr.investing.com/news/stock-market-news/article-93CH-2195410",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": null,
+          "added_at_kst": "2026-12-02 16:17:46 KST"
+        },
+        {
           "text_kor": "크레도(CRDO)는 2분기 실적이 예상을 웃돌았지만 3분기 마진 전망이 부진해 시간외에서 급락했다.",
           "text_eng": "Credo (CRDO) fell sharply after hours despite a Q2 beat, as its Q3 gross margin outlook pointed to compression.",
           "text_jpn": "クレド(CRDO)は第2四半期が予想を上回ったものの、第3四半期のマージン見通しが弱く時間外で急落した。",
@@ -18229,7 +18243,22 @@
       "close": 9.32,
       "close_time_et": "2026-12-01 16:00:01 EST",
       "currency": "USD",
-      "news": []
+      "news": [
+        {
+          "text_kor": "마벨(MRVL)이 3분기 매출 31억6천만 달러로 예상을 소폭 웃돌고 4분기 가이던스 39억 달러를 제시했지만, 루멘텀 인수 관련 우려로 시간외에서 약 6% 하락했다(MVLL은 마벨 2배 레버리지 ETF).",
+          "text_eng": "Marvell (MRVL) edged past estimates with $3.16B Q3 revenue and guided Q4 to $3.9B, yet fell about 6% after hours on Lumentum-deal worries (MVLL is the 2x long MRVL ETF).",
+          "text_jpn": "マーベル(MRVL)は第3四半期売上高31億6,000万ドルで予想をわずかに上回り、第4四半期見通しを39億ドルとしたが、ルメンタム買収への懸念から時間外で約6%下落した(MVLLはMRVLの2倍レバレッジETF)。",
+          "text_spa": "Marvell (MRVL) superó ligeramente las previsiones con 3.160 millones de dólares de ingresos y guio el cuarto trimestre en 3.900 millones, pero cayó cerca de un 6% fuera de horario por las dudas sobre la compra de Lumentum (MVLL es el ETF 2x largo sobre MRVL).",
+          "source": "연합인포맥스",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447547",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-01 18:28:00 EST",
+          "added_at_kst": "2026-12-02 16:17:46 KST"
+        }
+      ]
     },
     "SGOV": {
       "close": 100.4,
@@ -19487,6 +19516,34 @@
           "url_spa": null,
           "published_at_et": null,
           "added_at_kst": "2026-12-02 10:14:16 KST"
+        },
+        {
+          "text_kor": "비트코인이 6만 달러 아래 약 5만9,800달러대에서 정체된 가운데, 5만8,500달러 지지 방어 여부와 12월 4일(금) 미국 고용지표가 단기 방향을 가를 것으로 지목됐다.",
+          "text_eng": "Bitcoin stalled just under $60,000 near $59,800, with defense of $58,500 support and Friday's (Dec. 4) US jobs report seen as the short-term deciders.",
+          "text_jpn": "ビットコインは6万ドル直下の5万9,800ドル前後で足踏みしており、5万8,500ドルのサポート維持と12月4日(金)の米雇用統計が短期の方向を決めるとみられている。",
+          "text_spa": "Bitcoin se estancó justo por debajo de 60.000 dólares, cerca de 59.800; la defensa del soporte de 58.500 y el informe de empleo de EE. UU. del viernes 4 de diciembre marcarán el rumbo a corto plazo.",
+          "source": "COINOTAG",
+          "url": "https://kr.coinotag.com/bitcoin-btc-stalls-under-60000-58500-support-4",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-02 01:29:00 EST",
+          "added_at_kst": "2026-12-02 16:17:46 KST"
+        },
+        {
+          "text_kor": "미국 현물 비트코인 ETF가 9거래일 연속 유출 뒤 12월 1일 6,300만 달러 잠정 순유입으로 돌아섰고, 글래스노드는 5만4,000~5만9,000달러 구간을 핵심 주봉 지지대로 제시했다.",
+          "text_eng": "US spot Bitcoin ETFs flipped to a provisional $63M net inflow on Dec. 1 after nine straight days of outflows, while Glassnode flagged $54,000–$59,000 as a key weekly support zone.",
+          "text_jpn": "米国の現物ビットコインETFは9営業日連続の流出の後、12月1日に暫定で6,300万ドルの純流入に転じ、グラスノードは5万4,000〜5万9,000ドルを重要な週足サポート帯と指摘した。",
+          "text_spa": "Los ETF de bitcoin al contado de EE. UU. pasaron a una entrada neta provisional de 63 millones de dólares el 1 de diciembre tras nueve sesiones de salidas, y Glassnode señaló la zona de 54.000–59.000 dólares como soporte semanal clave.",
+          "source": "토큰포스트",
+          "url": "https://www.tokenpost.kr/news/briefing/447651",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-01 22:03:00 EST",
+          "added_at_kst": "2026-12-02 16:17:46 KST"
         },
         {
           "text_kor": "비트코인이 미국 기술주 반등에도 6만 달러 안팎에서 등락하며, 한때 6만1000달러를 회복했다가 다시 5만9000달러 선으로 밀렸다. AI 인프라 투자로 자금이 쏠리는 점이 부담으로 지목됐다.",
