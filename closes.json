@@ -1900,6 +1900,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "젠슨 황 CEO가 약 12시간 의회 면담에서 일부 칩의 중국 우회 반출을 인정했고, 의원들의 '고의적 외면' 비판 속에 엔비디아 주가가 개장 직후 3.7% 하락했습니다.",
+          "text_eng": "After about 12 hours before Congress, Nvidia's Jensen Huang acknowledged some chips were diverted to China; lawmakers accused him of willful blindness and the stock fell 3.7% at the open.",
+          "text_jpn": "NVIDIAのジェンスン・フアンCEOは約12時間の議会聴取で一部チップの中国への迂回を認め、議員から「故意の黙認」と批判され、株価は寄り付き直後に3.7%下落しました。",
+          "text_spa": "Tras unas 12 horas ante el Congreso, Jensen Huang admitió que algunos chips de Nvidia se desviaron a China; los legisladores lo acusaron de ignorarlo deliberadamente y la acción cayó 3,7% en la apertura.",
+          "source": "Investing.com 한국어",
+          "url": "https://kr.investing.com/news/stock-market-news/article-2196195",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": null,
+          "added_at_kst": "2026-12-03 02:19:37 KST"
+        },
+        {
           "text_kor": "트럼프 행정부가 인텔에 이어 엔비디아 지분 일부를 정부가 확보하는 방안을 '진지하게' 검토 중이라고 미 고위 당국자가 밝혔고, 젠슨 황 CEO의 청문회 소명과 맞물려 엔비디아는 2.70% 상승 마감했다.",
           "text_eng": "A senior US official said the Trump administration is 'seriously' considering taking a government stake in Nvidia, following Intel; together with CEO Jensen Huang's testimony, Nvidia closed up 2.70%.",
           "text_jpn": "米高官は、トランプ政権がインテルに続きエヌビディア株の一部を政府が取得する案を「真剣に」検討していると述べ、ジェンスン・ファンCEOの公聴会での説明と相まってエヌビディアは2.70%上昇して終えた。",
@@ -19404,6 +19418,20 @@
       "close_time_et": null,
       "currency": "USD",
       "news": [
+        {
+          "text_kor": "미국 현물 비트코인 ETF가 10거래일 연속 순유출을 이어가며 가격 반등세가 둔화됐습니다. 비트코인은 약 5만9600달러 부근입니다.",
+          "text_eng": "US spot Bitcoin ETFs extended outflows to a 10th straight session, fading the price rebound, with Bitcoin near $59,600.",
+          "text_jpn": "米国のスポットビットコインETFは10営業日連続の純流出となり、価格の反発は勢いを失いました。ビットコインは約5万9600ドル付近です。",
+          "text_spa": "Los ETF spot de bitcoin en EE. UU. suman 10 sesiones seguidas de salidas netas y el rebote se desvanece; bitcoin ronda los 59.600 dólares.",
+          "source": "코인데스크코리아",
+          "url": "https://www.coindesk.com/ko/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": null,
+          "added_at_kst": "2026-12-03 02:19:37 KST"
+        },
         {
           "text_kor": "미국 현물 비트코인 ETF가 1일 3억1,440만달러 순유출로 10거래일 연속 자금 이탈을 기록했고(블랙록 IBIT -3억9,840만달러), 비트코인은 2일 빗썸에서 8,100만원 아래로 내려섰다.",
           "text_eng": "US spot Bitcoin ETFs saw $314.4M in net outflows on Dec. 1, a 10th straight day of outflows (BlackRock IBIT -$398.4M), and Bitcoin slipped below 81 million won on Bithumb on Dec. 2.",
