@@ -1900,6 +1900,34 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "엔비디아가 GTC 워싱턴DC에서 스페이스X와 공동 개발한 우주 데이터센터용 슈퍼컴퓨터 '카이버 갤럭시'를 공개했다. 베라 루빈 NVL72 기반으로 크기·무게를 약 3분의 1로 줄였으며 2027년 발사가 목표다.",
+          "text_eng": "At GTC Washington DC, Nvidia unveiled 'Kyber Galaxy', a space data-center supercomputer co-developed with SpaceX. Based on Vera Rubin NVL72 and about one-third the size and weight, it targets a 2027 launch.",
+          "text_jpn": "エヌビディアはGTCワシントンDCで、スペースXと共同開発した宇宙データセンター向けスーパーコンピューター「カイバー・ギャラクシー」を公開した。ベラ・ルービンNVL72を基にサイズと重量を約3分の1に抑え、2027年の打ち上げを目指す。",
+          "text_spa": "Nvidia presentó en la GTC de Washington DC 'Kyber Galaxy', un superordenador para centros de datos espaciales desarrollado junto a SpaceX. Basado en Vera Rubin NVL72, es aproximadamente un tercio más pequeño y ligero, y apunta a un lanzamiento en 2027.",
+          "source": "아주경제",
+          "url": "https://www.ajunews.com/view/20261202163527025",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-02 02:45:10 EST",
+          "added_at_kst": "2026-12-02 18:14:03 KST"
+        },
+        {
+          "text_kor": "엔비디아 이언 벅 부사장은 베라 루빈 랙 출하량이 월 1,000대를 넘어섰다고 밝혔다. AWS도 베라 루빈 NVL72 기반 클라우드 서비스를 시작해 삼성·SK하이닉스 HBM4 공급망에 관심이 쏠린다.",
+          "text_eng": "Nvidia VP Ian Buck said Vera Rubin rack shipments have topped 1,000 per month, and AWS launched Vera Rubin NVL72-based cloud service, putting the spotlight on Samsung and SK Hynix HBM4 supply.",
+          "text_jpn": "エヌビディアのイアン・バック副社長は、ベラ・ルービンのラック出荷が月1,000台を超えたと述べた。AWSもベラ・ルービンNVL72ベースのクラウドサービスを開始し、サムスンとSKハイニックスのHBM4供給網に注目が集まっている。",
+          "text_spa": "Ian Buck, vicepresidente de Nvidia, afirmó que los envíos de racks Vera Rubin superan los 1.000 al mes, y AWS lanzó su servicio en la nube basado en Vera Rubin NVL72, lo que sitúa el foco en el suministro de HBM4 de Samsung y SK Hynix.",
+          "source": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2655907",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-02 01:55:00 EST",
+          "added_at_kst": "2026-12-02 18:14:03 KST"
+        },
+        {
           "text_kor": "엔비디아가 신규 오픈웨이트 AI 모델 네모트론4를 공개하고 미국 정부의 지분 확보 가능성이 거론되며 개장 전 약 4% 상승했다.",
           "text_eng": "Nvidia rose about 4% pre-market after unveiling its new open-weight AI model Nemotron 4 and reports the US government may take a stake.",
           "text_jpn": "エヌビディアは新たなオープンウェイトAIモデル「Nemotron 4」の公開と米政府による出資観測を受け、寄り付き前に約4%上昇した。",
@@ -19476,6 +19504,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "비트코인이 연준의 12월 금리 인상 우려에 5만9,880달러 안팎으로 하락했다. 미국 구인 건수가 견조하게 나온 뒤 50bp 인상 가능성도 일부 반영됐고, 현물 ETF 자금 유출도 부담이다.",
+          "text_eng": "Bitcoin slipped to around $59,880 on fears of a December Fed rate hike. Strong US job openings data brought a small chance of a 50bp hike into pricing, while spot ETF outflows also weighed.",
+          "text_jpn": "ビットコインはFRBの12月利上げ懸念から5万9,880ドル前後に下落した。米求人件数が堅調だったことで50bp利上げの可能性も一部織り込まれ、現物ETFからの資金流出も重しとなっている。",
+          "text_spa": "Bitcoin cayó hasta unos 59.880 dólares por el temor a una subida de tipos de la Fed en diciembre. Las sólidas ofertas de empleo en EE. UU. hicieron que se descontara en parte un alza de 50 pb, y las salidas de los ETF al contado también pesaron.",
+          "source": "인베스팅닷컴",
+          "url": "https://kr.investing.com/news/cryptocurrency-news/article-2195828",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": null,
+          "added_at_kst": "2026-12-02 18:14:03 KST"
+        },
+        {
           "text_kor": "비트코인은 숏 청산 약 3억 달러로 6만1,000달러선을 회복했지만 6만1,400달러 저항을 넘지 못했고, 미 현물 ETF는 9거래일 연속 순유출이다.",
           "text_eng": "Bitcoin regained $61,000 after about $300M of short liquidations but failed at $61,400 resistance, while US spot ETFs saw a ninth straight session of outflows.",
           "text_jpn": "ビットコインは約3億ドルのショート清算で6万1,000ドルを回復したが、6万1,400ドルの抵抗線を超えられず、米現物ETFは9営業日連続で流出した。",
@@ -19488,6 +19530,20 @@
           "url_spa": null,
           "published_at_et": null,
           "added_at_kst": "2026-12-02 10:14:16 KST"
+        },
+        {
+          "text_kor": "미국 현물 비트코인 ETF는 11월 한 달 약 62억달러 순유출로 출시 이후 월간 최대를 기록했고, 최근 두 달간 스테이블코인 공급도 200억달러 넘게 줄어 비트코인이 6만달러선에 갇혔다.",
+          "text_eng": "US spot Bitcoin ETFs logged about $6.2B of net outflows in November, the largest monthly outflow since launch, and stablecoin supply fell by over $20B in two months, keeping Bitcoin stuck around $60,000.",
+          "text_jpn": "米国の現物ビットコインETFは11月に約62億ドルの純流出となり、上場以来最大の月間流出を記録した。直近2カ月でステーブルコイン供給も200億ドル超減少し、ビットコインは6万ドル近辺で足踏みしている。",
+          "text_spa": "Los ETF de bitcoin al contado de EE. UU. registraron en noviembre unas salidas netas de unos 6.200 millones de dólares, el mayor total mensual desde su lanzamiento, y la oferta de stablecoins cayó más de 20.000 millones en dos meses, manteniendo al bitcoin atrapado en torno a los 60.000 dólares.",
+          "source": "아시아투데이",
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261202010000917",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-02 02:09:21 EST",
+          "added_at_kst": "2026-12-02 18:14:03 KST"
         },
         {
           "text_kor": "비트코인이 6만 달러 아래 약 5만9,800달러대에서 정체된 가운데, 5만8,500달러 지지 방어 여부와 12월 4일(금) 미국 고용지표가 단기 방향을 가를 것으로 지목됐다.",
