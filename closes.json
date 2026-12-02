@@ -5254,6 +5254,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "깃랩은 3분기 매출 2억9360만달러(전년比 20.2%↑)와 조정 EPS 0.24달러로 예상을 웃돌고 연간 전망을 상향해 시간외 급등했습니다.",
+          "text_eng": "GitLab jumped after hours on Q3 revenue of $293.6M (+20.2% YoY) and adjusted EPS of $0.24, beating estimates, and a raised full-year outlook.",
+          "text_jpn": "GitLabは第3四半期売上高2億9360万ドル(前年比20.2%増)、調整後EPS0.24ドルで予想を上回り、通期見通しを引き上げて時間外で急騰しました。",
+          "text_spa": "GitLab se disparó fuera de horario tras ingresos de 293,6 M$ (+20,2 % interanual) y BPA ajustado de 0,24 $, por encima de lo previsto, y elevar su guía anual.",
+          "source": "Investing.com 한국어",
+          "url": "https://kr.investing.com/news/transcripts/article-93CH-2195520",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": null,
+          "added_at_kst": "2026-12-03 04:18:07 KST"
+        },
+        {
           "text_kor": "GitLab(GTLB)은 3분기 매출 2억9,360만 달러(+20.2%)와 연간 전망 상향에 시간외에서 약 25% 급등했다.",
           "text_eng": "GitLab (GTLB) jumped about 25% after hours as Q3 revenue rose 20.2% to $293.6M and it raised its full-year outlook.",
           "text_jpn": "GitLab(GTLB)は第3四半期売上が20.2%増の2億9,360万ドルとなり通期見通しを引き上げたことで、時間外で約25%急騰した。",
