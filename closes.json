@@ -8965,36 +8965,7 @@
       "close": 38.24,
       "close_time_et": "2026-12-01 16:00:01 EST",
       "currency": "USD",
-      "news": [
-        {
-          "text_kor": "Ambarella가 4분기 매출 가이던스(7,000만~7,500만달러)가 예상을 크게 밑돌며 장전 35% 급락했다. 메모리 가격 상승·공급난으로 고객 주문이 줄었다.",
-          "text_eng": "Ambarella plunged about 35% pre-market after Q4 revenue guidance of $70-75M fell far short of expectations, as the memory squeeze cut customer orders.",
-          "text_jpn": null,
-          "text_spa": null,
-          "source": "Investing.com 한국어",
-          "url": "https://kr.investing.com/news/stock-market-news/article-93CH-2190008",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": null,
-          "added_at_kst": "2026-11-26 00:15:09 KST"
-        },
-        {
-          "text_kor": "암바렐라가 3분기 매출·EPS 부진과 시장 예상(약 1.12억 달러)을 크게 밑도는 4분기 가이던스(7,000만~7,500만 달러)로 약 37% 급락했고, 모건스탠리가 투자의견을 낮췄습니다.",
-          "text_eng": "Ambarella plunged about 37.5% after a Q3 revenue/EPS miss and Q4 guidance of $70M–$75M, far below the ~$112M expected; Morgan Stanley downgraded the stock.",
-          "text_jpn": null,
-          "text_spa": null,
-          "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ambarella-shares-plunge-37-5-110038421.html",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-25 06:00:38 EST",
-          "added_at_kst": "2026-11-25 23:12:26 KST"
-        }
-      ]
+      "news": []
     },
     "ABCL": {
       "close": 11.67,
@@ -20104,34 +20075,6 @@
           "url_spa": null,
           "published_at_et": "2026-11-25 18:29:00 EST",
           "added_at_kst": "2026-11-26 09:14:49 KST"
-        },
-        {
-          "text_kor": "비트코인이 5만9천달러 아래로 다시 하락했습니다. 기술주 매도가 이어지고 HYPE는 8%, SOL은 5% 하락했습니다.",
-          "text_eng": "Bitcoin slipped back below $59,000 as the tech-stock selloff continued; HYPE fell 8% and SOL 5%.",
-          "text_jpn": null,
-          "text_spa": null,
-          "source": "코인데스크코리아",
-          "url": "https://www.coindesk.com/ko/business/2026/11/25/live-updates-bitcoin-slips-back-under-usd60-000-as-hype-leads-altcoins-lower",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-25 08:47:00 EST",
-          "added_at_kst": "2026-11-25 23:12:26 KST"
-        },
-        {
-          "text_kor": "비트코인·이더리움 현물 ETF에서 하루 약 3억 달러가 빠져나갔고, 매도세는 블랙록에 집중됐습니다.",
-          "text_eng": "Bitcoin and Ether spot ETFs saw about $300M of daily outflows, concentrated in BlackRock products.",
-          "text_jpn": null,
-          "text_spa": null,
-          "source": "블록미디어",
-          "url": "https://www.blockmedia.co.kr/archives/1170399",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-25 02:15:24 EST",
-          "added_at_kst": "2026-11-25 23:12:26 KST"
         },
         {
           "text_kor": "미국 비트코인 현물 ETF에서 11월 약 49억 달러가 순유출돼 2년래 최악을 기록했다. 금리 인상 전망과 위험자산 회피가 비트코인 하락을 키웠다.",
