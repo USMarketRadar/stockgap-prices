@@ -2266,7 +2266,22 @@
       "close": 117.02,
       "close_time_et": "2026-12-01 16:00:01 EST",
       "currency": "USD",
-      "news": []
+      "news": [
+        {
+          "text_kor": "크레도(CRDO)는 2분기 실적이 예상을 웃돌았지만 3분기 마진 전망이 부진해 시간외에서 급락했다.",
+          "text_eng": "Credo (CRDO) fell sharply after hours despite a Q2 beat, as its Q3 gross margin outlook pointed to compression.",
+          "text_jpn": "クレド(CRDO)は第2四半期が予想を上回ったものの、第3四半期のマージン見通しが弱く時間外で急落した。",
+          "text_spa": "Credo (CRDO) cayó con fuerza fuera del horario regular pese a superar las estimaciones del 2T, por una previsión de margen más débil para el 3T.",
+          "source": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-credo-technology-stock-sliding-today-93CH-5059719",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": null,
+          "added_at_kst": "2026-12-02 10:14:15 KST"
+        }
+      ]
     },
     "DELL": {
       "close": 353.01,
@@ -5236,7 +5251,22 @@
       "close": 47.57,
       "close_time_et": "2026-12-01 16:00:01 EST",
       "currency": "USD",
-      "news": []
+      "news": [
+        {
+          "text_kor": "GitLab(GTLB)은 3분기 매출 2억9,360만 달러(+20.2%)와 연간 전망 상향에 시간외에서 약 25% 급등했다.",
+          "text_eng": "GitLab (GTLB) jumped about 25% after hours as Q3 revenue rose 20.2% to $293.6M and it raised its full-year outlook.",
+          "text_jpn": "GitLab(GTLB)は第3四半期売上が20.2%増の2億9,360万ドルとなり通期見通しを引き上げたことで、時間外で約25%急騰した。",
+          "text_spa": "GitLab (GTLB) subió cerca de un 25% fuera del horario regular tras elevar su previsión anual y registrar ingresos del tercer trimestre de 293,6 millones de dólares (+20,2%).",
+          "source": "Investing.com Korea",
+          "url": "https://kr.investing.com/news/earnings/article-2195442",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": null,
+          "added_at_kst": "2026-12-02 10:14:15 KST"
+        }
+      ]
     },
     "TOST": {
       "close": 35.25,
@@ -13305,7 +13335,22 @@
       "close": 336.0,
       "close_time_et": "2026-12-01 16:00:01 EST",
       "currency": "USD",
-      "news": []
+      "news": [
+        {
+          "text_kor": "몽고DB(MDB)는 3분기 실적 호조와 가이던스 상향에도 매출 성장세 둔화로 시간외에서 약 8~12% 하락했다.",
+          "text_eng": "MongoDB (MDB) fell roughly 8%-12% after hours despite a Q3 beat and raised guidance, as revenue growth slowed to 24%.",
+          "text_jpn": "MongoDB(MDB)は第3四半期の好決算と見通し引き上げにもかかわらず、売上成長の鈍化(24%)を嫌気し時間外で約8~12%下落した。",
+          "text_spa": "MongoDB (MDB) cayó entre un 8% y un 12% fuera del horario regular pese a superar las previsiones del 3T, porque el crecimiento de ingresos se desaceleró al 24%.",
+          "source": "Investing.com",
+          "url": "https://www.investing.com/news/earnings/mongodb-shares-trade-lower-despite-strong-q3-report-5059617",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": null,
+          "added_at_kst": "2026-12-02 10:14:15 KST"
+        }
+      ]
     },
     "GOLF": {
       "close": 81.91,
@@ -16120,7 +16165,22 @@
       "close": 206.28,
       "close_time_et": "2026-12-01 16:00:00 EST",
       "currency": "USD",
-      "news": []
+      "news": [
+        {
+          "text_kor": "옥타(OKTA)는 3분기 실적이 예상을 웃돌았지만 4분기 EPS 전망이 컨센서스를 밑돌아 시간외에서 약 8~9% 하락했다.",
+          "text_eng": "Okta (OKTA) fell about 8%-9% after hours as its Q4 adjusted-EPS outlook of $0.97-$0.99 undershot the $1.03 consensus despite a Q3 beat.",
+          "text_jpn": "Okta(OKTA)は第3四半期が好調だったものの、第4四半期のEPS見通しが市場予想を下回り、時間外で約8~9%下落した。",
+          "text_spa": "Okta (OKTA) cayó cerca de un 8%-9% fuera del horario regular porque su previsión de BPA del 4T (0,97-0,99 USD) quedó por debajo del consenso de 1,03 USD pese a superar el 3T.",
+          "source": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-okta-stock-sliding-today-93CH-5059672",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-01 16:27:00 EST",
+          "added_at_kst": "2026-12-02 10:14:15 KST"
+        }
+      ]
     },
     "PEGA": {
       "close": 30.0,
@@ -19456,6 +19516,20 @@
       "close_time_et": null,
       "currency": "USD",
       "news": [
+        {
+          "text_kor": "비트코인은 숏 청산 약 3억 달러로 6만1,000달러선을 회복했지만 6만1,400달러 저항을 넘지 못했고, 미 현물 ETF는 9거래일 연속 순유출이다.",
+          "text_eng": "Bitcoin regained $61,000 after about $300M of short liquidations but failed at $61,400 resistance, while US spot ETFs saw a ninth straight session of outflows.",
+          "text_jpn": "ビットコインは約3億ドルのショート清算で6万1,000ドルを回復したが、6万1,400ドルの抵抗線を超えられず、米現物ETFは9営業日連続で流出した。",
+          "text_spa": "Bitcoin recuperó los 61.000 dólares tras liquidaciones de unos 300 millones en cortos, pero no superó la resistencia de 61.400; los ETF al contado de EE. UU. suman nueve sesiones de salidas.",
+          "source": "메타뉴스",
+          "url": "http://www.metanews.co.kr/news/articleView.html?idxno=29076",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": null,
+          "added_at_kst": "2026-12-02 10:14:16 KST"
+        },
         {
           "text_kor": "비트코인이 12월 2일 오전 6만달러 아래(5만9,921달러)로 내려섰고 공포탐욕지수는 전날 19에서 12로 떨어져 '극도의 공포' 구간에 머물렀다.",
           "text_eng": "Bitcoin slipped below $60,000 (to $59,921) on the morning of Dec. 2, while the Fear & Greed Index fell to 12 from 19, deep in 'extreme fear'.",
