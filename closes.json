@@ -2185,6 +2185,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "AI 인프라 투자 둔화 우려로 급락한 샌디스크·마이크론 등 메모리주가 PER 3~4배 수준까지 내려오자 모건스탠리 등 월가에서 2027년까지 공급 부족을 이유로 저가 매수론이 확산하고 있다.",
+          "text_eng": "After a sharp slide on AI-infrastructure spending worries, memory stocks such as Sandisk and Micron trade at single-digit P/Es, and Wall Street (e.g., Morgan Stanley) is increasingly calling it a buy-the-dip on supply shortages through 2027.",
+          "text_jpn": "AIインフラ投資減速懸念で急落したサンディスクやマイクロンなどのメモリ株がPER3〜4倍まで低下し、モルガン・スタンレーなどウォール街では2027年までの供給不足を理由に押し目買い論が広がっている。",
+          "text_spa": "Tras desplomarse por el temor a un freno de la inversión en infraestructura de IA, las acciones de memoria como Sandisk y Micron cotizan con PER de 3 a 4 veces y Wall Street, incluido Morgan Stanley, defiende comprar la caída por la escasez de oferta hasta 2027.",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612012989i",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-01 08:37:00 EST",
+          "added_at_kst": "2026-12-02 14:24:01 KST"
+        },
+        {
           "text_kor": "샌디스크가 미국 증시 장 초반 10% 넘게 올랐고 SK하이닉스도 7% 웃돌며 메모리 반도체 반등에 동참했습니다.",
           "text_eng": "Sandisk jumped over 10% early in the US session as SK Hynix gained more than 7%, extending the memory-chip rebound.",
           "text_jpn": "サンディスクは米国株の序盤で10%超上昇し、SKハイニックスも7%超上昇するなど、メモリー半導体の反発が続きました。",
@@ -2536,7 +2550,22 @@
       "close": 226.33,
       "close_time_et": "2026-12-01 16:00:01 EST",
       "currency": "USD",
-      "news": []
+      "news": [
+        {
+          "text_kor": "SEC 공시상 이사 3명이 약 8,000만 달러 규모 주식 매도를 신고(Form 144)하면서 아스테라랩스가 시간외에서 10% 넘게 하락했다.",
+          "text_eng": "Astera Labs fell over 10% after hours after SEC filings showed three directors plan to sell about $80 million of shares (Form 144).",
+          "text_jpn": "SEC提出書類で取締役3人が合計約8,000万ドルの株式売却を計画していることが判明し、アステラ・ラボは時間外で10％超下落した。",
+          "text_spa": "Astera Labs cayó más de un 10 % fuera de horario tras mostrar documentos de la SEC que tres directores planean vender unos 80 millones de dólares en acciones (Formulario 144).",
+          "source": "Bitget News",
+          "url": "https://www.bitget.com/asia/news/detail/12560606222288",
+          "source_jpn": "Bitgetニュース",
+          "url_jpn": "https://www.bitget.com/ja/news/detail/12560606222288",
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-01 09:17:59 EST",
+          "added_at_kst": "2026-12-02 14:24:01 KST"
+        }
+      ]
     },
     "WDC": {
       "close": 337.22,
@@ -15907,6 +15936,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "반도체 3배 레버리지 ETF SOXL이 12월 1일 정규장에서 15% 폭등한 45.67달러로 마감했고 엔비디아도 약 3% 올랐다(Bitget rSOXL은 종가보다 낮게 거래 중).",
+          "text_eng": "Semiconductor 3x ETF SOXL surged 15% to close at $45.67 in the Dec. 1 regular session, with Nvidia up about 3% (Bitget's rSOXL trades below that close).",
+          "text_jpn": "半導体3倍レバレッジETFのSOXLは12月1日の通常取引で15％急騰し45.67ドルで引け、エヌビディアも約3％上昇した(BitgetのrSOXLは終値を下回って取引)。",
+          "text_spa": "El ETF apalancado x3 de semiconductores SOXL se disparó un 15 % hasta cerrar en 45,67 dólares en la sesión regular del 1 de diciembre y Nvidia subió cerca de un 3 % (rSOXL en Bitget cotiza por debajo de ese cierre).",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612020625538287",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-01 16:29:15 EST",
+          "added_at_kst": "2026-12-02 14:24:01 KST"
+        },
+        {
           "text_kor": "11월 30일 AI 반등 속에 반도체주가 강세를 보이며 SOXL이 8.18% 상승한 39.56달러에 마감했습니다. 마이크론은 6.73% 올랐습니다.",
           "text_eng": "SOXL closed up 8.18% at $39.56 on Nov. 30 as chip stocks led an AI rebound; Micron gained 6.73%.",
           "text_jpn": "11月30日、AI反発で半導体株が上昇し、SOXLは8.18%高の39.56ドルで終えました。マイクロンは6.73%上昇しました。",
@@ -19516,6 +19559,20 @@
           "added_at_kst": "2026-12-02 08:16:56 KST"
         },
         {
+          "text_kor": "앤트로픽이 연구 결과가 비트코인·이더리움 거래 보안을 직접 위협하지 않는다고 해명하자 비트코인이 24시간 동안 약 3% 올라 6만달러선을 회복했지만, 미 현물 ETF는 9거래일 연속 순유출(약 4억2,400만 달러)을 기록했다.",
+          "text_eng": "After Anthropic clarified its research does not directly threaten Bitcoin or Ethereum security, Bitcoin gained about 3% in 24 hours to retake $60,000, though US spot ETFs logged a ninth straight day of outflows (~$424M).",
+          "text_jpn": "アンソロピックが研究はビットコインやイーサリアムの取引セキュリティを直接脅かさないと説明したことで、ビットコインは24時間で約3％上昇し6万ドル台を回復したが、米現物ETFは9営業日連続の純流出(約4億2,400万ドル)となった。",
+          "text_spa": "Tras aclarar Anthropic que su investigación no amenaza directamente la seguridad de Bitcoin ni Ethereum, Bitcoin subió cerca de un 3 % en 24 horas y recuperó los 60.000 dólares, aunque los ETF spot de EE. UU. sumaron nueve sesiones seguidas de salidas (~424 M$).",
+          "source": "블록미디어",
+          "url": "https://www.blockmedia.co.kr/archives/1172876",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-01 12:04:00 EST",
+          "added_at_kst": "2026-12-02 14:23:52 KST"
+        },
+        {
           "text_kor": "12월 2일 0시 기준 비트코인은 전일 대비 2.79% 오른 약 6만670달러에 거래됐으며 국내 김치 프리미엄은 1.16%를 기록했다.",
           "text_eng": "As of 12:00 AM KST on Dec. 2, Bitcoin traded around $60,670, up 2.79% on the day, with the Korean Kimchi premium at 1.16%.",
           "text_jpn": "12月2日0時(KST)時点でビットコインは前日比2.79%高の約6万670ドルで取引され、韓国のキムチプレミアムは1.16%だった。",
@@ -19598,6 +19655,20 @@
           "url_spa": null,
           "published_at_et": "2026-12-01 01:53:23 EST",
           "added_at_kst": "2026-12-01 16:23:05 KST"
+        },
+        {
+          "text_kor": "앤트로픽이 클로드가 찾은 격자 암호 공격 기법이 비트코인·이더리움에는 위협이 아니라고 밝히면서 비트코인은 저점 5만7,800달러 부근에서 약 4% 반등해 6만1,000달러를 회복했고 지캐시(ZEC)는 10% 급등했다.",
+          "text_eng": "Bitcoin rebounded about 4% from a ~$57,800 low to reclaim $61,000 after researchers said Anthropic's lattice-cryptography finding poses no threat to Bitcoin or Ethereum; Zcash jumped 10%.",
+          "text_jpn": "アンソロピックのClaudeが見つけた格子暗号攻撃はビットコインにもイーサリアムにも脅威ではないとの見解を受け、ビットコインは5万7,800ドル近辺の安値から約4％反発して6万1,000ドルを回復、ZECは10％急伸した。",
+          "text_spa": "Bitcoin rebotó cerca de un 4 % desde un mínimo de unos 57.800 dólares y recuperó los 61.000 tras indicar investigadores que el hallazgo criptográfico de Anthropic no amenaza a Bitcoin ni a Ethereum; ZEC subió un 10 %.",
+          "source": "코인데스크코리아",
+          "url": "https://www.coindesk.com/ko/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
+          "source_jpn": "コインデスク・ジャパン",
+          "url_jpn": "https://www.coindesk.com/ja/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
+          "source_spa": "CoinDesk en Español",
+          "url_spa": "https://www.coindesk.com/es/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
+          "published_at_et": "2026-12-01 01:35:00 EST",
+          "added_at_kst": "2026-12-02 14:23:52 KST"
         },
         {
           "text_kor": "비트코인은 Anthropic의 암호화 기술 관련 발표 직후 6만 달러 아래로 하락했다가 현행 보안 표준에는 위협이 아니라는 설명 뒤 6만 달러를 회복했다.",
