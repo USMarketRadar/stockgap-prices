@@ -1900,6 +1900,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "트럼프 행정부가 인텔에 이어 엔비디아 지분 일부를 정부가 확보하는 방안을 '진지하게' 검토 중이라고 미 고위 당국자가 밝혔고, 젠슨 황 CEO의 청문회 소명과 맞물려 엔비디아는 2.70% 상승 마감했다.",
+          "text_eng": "A senior US official said the Trump administration is 'seriously' considering taking a government stake in Nvidia, following Intel; together with CEO Jensen Huang's testimony, Nvidia closed up 2.70%.",
+          "text_jpn": "米高官は、トランプ政権がインテルに続きエヌビディア株の一部を政府が取得する案を「真剣に」検討していると述べ、ジェンスン・ファンCEOの公聴会での説明と相まってエヌビディアは2.70%上昇して終えた。",
+          "text_spa": "Un alto funcionario de EE. UU. dijo que la administración Trump estudia 'seriamente' que el Gobierno adquiera una participación en Nvidia, tras la de Intel; junto con el testimonio de Jensen Huang, Nvidia cerró con una subida del 2,70 %.",
+          "source": "Investing.com(인포스탁데일리)",
+          "url": "https://kr.investing.com/news/stock-market-news/article-2195562",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": null,
+          "added_at_kst": "2026-12-02 20:14:47 KST"
+        },
+        {
           "text_kor": "엔비디아가 GTC 워싱턴DC에서 스페이스X와 공동 개발한 우주 데이터센터용 슈퍼컴퓨터 '카이버 갤럭시'를 공개했다. 베라 루빈 NVL72 기반으로 크기·무게를 약 3분의 1로 줄였으며 2027년 발사가 목표다.",
           "text_eng": "At GTC Washington DC, Nvidia unveiled 'Kyber Galaxy', a space data-center supercomputer co-developed with SpaceX. Based on Vera Rubin NVL72 and about one-third the size and weight, it targets a 2027 launch.",
           "text_jpn": "エヌビディアはGTCワシントンDCで、スペースXと共同開発した宇宙データセンター向けスーパーコンピューター「カイバー・ギャラクシー」を公開した。ベラ・ルービンNVL72を基にサイズと重量を約3分の1に抑え、2027年の打ち上げを目指す。",
@@ -19462,6 +19476,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "미국 현물 비트코인 ETF가 1일 3억1,440만달러 순유출로 10거래일 연속 자금 이탈을 기록했고(블랙록 IBIT -3억9,840만달러), 비트코인은 2일 빗썸에서 8,100만원 아래로 내려섰다.",
+          "text_eng": "US spot Bitcoin ETFs saw $314.4M in net outflows on Dec. 1, a 10th straight day of outflows (BlackRock IBIT -$398.4M), and Bitcoin slipped below 81 million won on Bithumb on Dec. 2.",
+          "text_jpn": "米国のビットコイン現物ETFは12月1日に3億1,440万ドルの純流出となり、10営業日連続の流出(ブラックロックIBIT -3億9,840万ドル)。ビットコインは2日、ビッサムで8,100万ウォンを割り込んだ。",
+          "text_spa": "Los ETF de bitcoin al contado de EE. UU. registraron salidas netas de 314,4 millones de dólares el 1 de diciembre, el décimo día seguido (IBIT de BlackRock -398,4 millones), y el bitcoin cayó por debajo de 81 millones de wones en Bithumb el 2 de diciembre.",
+          "source": "아시아타임즈",
+          "url": "https://www.asiatime.co.kr/article/20261202500411",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": null,
+          "added_at_kst": "2026-12-02 20:14:47 KST"
+        },
+        {
           "text_kor": "비트코인이 연준의 12월 금리 인상 우려에 5만9,880달러 안팎으로 하락했다. 미국 구인 건수가 견조하게 나온 뒤 50bp 인상 가능성도 일부 반영됐고, 현물 ETF 자금 유출도 부담이다.",
           "text_eng": "Bitcoin slipped to around $59,880 on fears of a December Fed rate hike. Strong US job openings data brought a small chance of a 50bp hike into pricing, while spot ETF outflows also weighed.",
           "text_jpn": "ビットコインはFRBの12月利上げ懸念から5万9,880ドル前後に下落した。米求人件数が堅調だったことで50bp利上げの可能性も一部織り込まれ、現物ETFからの資金流出も重しとなっている。",
@@ -19502,6 +19530,20 @@
           "url_spa": null,
           "published_at_et": "2026-12-02 02:09:21 EST",
           "added_at_kst": "2026-12-02 18:14:03 KST"
+        },
+        {
+          "text_kor": "글래스노드는 비트코인 주간 종가가 8주 연속 하락해 테라·루나 사태가 있던 2022년 이후 최장 기록이라고 밝혔고, CME 선물 미결제약정도 2023년 11월 이후 최저로 떨어졌다.",
+          "text_eng": "Glassnode said Bitcoin's weekly close has fallen eight weeks in a row, the longest streak since the 2022 Terra/Luna collapse, while CME futures open interest dropped to its lowest since November 2023.",
+          "text_jpn": "グラスノードは、ビットコインの週足終値が8週連続で下落し、2022年のテラ・ルナ事件以来最長となったと発表。CME先物の建玉も2023年11月以来の低水準に落ち込んだ。",
+          "text_spa": "Glassnode señaló que el cierre semanal de bitcoin acumula ocho caídas consecutivas, la racha más larga desde el colapso de Terra/Luna en 2022, mientras el interés abierto de futuros del CME cayó a su nivel más bajo desde noviembre de 2023.",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612025051B",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-02 01:56:00 EST",
+          "added_at_kst": "2026-12-02 20:14:47 KST"
         },
         {
           "text_kor": "비트코인이 6만 달러 아래 약 5만9,800달러대에서 정체된 가운데, 5만8,500달러 지지 방어 여부와 12월 4일(금) 미국 고용지표가 단기 방향을 가를 것으로 지목됐다.",
