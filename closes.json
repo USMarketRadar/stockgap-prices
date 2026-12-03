@@ -1929,6 +1929,20 @@
           "added_at_kst": "2026-12-03 22:13:35 KST"
         },
         {
+          "text_kor": "젠슨 황 CEO가 의회 청문회에서 칩의 중국 반출을 인정한 뒤 엔비디아가 3%가량 하락하고 반도체주 전반이 약세를 보였다.",
+          "text_eng": "Nvidia fell about 3% and chip stocks weakened after CEO Jensen Huang acknowledged chip diversions to China ahead of a second appearance before Congress.",
+          "text_jpn": "ジェンスン・ファンCEOが中国への半導体流出を認め議会に再出席するのを前に、エヌビディアは約3%下落し、半導体株全般が軟調となった。",
+          "text_spa": "Nvidia cayó cerca de un 3% y los chips se debilitaron tras reconocer su CEO, Jensen Huang, desvíos de chips a China antes de su segunda comparecencia ante el Congreso.",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261203011800009",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-02 16:29:15 EST",
+          "added_at_kst": "2026-12-04 00:22:51 KST"
+        },
+        {
           "text_kor": "엔비디아가 황 CEO의 의회 증언에서 AI칩 중국 유출을 인정한 여파로 3.69% 급락했습니다.",
           "text_eng": "Nvidia fell 3.69% after CEO Huang acknowledged AI chip diversion to China in congressional testimony.",
           "text_jpn": "NVIDIAは、フアンCEOが議会証言でAIチップの中国流出を認めたことを受け、3.69%急落しました。",
@@ -13463,6 +13477,20 @@
           "url_spa": null,
           "published_at_et": "2026-12-02 16:26:00 EST",
           "added_at_kst": "2026-12-03 10:19:11 KST"
+        },
+        {
+          "text_kor": "세일즈포스가 3분기 실적은 예상을 웃돌았지만 4분기 가이던스가 시장 기대에 못 미쳐 프리마켓에서 10% 넘게 하락했다.",
+          "text_eng": "Salesforce fell over 10% in premarket after Q3 results beat estimates but Q4 guidance missed expectations.",
+          "text_jpn": "セールスフォースは第3四半期決算が予想を上回ったものの、第4四半期見通しが市場予想に届かず、プレマーケットで10%超下落した。",
+          "text_spa": "Salesforce cayó más de un 10% en premercado tras superar las previsiones del tercer trimestre pero quedar por debajo en su guía del cuarto.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-02 16:03:00 EST",
+          "added_at_kst": "2026-12-04 00:22:51 KST"
         }
       ]
     },
@@ -15932,6 +15960,20 @@
       "close_time_et": "2026-12-02 16:00:00 EST",
       "currency": "USD",
       "news": [
+        {
+          "text_kor": "엔비디아 청문회 충격과 마벨 전망 실망으로 반도체지수가 급락하며 SOXL이 약 7.8% 하락했다.",
+          "text_eng": "SOXL fell about 7.8% as the Nvidia hearing shock and Marvell's disappointing outlook hit the semiconductor index.",
+          "text_jpn": "エヌビディアの公聴会ショックとマーベルの見通し失望で半導体指数が急落し、SOXLは約7.8%下落した。",
+          "text_spa": "SOXL cayó cerca de un 7,8% por el impacto de la audiencia de Nvidia y la decepcionante perspectiva de Marvell sobre el índice de semiconductores.",
+          "source": "핀포인트뉴스",
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510609",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-02 16:09:13 EST",
+          "added_at_kst": "2026-12-04 00:22:51 KST"
+        },
         {
           "text_kor": "반도체 3배 레버리지 ETF SOXL이 12월 1일 정규장에서 15% 폭등한 45.67달러로 마감했고 엔비디아도 약 3% 올랐다(Bitget rSOXL은 종가보다 낮게 거래 중).",
           "text_eng": "Semiconductor 3x ETF SOXL surged 15% to close at $45.67 in the Dec. 1 regular session, with Nvidia up about 3% (Bitget's rSOXL trades below that close).",
@@ -19477,6 +19519,20 @@
           "url_spa": null,
           "published_at_et": "2026-12-03 06:45:00 EST",
           "added_at_kst": "2026-12-03 22:13:35 KST"
+        },
+        {
+          "text_kor": "미 정부가 양자내성암호 전환을 촉구하고 업계 인사들이 일부 BTC를 매도했다고 밝히면서 비트코인이 최대 11% 급락해 5만3000달러 아래로 떨어졌다.",
+          "text_eng": "Bitcoin plunged as much as 11% below $53,000 after US agencies urged faster adoption of quantum-resistant encryption and prominent industry figures said they sold some BTC.",
+          "text_jpn": "米当局が耐量子暗号への移行加速を促し、業界の主要人物が保有BTCの一部を売却したと明かしたことで、ビットコインは最大11%急落し5万3000ドルを割り込んだ。",
+          "text_spa": "Bitcoin se desplomó hasta un 11% por debajo de los 53.000 dólares tras el llamado de agencias de EE.UU. a adoptar cifrado resistente a la computación cuántica y la venta de parte de sus BTC por figuras del sector.",
+          "source": "코인데스크코리아",
+          "url": "https://www.coindesk.com/ko/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-03 05:27:00 EST",
+          "added_at_kst": "2026-12-04 00:22:51 KST"
         },
         {
           "text_kor": "미국 현물 비트코인 ETF가 10거래일 연속 순유출을 이어가며 가격 반등세가 둔화됐습니다. 비트코인은 약 5만9600달러 부근입니다.",
