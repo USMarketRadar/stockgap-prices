@@ -2081,6 +2081,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "OpenAI가 4분기 매출 목표에 못 미친다는 보도로 AI 투자 수익성 우려가 커지며 나스닥100 선물이 약 1.9% 하락했습니다. 시장은 밤 발표될 11월 고용지표를 주시하고 있습니다.",
+          "text_eng": "Reports that OpenAI is missing its Q4 revenue target raised doubts about AI investment returns, sending Nasdaq 100 futures down about 1.9% ahead of the November jobs report.",
+          "text_jpn": "OpenAIの第4四半期売上目標未達との報道でAI投資の収益性への懸念が強まり、ナスダック100先物は約1.9%下落しました。市場は11月の雇用統計に注目しています。",
+          "text_spa": "Informes de que OpenAI no alcanza su objetivo de ingresos del cuarto trimestre avivaron las dudas sobre la rentabilidad de la IA y los futuros del Nasdaq 100 cayeron cerca de 1,9 % antes del informe de empleo de noviembre.",
+          "source": "Investing.com 한국어",
+          "url": "https://kr.investing.com/news/stock-market-news/article-2199105",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": null,
+          "added_at_kst": "2026-12-04 20:14:22 KST"
+        },
+        {
           "text_kor": "블랙프라이데이 장전 거래에서 QQQ가 2.4% 상승한 649.22달러를 기록했다. 마벨 6.7%, AMD 5.1% 등 반도체주가 반등을 주도했고 시장은 오후 1시(ET) 조기 마감한다.",
           "text_eng": "QQQ rose 2.4% to $649.22 in Black Friday premarket trading, led by chipmakers such as Marvell (+6.7%) and AMD (+5.1%), ahead of a 1 p.m. ET early close.",
           "text_jpn": "休場明けの米株先物はAI関連株の買いで上昇し、エヌビディアが約2.5%高、AMDが4.5%高、マイクロンが6%高となった。この日は短縮取引で、市場は午後1時(米東部時間)に終了する。",
