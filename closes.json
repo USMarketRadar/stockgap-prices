@@ -1857,6 +1857,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "엔비디아가 분기보고서(10-Q) 제출을 연기할 것이라는 보도에 장중 7.55% 급락했고, 오픈AI 매출 부진 우려로 코어위브·ARM·AMD 등 AI·반도체주도 약세를 보였다.",
+          "text_eng": "Nvidia fell 7.55% on reports it will delay filing its quarterly 10-Q, and OpenAI revenue worries also pushed CoreWeave, ARM and AMD lower.",
+          "text_jpn": "エヌビディアは四半期報告書(10-Q)の提出を延期するとの報道で一時7.55%急落し、OpenAIの売上不振懸念でコアウィーブ、ARM、AMDなども下落した。",
+          "text_spa": "Nvidia cayó un 7,55% tras informes de que retrasará la presentación de su 10-Q trimestral, y la preocupación por los ingresos de OpenAI también hundió a CoreWeave, ARM y AMD.",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261204178700009",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-04 09:58:00 EST",
+          "added_at_kst": "2026-12-05 02:13:24 KST"
+        },
+        {
           "text_kor": "젠슨 황 CEO가 약 12시간 의회 면담에서 일부 칩의 중국 우회 반출을 인정했고, 의원들의 '고의적 외면' 비판 속에 엔비디아 주가가 개장 직후 3.7% 하락했습니다.",
           "text_eng": "After about 12 hours before Congress, Nvidia's Jensen Huang acknowledged some chips were diverted to China; lawmakers accused him of willful blindness and the stock fell 3.7% at the open.",
           "text_jpn": "NVIDIAのジェンスン・フアンCEOは約12時間の議会聴取で一部チップの中国への迂回を認め、議員から「故意の黙認」と批判され、株価は寄り付き直後に3.7%下落しました。",
@@ -19428,6 +19442,20 @@
           "url_spa": null,
           "published_at_et": null,
           "added_at_kst": "2026-12-04 14:15:59 KST"
+        },
+        {
+          "text_kor": "AI 발전에 따른 기존 암호체계 보안 우려로 비트코인이 10.45% 급락해 5만달러 선까지 내렸고, 미국 현물 BTC·ETH ETF에서 8억7090만달러가 순유출됐다.",
+          "text_eng": "Bitcoin fell 10.45% to around $50,000 on fears that AI advances threaten existing cryptography, with $870.9M in net outflows from US spot BTC and ETH ETFs.",
+          "text_jpn": "AIの進展による既存暗号の安全性懸念でビットコインは10.45%急落し5万ドル付近となり、米国の現物BTC・ETH ETFから8億7090万ドルが純流出した。",
+          "text_spa": "Bitcoin cayó un 10,45% hasta cerca de 50.000 dólares por el temor de que la IA amenace la criptografía actual, con salidas netas de 870,9 millones de dólares en los ETF al contado de BTC y ETH en EE. UU.",
+          "source": "블록미디어",
+          "url": "https://www.blockmedia.co.kr/archives/1174616",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-04 04:00:00 EST",
+          "added_at_kst": "2026-12-05 02:13:24 KST"
         },
         {
           "text_kor": "AI·양자컴퓨터가 기존 암호체계를 위협할 수 있다는 우려에 비트코인이 급락해 업비트에서 7000만 원 아래로 내려갔습니다. 2024년 2월 이후 약 2년 10개월 만입니다.",
