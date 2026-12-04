@@ -15885,6 +15885,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "필라델피아 반도체지수(SOX)가 4일 7.03% 급락했고 엔비디아·AMD·브로드컴·인텔이 8% 넘게 하락했다. 3배 레버리지 ETF SOXL은 21.69% 떨어졌으며, 오픈AI 연환산 매출이 내부 목표보다 약 20% 낮다는 보도가 배경이다.",
+          "text_eng": "The Philadelphia Semiconductor Index fell 7.03% on Dec 4, with Nvidia, AMD, Broadcom and Intel down over 8%. The 3x leveraged SOXL ETF dropped 21.69% after reports that OpenAI's annualized revenue ran about 20% below its internal target.",
+          "text_jpn": "12月4日、フィラデルフィア半導体指数(SOX)は7.03%急落し、エヌビディア、AMD、ブロードコム、インテルが8%超下落した。3倍レバレッジETFのSOXLは21.69%下落し、OpenAIの年換算売上高が社内目標を約20%下回ったとの報道が背景にある。",
+          "text_spa": "El índice de semiconductores de Filadelfia cayó un 7,03% el 4 de diciembre, con Nvidia, AMD, Broadcom e Intel retrocediendo más de un 8%. El ETF apalancado SOXL se desplomó un 21,69% tras informes de que los ingresos anualizados de OpenAI quedaron un 20% por debajo de su objetivo interno.",
+          "source": "토큰포스트",
+          "url": "https://www.tokenpost.kr/news/breaking/449411",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-04 12:31:00 EST",
+          "added_at_kst": "2026-12-05 04:14:19 KST"
+        },
+        {
           "text_kor": "골드만삭스의 마이크론 상향에 필라델피아 반도체지수가 3.90% 급등한 10002.29로 마감했고 AMD는 7.14% 올랐다.",
           "text_eng": "The Philadelphia Semiconductor Index jumped 3.90% to 10,002.29 on Goldman's Micron upgrade, with AMD up 7.14%.",
           "text_jpn": "ゴールドマンによるマイクロン格上げでフィラデルフィア半導体指数が3.90%急騰し10002.29で引け、AMDは7.14%上昇した。",
@@ -19414,6 +19428,20 @@
           "url_spa": null,
           "published_at_et": null,
           "added_at_kst": "2026-12-04 14:15:59 KST"
+        },
+        {
+          "text_kor": "AI주 매도세 속에 비트코인이 5만달러선을 시험하며 9주 연속 하락을 앞두고 있다. 미국 현물 ETF에서는 목요일 7억1560만달러가 순유출돼 5월 이후 최대 규모였다.",
+          "text_eng": "Bitcoin is testing the $50,000 level amid an AI stock selloff and is on track for a ninth straight weekly decline. US spot bitcoin ETFs saw $715.6 million in net outflows Thursday, the largest since May.",
+          "text_jpn": "AI株の売りが広がる中、ビットコインは5万ドル水準を試しており、9週連続の下落となる見通し。米国の現物ETFでは木曜に7億1560万ドルの純流出となり、5月以来最大となった。",
+          "text_spa": "Bitcoin pone a prueba los 50.000 dólares en medio de la venta de acciones de IA y se encamina a su novena caída semanal consecutiva. Los ETF spot de bitcoin en EE. UU. registraron salidas netas de 715,6 millones de dólares el jueves, las mayores desde mayo.",
+          "source": "코인데스크코리아",
+          "url": "https://www.coindesk.com/ko/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-04 06:55:00 EST",
+          "added_at_kst": "2026-12-05 04:14:19 KST"
         },
         {
           "text_kor": "AI 발전에 따른 기존 암호체계 보안 우려로 비트코인이 10.45% 급락해 5만달러 선까지 내렸고, 미국 현물 BTC·ETH ETF에서 8억7090만달러가 순유출됐다.",
