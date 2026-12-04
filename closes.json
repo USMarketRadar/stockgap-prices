@@ -2051,20 +2051,6 @@
           "url_spa": null,
           "published_at_et": null,
           "added_at_kst": "2026-12-04 20:14:22 KST"
-        },
-        {
-          "text_kor": "블랙프라이데이 장전 거래에서 QQQ가 2.4% 상승한 649.22달러를 기록했다. 마벨 6.7%, AMD 5.1% 등 반도체주가 반등을 주도했고 시장은 오후 1시(ET) 조기 마감한다.",
-          "text_eng": "QQQ rose 2.4% to $649.22 in Black Friday premarket trading, led by chipmakers such as Marvell (+6.7%) and AMD (+5.1%), ahead of a 1 p.m. ET early close.",
-          "text_jpn": "休場明けの米株先物はAI関連株の買いで上昇し、エヌビディアが約2.5%高、AMDが4.5%高、マイクロンが6%高となった。この日は短縮取引で、市場は午後1時(米東部時間)に終了する。",
-          "text_spa": "QQQ subió un 2,4% hasta 649,22 dólares en el premercado del Viernes Negro, liderado por chips como Marvell (+6,7%) y AMD (+5,1%), antes del cierre anticipado a la 1 p.m. (ET).",
-          "source": "Wall Street Observer",
-          "url": "https://wallstreetobserver.com/articles/stock-market-black-friday-chips",
-          "source_jpn": "みんかぶ",
-          "url_jpn": "https://fx.minkabu.jp/news/385633",
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-27 08:10:00 EST",
-          "added_at_kst": "2026-11-28 01:12:43 KST"
         }
       ]
     },
@@ -2140,20 +2126,6 @@
           "url_spa": null,
           "published_at_et": "2026-11-27 16:42:01 EST",
           "added_at_kst": "2026-11-30 14:20:52 KST"
-        },
-        {
-          "text_kor": "샌디스크가 블랙프라이데이 단축장 초반 6.2% 급등했다. RSI 약 27의 과매도와 PER 약 4.7배의 낮은 밸류에이션, 키옥시아의 엔비디아 연계 SSD 검증 소식이 반등 배경으로 꼽혔다.",
-          "text_eng": "Sandisk jumped 6.2% early in the Black Friday shortened session, helped by an RSI near 27 (oversold), a trailing P/E of about 4.7x and Kioxia's Nvidia-linked SSD proof of concept.",
-          "text_jpn": "サンディスク株はブラックフライデーの短縮取引序盤に6.2%急伸した。RSI約27の売られ過ぎ、PER約4.7倍の割安感、キオクシアのエヌビディア連携SSD検証が背景とされた。",
-          "text_spa": "Sandisk se disparó un 6,2% al inicio de la sesión reducida del Viernes Negro, impulsada por un RSI cercano a 27 (sobreventa), un PER de unas 4,7 veces y la prueba de concepto de Kioxia con SSD y Nvidia.",
-          "source": "Investing.com 한국어",
-          "url": "https://kr.investing.com/news/stock-market-news/article-93CH-2191956",
-          "source_jpn": "Investing.com 日本語",
-          "url_jpn": "https://jp.investing.com/news/stock-market-news/article-93CH-1772277",
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-27 09:44:00 EST",
-          "added_at_kst": "2026-11-28 01:12:43 KST"
         }
       ]
     },
@@ -16011,10 +15983,10 @@
           "added_at_kst": "2026-11-28 03:15:50 KST"
         },
         {
-          "text_kor": "서학개미가 최근 한 달 SOXL을 약 24억 달러(약 3조2천억원) 순매수해 1위에 올랐지만, SOXL은 사상 최고가 대비 약 89% 하락한 상태입니다. 하나증권은 AI 인프라 고객 발주 지속성이 확인되기 전까지 단기 반등과 추세 회복을 구분해야 한다고 밝혔습니다.",
-          "text_eng": "Korean retail investors were the top net buyers of SOXL over the past month at about $2.4B (roughly 3.2 trillion won), even though SOXL is down about 89% from its record high. Hana Securities said short-term rebounds should be distinguished from a trend recovery until AI-infrastructure order durability is confirmed.",
-          "text_jpn": "韓国の個人投資家は直近1カ月でSOXLを約24億ドル(約3.2兆ウォン)純買いして1位となりましたが、SOXLは史上最高値から約89%下落しています。ハナ証券は、AIインフラの受注継続性が確認されるまで、短期的な反発とトレンド回復を区別すべきだと述べました。",
-          "text_spa": "Los inversores minoristas coreanos fueron los mayores compradores netos de SOXL en el último mes, con unos 2.400 millones de dólares (unos 3,2 billones de wones), aunque SOXL cae cerca de un 89% desde su máximo histórico. Hana Securities advirtió que hay que distinguir entre un rebote a corto plazo y una recuperación de tendencia hasta confirmar la continuidad de los pedidos de infraestructura de IA.",
+          "text_kor": "SOXL은 6월 고점 대비 약 90% 하락했지만 국내 투자자가 최근 한 달 약 24억달러를 순매수해 1위를 기록했다. AI 수요 둔화와 코어위브 부도 위험이 부담이라는 분석이다.",
+          "text_eng": "SOXL is down about 90% from its June peak, yet Korean investors were top net buyers with roughly $2.4B over the past month. Analysts cite AI demand worries and CoreWeave default risk as headwinds.",
+          "text_jpn": "SOXLは6月の高値から約90%下落したが、韓国の投資家は直近1カ月で約24億ドルを買い越し1位となった。AI需要の鈍化懸念とコアウィーブの債務不履行リスクが重荷との分析。",
+          "text_spa": "SOXL cae cerca de un 90% desde su máximo de junio, pero los inversores coreanos fueron los mayores compradores netos con unos 2.400 millones de dólares en el último mes. Los analistas señalan las dudas sobre la demanda de IA y el riesgo de impago de CoreWeave.",
           "source": "뉴데일리",
           "url": "https://biz.newdaily.co.kr/site/data/html/2026/11/27/2026112750070.html",
           "source_jpn": null,
@@ -16022,7 +15994,7 @@
           "source_spa": null,
           "url_spa": null,
           "published_at_et": "2026-11-26 19:55:00 EST",
-          "added_at_kst": "2026-11-28 02:08:39 KST"
+          "added_at_kst": "2026-11-30 18:14:36 KST"
         }
       ]
     },
@@ -20156,20 +20128,6 @@
           "url_spa": null,
           "published_at_et": "2026-11-27 07:30:00 EST",
           "added_at_kst": "2026-11-28 03:15:50 KST"
-        },
-        {
-          "text_kor": "27일 비트코인은 6만1654달러로 올랐지만 공포·탐욕지수는 11점으로 '극도의 공포'에 머물렀다. 미국 현물 ETF는 7거래일 연속 순유출됐고 약 70억달러 옵션이 만기를 맞았다.",
-          "text_eng": "Bitcoin rose to $61,654 on Nov. 27, but the Fear & Greed Index stayed at 11 (extreme fear). US spot ETFs saw a seventh straight session of outflows as about $7 billion of options expired.",
-          "text_jpn": "ビットコインは27日に6万1654ドルへ上昇したが、恐怖・強欲指数は11の「極度の恐怖」にとどまった。米国の現物ETFは7営業日連続で純流出となり、約70億ドルのオプションが満期を迎えた。",
-          "text_spa": "Bitcoin subió a 61.654 dólares el 27 de noviembre, pero el índice de miedo y codicia se mantuvo en 11 (miedo extremo). Los ETF spot de EE. UU. sumaron siete sesiones seguidas de salidas y vencieron unos 7.000 millones de dólares en opciones.",
-          "source": "블록미디어",
-          "url": "https://www.blockmedia.co.kr/archives/1171495",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-27 04:00:00 EST",
-          "added_at_kst": "2026-11-28 01:12:43 KST"
         }
       ]
     }
