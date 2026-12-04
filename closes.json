@@ -1,7 +1,7 @@
 {
   "close_date": "2026-12-03",
   "source": "stock_gap_finance_v7_quote.regularMarketPrice",
-  "fetched_at_kst": "2026-12-04T12:13:50.866398+09:00",
+  "fetched_at_kst": "2026-12-04T14:15:00.895758+09:00",
   "quotes": {
     "CVCO": {
       "close": 691.38,
@@ -15968,20 +15968,6 @@
           "added_at_kst": "2026-12-01 04:19:39 KST"
         },
         {
-          "text_kor": "키옥시아가 엔비디아와 SSD 기반 GPU 메모리 확장 실증을 발표하며 최대 14% 급등해 반도체주가 반등했고, 3배 레버리지 SOXL 토큰도 상승했습니다.",
-          "text_eng": "Kioxia jumped as much as 14% after announcing an Nvidia SSD-based GPU memory expansion proof of concept, lifting chip stocks and the 3x-leveraged SOXL token.",
-          "text_jpn": "キオクシアがNVIDIAとのSSD活用によるGPUメモリ拡張の実証開始を発表して一時14%急騰し、半導体株が反発しました。",
-          "text_spa": "Kioxia subió hasta un 14% tras anunciar con Nvidia una prueba de concepto para ampliar la memoria de GPU con SSD, y los chips rebotaron.",
-          "source": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/kioxia-jumps-14-after-nvidia-collaboration-as-chip-stocks-rebound-5052074",
-          "source_jpn": "Investing.com Japan",
-          "url_jpn": "https://jp.investing.com/news/stock-market-news/article-1771504",
-          "source_spa": "Investing.com España",
-          "url_spa": "https://es.investing.com/news/stock-market-news/kioxia-sube-un-14-tras-colaborar-con-nvidia-mientras-los-valores-de-chips-rebotan-3944508",
-          "published_at_et": null,
-          "added_at_kst": "2026-11-27 13:15:03 KST"
-        },
-        {
           "text_kor": "JP모건은 AI주 매도세가 1단계 막바지에 접어들었을 수 있다고 진단했고, 11월 27일 반도체주는 강세 출발 후 상승폭을 일부 반납하며 샌디스크 10%, SK하이닉스 4%, 마이크론 약 4% 올랐습니다. 필라델피아 반도체지수는 월요일 급등분의 약 70%를 이틀 만에 반납한 상태입니다.",
           "text_eng": "JPMorgan said the AI-stock selloff may be nearing the end of its first phase; on Nov. 27 chip stocks opened strong then gave back some gains, with SanDisk up about 10% and SK Hynix and Micron about 4%. The SOX index had surrendered roughly 70% of Monday's surge in two sessions.",
           "text_jpn": "JPモルガンはAI株の売りが第1段階の終盤に近づいている可能性があると指摘した。11月27日の半導体株は強く始まった後に上げ幅を縮小し、サンディスクが約10%、SKハイニックスとマイクロンが約4%上昇した。フィラデルフィア半導体指数は月曜の急騰分の約70%を2日間で失っていた。",
@@ -20141,20 +20127,6 @@
           "url_spa": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-recupera-hasta-los-61500-dolares-y-apunta-a-su-primera-semana-positiva-en-8-3944969",
           "published_at_et": "2026-11-27 00:52:00 EST",
           "added_at_kst": "2026-11-27 17:13:51 KST"
-        },
-        {
-          "text_kor": "스위스 최초의 비트코인 현물 ETF가 SIX에 상장됐고, 비트코인은 미국 현물 ETF의 역대 최대 월간 순유출 속에서도 6만 달러선을 지켰습니다.",
-          "text_eng": "Switzerland's first spot Bitcoin ETF listed on SIX while Bitcoin held around $60,000 despite record monthly US spot ETF outflows.",
-          "text_jpn": "スイス初の現物ビットコインETF「BBIT」がSIXに上場しました。ビットコインは米現物ETFの過去最大の月間流出の中でも6万ドル近辺を維持しています。",
-          "text_spa": "El primer ETF spot de bitcoin de Suiza, BBIT, debutó en SIX mientras bitcoin se mantiene cerca de 60.000 dólares pese a las mayores salidas mensuales de los ETF spot de EE. UU.",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202611271052191251",
-          "source_jpn": "Bitcoin News Japan",
-          "url_jpn": "https://news.bitcoin.com/ja/crypto-news/suisu-hatsu-supotto-bitto-koin-etf-350btc-o-hoyu-shi-six-ni-jojo/",
-          "source_spa": "Cointelegraph en Español",
-          "url_spa": "https://cointelegraph.es/markets/bit-debuts-switzerlands-first-spot-bitcoin-etf",
-          "published_at_et": "2026-11-26 20:52:20 EST",
-          "added_at_kst": "2026-11-27 13:15:03 KST"
         }
       ]
     }
