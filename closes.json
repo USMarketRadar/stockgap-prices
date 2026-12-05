@@ -15291,6 +15291,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "미국 비트코인 현물 ETF에서 하루 약 7억1,600만 달러가 순유출됐다.",
+          "text_eng": "US spot Bitcoin ETFs saw about $716 million in net outflows in a single day.",
+          "text_jpn": "米国のビットコイン現物ETFから1日で約7億1,600万ドルが純流出した。",
+          "text_spa": "Los ETF de bitcoin al contado de EE. UU. registraron salidas netas de unos 716 millones de dólares en un solo día.",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": null,
+          "added_at_kst": "2026-12-05 18:22:08 KST"
+        },
+        {
           "text_kor": "비트코인이 5만 달러에 이어 4만5000달러선까지 무너지며 24시간 기준 약 15% 급락했습니다.",
           "text_eng": "Bitcoin fell below $50,000 and then $45,000, down about 15% over 24 hours.",
           "text_jpn": "ビットコインは5万ドル、続いて4万5000ドルを割り込み、24時間で約15%下落しました。",
@@ -19441,6 +19455,34 @@
           "url_spa": null,
           "published_at_et": "2026-12-04 19:00:39 EST",
           "added_at_kst": "2026-12-05 10:22:58 KST"
+        },
+        {
+          "text_kor": "양자컴 공포에 비트코인이 14% 급락해 4만달러대로 내려앉았다.",
+          "text_eng": "Bitcoin plunged about 14% to the $40,000s on quantum-computing fears.",
+          "text_jpn": "量子コンピューターへの懸念でビットコインは約14%急落し、4万ドル台となった。",
+          "text_spa": "El bitcoin se desplomó cerca de un 14% hasta los 40.000 dólares por el temor a la computación cuántica.",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612050821552883",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-04 18:21:55 EST",
+          "added_at_kst": "2026-12-05 18:22:08 KST"
+        },
+        {
+          "text_kor": "비트코인이 5만달러 선이 무너졌고 머스크는 '지금은 안전하다'고 밝혔다.",
+          "text_eng": "Bitcoin broke below $50,000 as Elon Musk said it is 'safe for now'.",
+          "text_jpn": "ビットコインは5万ドルを割り込み、マスク氏は「今は安全」と述べた。",
+          "text_spa": "El bitcoin cayó por debajo de 50.000 dólares mientras Musk dijo que 'por ahora es seguro'.",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/world/2026/12/05/2026120506232444432",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-04 16:30:23 EST",
+          "added_at_kst": "2026-12-05 18:22:08 KST"
         },
         {
           "text_kor": "AI·양자컴퓨터의 암호 해독 우려로 비트코인이 5만 달러 선이 무너지며 2년 4개월 만에 최저로 떨어졌다.",
