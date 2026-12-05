@@ -19445,6 +19445,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "AI·양자컴퓨터 위협 우려와 레버리지 청산이 겹치며 비트코인이 4만5000달러선을 내주고 한때 4만1666달러까지 밀렸습니다.",
+          "text_eng": "Bitcoin broke below $45,000 and touched $41,666 as AI/quantum-computing fears and leveraged liquidations compounded the selloff.",
+          "text_jpn": "AI・量子コンピューターへの懸念とレバレッジ清算が重なり、ビットコインは4万5000ドルを割り込み一時4万1666ドルまで下落した。",
+          "text_spa": "Bitcoin cayó por debajo de 45.000 dólares y llegó a tocar 41.666 por el temor a la IA y la computación cuántica y las liquidaciones apalancadas.",
+          "source": "시사저널",
+          "url": "https://www.sisajournal.com/news/articleView.html?idxno=396472",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-05 00:06:00 EST",
+          "added_at_kst": "2026-12-05 14:20:33 KST"
+        },
+        {
           "text_kor": "AI·양자컴퓨터가 암호체계를 위협할 수 있다는 우려와 ETF 자금 이탈로 비트코인이 4만5000달러 아래로 급락하며 대량 청산이 발생했습니다.",
           "text_eng": "Bitcoin plunged below $45,000 on fears that AI and quantum computing could weaken crypto security, alongside ETF outflows and heavy liquidations.",
           "text_jpn": "AIや量子コンピューターが暗号の安全性を脅かすとの懸念とETF資金流出でビットコインは4万5000ドルを割り込み、大量の清算が発生しました。",
