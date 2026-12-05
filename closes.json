@@ -1,7 +1,7 @@
 {
   "close_date": "2026-12-04",
   "source": "stock_gap_finance_v7_quote.regularMarketPrice",
-  "fetched_at_kst": "2026-12-05T14:19:38.288943+09:00",
+  "fetched_at_kst": "2026-12-05T16:16:16.267552+09:00",
   "quotes": {
     "CVCO": {
       "close": 698.99,
@@ -91,22 +91,7 @@
       "close": 12.37,
       "close_time_et": "2026-12-04 16:00:00 EST",
       "currency": "USD",
-      "news": [
-        {
-          "text_kor": "리버티 글로벌 B주는 11월 24일 회사 뉴스 없이 6.2% 하락했음.",
-          "text_eng": "Liberty Global Class B fell 6.2% on Nov. 24 without company news.",
-          "text_jpn": "リバティ・グローバルB株は11月24日、企業ニュースなしに6.2%下落した。",
-          "text_spa": "Las acciones Clase B de Liberty Global cayeron un 6,2% el 24 de nov. sin noticias de la empresa.",
-          "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/liberty-global-lbtyb-stock-down-173102557.html",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-24 12:31:02 EST",
-          "added_at_kst": "2026-11-28 16:11:21 KST"
-        }
-      ]
+      "news": []
     },
     "FCBC": {
       "close": 42.28,
@@ -3683,22 +3668,7 @@
       "close": 47.09,
       "close_time_et": "2026-12-04 13:44:36 EST",
       "currency": "USD",
-      "news": [
-        {
-          "text_kor": "11월 24일 하락은 거래가 드문 B주가 A주 하락을 뒤늦게 따라간 것으로, 회사 고유 재료는 없었음.",
-          "text_eng": "Nov. 24 sell-off: thinly traded Class B shares caught up with the Class A decline, with no company-specific news.",
-          "text_jpn": "11月24日の下落は、取引の薄いB株がA株の下落に遅れて追随したもので、企業固有の材料はなかった。",
-          "text_spa": "La caída del 24 de nov. fue las acciones Clase B, poco negociadas, alcanzando la baja de la Clase A, sin noticias específicas de la empresa.",
-          "source": "Tickeron",
-          "url": "https://tickeron.com/blogs/why-is-john-wiley-sons-inc-wlyb-stock-down-9-32-today-45956/",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-24 11:20:24 EST",
-          "added_at_kst": "2026-11-28 16:11:21 KST"
-        }
-      ]
+      "news": []
     },
     "SSMR": {
       "close": 13.87,
@@ -20129,34 +20099,6 @@
           "url_spa": null,
           "published_at_et": "2026-11-28 19:00:00 EST",
           "added_at_kst": "2026-11-30 04:10:14 KST"
-        },
-        {
-          "text_kor": "11월 28일 비트코인은 약 59,915달러로 24시간 기준 2.19% 하락하며 6만 달러 아래에 머물렀음.",
-          "text_eng": "Bitcoin traded near $59,915 on Nov. 28, down 2.19% in 24 hours and below $60,000.",
-          "text_jpn": "11月28日、ビットコインは24時間で2.19%下落し、約59,915ドルで6万ドルを割り込んでいる。",
-          "text_spa": "El 28 de nov. Bitcoin cotizaba cerca de 59.915 dólares, con una baja del 2,19% en 24 horas, por debajo de 60.000.",
-          "source": "토큰포스트",
-          "url": "https://www.tokenpost.kr/news/briefing/445724",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-27 22:02:00 EST",
-          "added_at_kst": "2026-11-28 16:11:22 KST"
-        },
-        {
-          "text_kor": "블랙프라이데이 증시는 반등했지만 비트코인은 엇갈렸고, 현물 ETF는 11월 약 53.9억 달러 순유출을 기록했음.",
-          "text_eng": "Stocks rebounded on Black Friday while Bitcoin diverged; spot ETFs logged about $5.39B of net outflows in November.",
-          "text_jpn": "ブラックフライデーに株式は反発したがビットコインは逆行し、11月の現物ETFは約53.9億ドルの純流出となった。",
-          "text_spa": "Las bolsas rebotaron en el Black Friday pero Bitcoin se desacopló; los ETF spot registraron salidas netas de unos 5.390 millones de dólares en noviembre.",
-          "source": "큐비랩",
-          "url": "https://qblab.kr/posts/261128-black-friday-decouple-etf-outflow/",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-27 10:00:00 EST",
-          "added_at_kst": "2026-11-28 16:11:22 KST"
         }
       ]
     }
