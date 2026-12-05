@@ -1842,6 +1842,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "엔비디아가 재무보고 내부통제의 중대한 결함과 젠슨 황 CEO 관련 이사회 조사로 분기보고서(10-Q) 제출을 12월 9일로 연기했다. 4일 정규장 주가는 7.8% 하락했다.",
+          "text_eng": "Nvidia delayed its quarterly 10-Q filing to Dec 9, citing a material weakness in internal controls and a board investigation tied to CEO Jensen Huang. The stock fell 7.8% in Friday's regular session.",
+          "text_jpn": "エヌビディアは財務報告の内部統制の重大な不備とジェンスン・フアンCEOを巡る取締役会調査を理由に、四半期報告書(10-Q)の提出を12月9日に延期した。4日の通常取引で株価は7.8%下落した。",
+          "text_spa": "Nvidia aplazó hasta el 9 de diciembre la presentación de su informe trimestral 10-Q por una debilidad material en sus controles internos y una investigación del consejo vinculada al CEO Jensen Huang. La acción cayó un 7,8% en la sesión regular del viernes.",
+          "source": "MBN",
+          "url": "https://www.mbn.co.kr/news/world/5234700",
+          "source_jpn": "株探ニュース",
+          "url_jpn": "https://kabutan.jp/news/marketnews/?b=n202612050080",
+          "source_spa": "Capital.es",
+          "url_spa": "https://capital.es/empresas/nvidia-retrasa-su-informe-trimestral-y-reconoce-deficiencias-en-sus-controles-financieros/240901/",
+          "published_at_et": "2026-12-04 19:25:00 EST",
+          "added_at_kst": "2026-12-05 20:22:27 KST"
+        },
+        {
           "text_kor": "엔비디아가 분기 보고서(10-Q) 제출을 연기하고 오픈AI 매출 우려가 겹치며 7.81% 급락한 138.81달러로 마감했다.",
           "text_eng": "Nvidia fell 7.81% to $138.81 after delaying its 10-Q filing, compounded by OpenAI revenue worries.",
           "text_jpn": "エヌビディアは10-Q提出の延期とOpenAIの売上懸念が重なり、7.81%急落の138.81ドルで引けた。",
@@ -6451,6 +6465,20 @@
           "url_spa": null,
           "published_at_et": null,
           "added_at_kst": "2026-12-05 10:22:57 KST"
+        },
+        {
+          "text_kor": "삼성전자가 데이터센터 냉각 업체 모덱서스(옛 모딘)를 약 150억 달러 현금에 인수하는 협상을 막바지 단계로 진행 중이라는 블룸버그 보도에 시간외에서 주가가 60% 넘게 급등했다. 발표는 이르면 다음 주 나올 수 있으나 아직 확정되지 않았다.",
+          "text_eng": "Shares of Modexus (formerly Modine) surged over 60% after hours on a Bloomberg report that Samsung is in advanced talks to buy the data-center cooling maker for about $15B in cash. An announcement could come as soon as next week; it is unconfirmed.",
+          "text_jpn": "サムスン電子がデータセンター冷却大手Modexus(旧モダイン)を約150億ドルの現金で買収する交渉が最終段階にあるとのブルームバーグ報道を受け、時間外で株価が60%超急騰した。発表は早ければ来週だが、未確認である。",
+          "text_spa": "Las acciones de Modexus (antes Modine) se dispararon más de un 60% fuera de horario tras un informe de Bloomberg según el cual Samsung negocia la compra de la empresa de refrigeración de centros de datos por unos 15.000 millones de dólares en efectivo. El anuncio podría llegar la próxima semana y no está confirmado.",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261205012700009",
+          "source_jpn": "Investing.com Japan",
+          "url_jpn": "https://jp.investing.com/news/stock-market-news/article-1780161",
+          "source_spa": "Investing.com España",
+          "url_spa": "https://es.investing.com/news/stock-market-news/acciones-de-modexus-se-disparan-ante-rumor-de-compra-por-samsung-de-15000-millones-de-dolares-3954314",
+          "published_at_et": "2026-12-04 17:16:45 EST",
+          "added_at_kst": "2026-12-05 20:22:27 KST"
         }
       ]
     },
@@ -15305,6 +15333,20 @@
           "added_at_kst": "2026-12-05 18:22:08 KST"
         },
         {
+          "text_kor": "12월 4일 미국 비트코인 현물 ETF는 5억3,560만 달러 순유출을 기록했고, 블랙록 IBIT에서만 5억2,835만 달러가 빠져나갔다.",
+          "text_eng": "US spot Bitcoin ETFs recorded $535.6M of net outflows on Dec 4, with BlackRock's IBIT alone losing $528.35M.",
+          "text_jpn": "12月4日の米ビットコイン現物ETFは5億3,560万ドルの純流出となり、ブラックロックのIBITだけで5億2,835万ドルが流出した。",
+          "text_spa": "Los ETF de bitcoin al contado de EE. UU. registraron salidas netas de 535,6 millones de dólares el 4 de diciembre; solo el IBIT de BlackRock perdió 528,35 millones.",
+          "source": "토큰포스트",
+          "url": "https://www.tokenpost.kr/news/cryptocurrency/449773",
+          "source_jpn": "CRYPTO TIMES",
+          "url_jpn": "https://crypto-times.jp/news-bitcoin-etf-outflow-1-25b-two-days-ibit/",
+          "source_spa": "KuCoin",
+          "url_spa": "https://www.kucoin.com/es/news/flash/bitcoin-spot-etfs-see-536m-net-outflow-on-dec-4-blackrock-s-ibit-leads",
+          "published_at_et": "2026-12-05 01:00:00 EST",
+          "added_at_kst": "2026-12-05 20:22:27 KST"
+        },
+        {
           "text_kor": "비트코인이 5만 달러에 이어 4만5000달러선까지 무너지며 24시간 기준 약 15% 급락했습니다.",
           "text_eng": "Bitcoin fell below $50,000 and then $45,000, down about 15% over 24 hours.",
           "text_jpn": "ビットコインは5万ドル、続いて4万5000ドルを割り込み、24時間で約15%下落しました。",
@@ -19429,6 +19471,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "비트코인이 5일 오전 코인베이스에서 4만2,000달러 아래로 급락한 뒤 오후 4만4,500달러 안팎으로 반등했다.",
+          "text_eng": "Bitcoin briefly fell below $42,000 on Coinbase on Dec 5 before rebounding to around $44,500.",
+          "text_jpn": "ビットコインは12月5日、コインベースで一時4万2,000ドルを割り込んだ後、4万4,500ドル前後まで反発した。",
+          "text_spa": "Bitcoin cayó brevemente por debajo de 42.000 dólares en Coinbase el 5 de diciembre antes de rebotar hasta unos 44.500.",
+          "source": "토큰포스트",
+          "url": "https://www.tokenpost.kr/news/breaking/449822",
+          "source_jpn": "PANews",
+          "url_jpn": "https://www.panewslab.com/ja/articles/01a2436b-796c-7058-810d-1dcd81b66847",
+          "source_spa": "HTX",
+          "url_spa": "https://www.htx.com/es-es/news/shocking-news-upon-waking-up-bitcoin-plummets-to-42000-anoth-Yi6ZwZ2d/",
+          "published_at_et": "2026-12-05 03:28:00 EST",
+          "added_at_kst": "2026-12-05 20:22:29 KST"
+        },
+        {
           "text_kor": "AI·양자컴퓨터 위협 우려와 레버리지 청산이 겹치며 비트코인이 4만5000달러선을 내주고 한때 4만1666달러까지 밀렸습니다.",
           "text_eng": "Bitcoin broke below $45,000 and touched $41,666 as AI/quantum-computing fears and leveraged liquidations compounded the selloff.",
           "text_jpn": "AI・量子コンピューターへの懸念とレバレッジ清算が重なり、ビットコインは4万5000ドルを割り込み一時4万1666ドルまで下落した。",
@@ -19441,6 +19497,20 @@
           "url_spa": null,
           "published_at_et": "2026-12-05 00:06:00 EST",
           "added_at_kst": "2026-12-05 14:20:33 KST"
+        },
+        {
+          "text_kor": "비트코인이 한때 4만1,666달러까지 급락했으며 주요 거래소에서 2시간 동안 9억 달러 넘는 롱 포지션이 청산됐다. AI의 암호 해독설은 확인되지 않았다.",
+          "text_eng": "Bitcoin plunged as low as $41,666 with over $900M of long positions liquidated in two hours; rumors of AI breaking its cryptography are unconfirmed.",
+          "text_jpn": "ビットコインは一時4万1,666ドルまで急落し、2時間で9億ドル超のロングが清算された。AIが暗号を解読したとの噂は未確認である。",
+          "text_spa": "Bitcoin llegó a caer hasta 41.666 dólares y se liquidaron más de 900 millones en posiciones largas en dos horas; los rumores de que la IA rompió su criptografía no están confirmados.",
+          "source": "이코노미블록",
+          "url": "https://economybloc.com/article/130032/",
+          "source_jpn": "PANews",
+          "url_jpn": "https://www.panewslab.com/ja/articles/01a24508-2795-7697-b9c4-6e162411f45a",
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-04 20:52:00 EST",
+          "added_at_kst": "2026-12-05 20:22:29 KST"
         },
         {
           "text_kor": "AI·양자컴퓨터가 암호체계를 위협할 수 있다는 우려와 ETF 자금 이탈로 비트코인이 4만5000달러 아래로 급락하며 대량 청산이 발생했습니다.",
