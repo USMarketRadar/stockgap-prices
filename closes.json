@@ -12545,6 +12545,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "양자컴퓨팅 암호 위협 우려와 비트코인 5만 달러대 급락 여파로 가상자산 관련주가 동반 급락했고, 3일 정규장에서 MSTR은 15.49%, COIN은 9.92% 하락했다.",
+          "text_eng": "Crypto-linked stocks sold off on quantum-computing cryptography fears and bitcoin's slide toward $50,000; MSTR fell 15.49% and COIN 9.92% in the Dec. 3 regular session.",
+          "text_jpn": "量子コンピューティングによる暗号の脅威への懸念とビットコインの5万ドル台への急落を受け、暗号資産関連株が軒並み急落し、3日の通常取引でMSTRは15.49%、COINは9.92%下落した。",
+          "text_spa": "Por los temores a que la computación cuántica amenace la criptografía y la caída del bitcoin hacia los 50.000 dólares, las acciones ligadas a las criptomonedas se desplomaron; el 3 de diciembre MSTR cayó 15,49% y COIN 9,92%.",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/stock/2026/12/04/2026120414352628165",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-04 00:52:00 EST",
+          "added_at_kst": "2026-12-05 22:21:20 KST"
+        },
+        {
           "text_kor": "MSCI 지수 제외를 앞두고 스트래티지가 1,195 BTC(약 7,150만 달러)를 추가 매수해 총 852,500 BTC를 보유하게 됐다. 11월 30일 종가는 79.55달러(-2.54%)였다.",
           "text_eng": "Ahead of its MSCI index removal, Strategy bought another 1,195 BTC (~$71.5M), bringing holdings to 852,500 BTC; MSTR closed at $79.55 (-2.54%) on Nov. 30.",
           "text_jpn": "MSCI指数除外を控え、ストラテジーは1,195BTC(約7,150万ドル)を買い増し、保有総量は852,500BTCとなった。MSTRの11月30日終値は79.55ドル(-2.54%)。",
@@ -19483,6 +19497,20 @@
           "url_spa": "https://www.htx.com/es-es/news/shocking-news-upon-waking-up-bitcoin-plummets-to-42000-anoth-Yi6ZwZ2d/",
           "published_at_et": "2026-12-05 03:28:00 EST",
           "added_at_kst": "2026-12-05 20:22:29 KST"
+        },
+        {
+          "text_kor": "비트코인이 토요일 13% 급락해 4만5,000달러 아래로 내려가며 2024년 2월 이후 최저를 기록했다. 양자컴퓨팅 암호 위협 우려와 ETF 자금 유출, 약 36억 달러 규모 강제 청산이 겹쳤다.",
+          "text_eng": "Bitcoin fell 13% on Saturday below $45,000, its lowest since February 2024, as quantum-computing concerns, ETF outflows and about $3.6 billion in liquidations hit the market.",
+          "text_jpn": "ビットコインは5日、量子コンピューターによる暗号への懸念、ETFからの資金流出、約36億ドルの強制決済が重なり、4万5,000ドルを割り込んで2024年2月以来の安値を付けた。",
+          "text_spa": "El bitcoin cayó un 13% el sábado por debajo de 45.000 dólares, su nivel más bajo desde febrero de 2024, por los temores cuánticos, las salidas de ETF y unos 3.600 millones de dólares en liquidaciones.",
+          "source": "Investing.com 한국어",
+          "url": "https://kr.investing.com/news/cryptocurrency-news/article-2200375",
+          "source_jpn": "Investing.com Japan",
+          "url_jpn": "https://jp.investing.com/news/cryptocurrency-news/article-1780384",
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-05 01:47:00 EST",
+          "added_at_kst": "2026-12-05 22:21:21 KST"
         },
         {
           "text_kor": "AI·양자컴퓨터 위협 우려와 레버리지 청산이 겹치며 비트코인이 4만5000달러선을 내주고 한때 4만1666달러까지 밀렸습니다.",
