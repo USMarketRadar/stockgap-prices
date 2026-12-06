@@ -1,0 +1,52 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "metric": "monex_cash_turnover",
+  "period": "week",
+  "from": "2026-11-23",
+  "asOf": "2026-11-27",
+  "source": "Monex Securities / マネックス証券",
+  "sourceUrl": "https://mxp1.monex.co.jp/mst/servlet/ITS/ucu/UsMarketInfoGST",
+  "rows": [
+    {
+      "ticker": "NVDA",
+      "amount": null
+    },
+    {
+      "ticker": "ANT",
+      "amount": null
+    },
+    {
+      "ticker": "SNDK",
+      "amount": null
+    },
+    {
+      "ticker": "TSLA",
+      "amount": null
+    },
+    {
+      "ticker": "LITE",
+      "amount": null
+    },
+    {
+      "ticker": "NBIS",
+      "amount": null
+    },
+    {
+      "ticker": "SPCX",
+      "amount": null
+    },
+    {
+      "ticker": "MU",
+      "amount": null
+    },
+    {
+      "ticker": "GOOGL",
+      "amount": null
+    },
+    {
+      "ticker": "AAPL",
+      "amount": null
+    }
+  ]
+}

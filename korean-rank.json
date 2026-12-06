@@ -1,0 +1,52 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "metric": "buy_sell_settlement",
+  "period": "day",
+  "asOf": "2026-12-04",
+  "tradeDate": "2026-12-03",
+  "source": "KSD SEIBro / 고래픽 (Grpick)",
+  "sourceUrl": "https://grpick.com/whales/korean-retail?date=2026-12-03",
+  "rows": [
+    {
+      "ticker": "SOXL",
+      "amount": null
+    },
+    {
+      "ticker": "NVDA",
+      "amount": null
+    },
+    {
+      "ticker": "SOXS",
+      "amount": null
+    },
+    {
+      "ticker": "TSLA",
+      "amount": null
+    },
+    {
+      "ticker": "PANW",
+      "amount": null
+    },
+    {
+      "ticker": "ANT",
+      "amount": null
+    },
+    {
+      "ticker": "MSFT",
+      "amount": null
+    },
+    {
+      "ticker": "AMZN",
+      "amount": null
+    },
+    {
+      "ticker": "GOOGL",
+      "amount": null
+    },
+    {
+      "ticker": "MU",
+      "amount": null
+    }
+  ]
+}
