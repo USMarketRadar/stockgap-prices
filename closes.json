@@ -2029,22 +2029,7 @@
       "close": 410.65,
       "close_time_et": "2026-12-04 16:00:01 EST",
       "currency": "USD",
-      "news": [
-        {
-          "text_kor": "CLSA가 테슬라와 스페이스X의 합병 기대감을 반영해 목표주가를 400달러에서 520달러로 올렸고, 테슬라는 4~5% 상승했습니다.",
-          "text_eng": "CLSA raised its Tesla price target from $400 to $520 on expectations of a merger with SpaceX, and the stock rose about 4–5%.",
-          "text_jpn": "CLSAはスペースXとの合併期待を反映してテスラの目標株価を400ドルから520ドルに引き上げ、株価は4~5%上昇しました。",
-          "text_spa": "CLSA elevó el precio objetivo de Tesla de 400 a 520 dólares ante las expectativas de fusión con SpaceX, y la acción subió entre un 4% y un 5%.",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/202611300248i",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-30 09:05:00 EST",
-          "added_at_kst": "2026-12-01 06:12:51 KST"
-        }
-      ]
+      "news": []
     },
     "QQQ": {
       "close": 654.41,
@@ -2097,48 +2082,6 @@
           "url_spa": null,
           "published_at_et": "2026-12-01 08:37:00 EST",
           "added_at_kst": "2026-12-02 14:24:01 KST"
-        },
-        {
-          "text_kor": "샌디스크가 미국 증시 장 초반 10% 넘게 올랐고 SK하이닉스도 7% 웃돌며 메모리 반도체 반등에 동참했습니다.",
-          "text_eng": "Sandisk jumped over 10% early in the US session as SK Hynix gained more than 7%, extending the memory-chip rebound.",
-          "text_jpn": "サンディスクは米国株の序盤で10%超上昇し、SKハイニックスも7%超上昇するなど、メモリー半導体の反発が続きました。",
-          "text_spa": "Sandisk subió más de un 10% al inicio de la sesión en EE. UU. y SK Hynix avanzó más de un 7%, ampliando el rebote de los chips de memoria.",
-          "source": "토큰포스트",
-          "url": "https://www.tokenpost.kr/news/breaking/446655",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": null,
-          "added_at_kst": "2026-12-01 04:19:39 KST"
-        },
-        {
-          "text_kor": "샌디스크는 11월 27일 15.96% 급등한 85.36달러로 마감했으며, 키옥시아·엔비디아의 플래시 AI 메모리 테스트가 투자심리를 자극했다.",
-          "text_eng": "SanDisk surged 15.96% to $85.36 on Nov 27 as the Kioxia/Nvidia flash-as-AI-memory test lifted sentiment.",
-          "text_jpn": "サンディスクは11月27日に15.96%急騰し85.36ドルで引け、キオクシアとエヌビディアのフラッシュAIメモリ試験が投資家心理を押し上げた。",
-          "text_spa": "SanDisk se disparó un 15,96% hasta 85,36 dólares el 27 de noviembre, impulsada por la prueba de memoria flash para IA de Kioxia y Nvidia.",
-          "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-just-unleashed-another-061428326.html",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-28 01:14:00 EST",
-          "added_at_kst": "2026-11-30 10:18:06 KST"
-        },
-        {
-          "text_kor": "샌디스크가 11월 27일 16% 급등하는 등 메모리주가 '이익절벽' 우려 속에서도 주간 반등했다.",
-          "text_eng": "Sandisk jumped 16% on Nov 27 as memory stocks rebounded for the week despite 'profit cliff' worries.",
-          "text_jpn": "サンディスクは11月27日に16%急騰し、メモリー株は「利益の崖」への懸念の中でも週間で反発した。",
-          "text_spa": "Sandisk se disparó un 16% el 27 de noviembre y las acciones de memoria rebotaron en la semana pese a los temores de un 'precipicio de beneficios'.",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261128008900009",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-27 16:42:01 EST",
-          "added_at_kst": "2026-11-30 14:20:52 KST"
         }
       ]
     },
@@ -2392,20 +2335,6 @@
           "url_spa": null,
           "published_at_et": "2026-12-03 19:21:13 EST",
           "added_at_kst": "2026-12-04 22:15:37 KST"
-        },
-        {
-          "text_kor": "마이크론은 추수감사절 연휴 후 단축 거래에서 8.7% 반등했지만, 트렌드포스가 D램 가격이 2028년부터 구조적 하락 국면에 들어설 수 있다고 경고했다.",
-          "text_eng": "Micron rebounded 8.7% in the holiday-shortened session, but TrendForce warned DRAM prices could enter a structural decline from 2028.",
-          "text_jpn": "マイクロンは感謝祭後の短縮取引で8.7%反発したが、トレンドフォースはDRAM価格が2028年から構造的な下落局面に入る可能性があると警告した。",
-          "text_spa": "Micron rebotó un 8,7% en la sesión acortada tras Acción de Gracias, pero TrendForce advirtió que los precios de la DRAM podrían entrar en una caída estructural desde 2028.",
-          "source": "한국경제TV",
-          "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611300009",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-29 17:31:00 EST",
-          "added_at_kst": "2026-11-30 10:18:06 KST"
         }
       ]
     },
@@ -10524,22 +10453,7 @@
       "close": 50.21,
       "close_time_et": "2026-12-04 16:00:02 EST",
       "currency": "USD",
-      "news": [
-        {
-          "text_kor": "비스타 에너지 ADR은 11월 27일 정규장 종가 51.75달러 이후 시간외에서 54.54달러(+5.40%)까지 올랐다.",
-          "text_eng": "Vista Energy's ADR rose to $54.54 (+5.40%) in after-hours trading on Nov 27, after closing at $51.75 in the regular session.",
-          "text_jpn": "ビスタ・エナジーADRは11月27日の通常取引終値51.75ドルの後、時間外取引で54.54ドル(+5.40%)まで上昇した。",
-          "text_spa": "El ADR de Vista Energy subió a 54,54 dólares (+5,40%) en la sesión extendida del 27 de noviembre, tras cerrar en 51,75 dólares en la sesión regular.",
-          "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/VIST/history/",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-27 16:34:36 EST",
-          "added_at_kst": "2026-11-30 08:14:05 KST"
-        }
-      ]
+      "news": []
     },
     "ZG": {
       "close": 30.16,
@@ -16022,48 +15936,6 @@
           "url_spa": null,
           "published_at_et": null,
           "added_at_kst": "2026-12-01 08:15:02 KST"
-        },
-        {
-          "text_kor": "11월 27일 미국 증시에서 저가 매수세로 마이크론이 7.6% 오르는 등 필라델피아 반도체지수가 4.69% 반등했다.",
-          "text_eng": "On Nov 27, dip buying lifted Micron 7.6% and the Philadelphia Semiconductor Index rebounded 4.69%.",
-          "text_jpn": "11月27日の米国株式市場では押し目買いでマイクロンが7.6%上昇し、フィラデルフィア半導体指数が4.69%反発した。",
-          "text_spa": "El 27 de noviembre, las compras tras la caída impulsaron a Micron un 7,6% y el índice de semiconductores de Filadelfia rebotó un 4,69%.",
-          "source": "비즈워치",
-          "url": "https://news.bizwatch.co.kr/article/market/2026/11/30/0012",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-29 20:51:00 EST",
-          "added_at_kst": "2026-11-30 14:20:52 KST"
-        },
-        {
-          "text_kor": "AI 반등 기대 속에 서학개미가 최근 급락 구간에서 반도체 3배 ETF(SOXL)를 약 6.93억 달러 순매수했습니다.",
-          "text_eng": "Korean retail investors net bought about $693M of the 3x semiconductor ETF (SOXL) during the recent plunge, betting on an AI rebound.",
-          "text_jpn": "韓国の個人投資家は、AI反発に賭けて、最近の急落局面で半導体3倍ETF(SOXL)を約6.93億ドル買い越しました。",
-          "text_spa": "Los inversores minoristas coreanos compraron en neto unos 693 millones de dólares del ETF de semiconductores 3x (SOXL) durante la reciente caída, apostando por un rebote de la IA.",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/index.php/world/2026/11/30/2026112918032692571",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-29 20:43:16 EST",
-          "added_at_kst": "2026-12-01 04:19:39 KST"
-        },
-        {
-          "text_kor": "SOXL은 6월 고점 대비 약 90% 하락했지만 국내 투자자가 최근 한 달 약 24억달러를 순매수해 1위를 기록했다. AI 수요 둔화와 코어위브 부도 위험이 부담이라는 분석이다.",
-          "text_eng": "SOXL is down about 90% from its June peak, yet Korean investors were top net buyers with roughly $2.4B over the past month. Analysts cite AI demand worries and CoreWeave default risk as headwinds.",
-          "text_jpn": "SOXLは6月の高値から約90%下落したが、韓国の投資家は直近1カ月で約24億ドルを買い越し1位となった。AI需要の鈍化懸念とコアウィーブの債務不履行リスクが重荷との分析。",
-          "text_spa": "SOXL cae cerca de un 90% desde su máximo de junio, pero los inversores coreanos fueron los mayores compradores netos con unos 2.400 millones de dólares en el último mes. Los analistas señalan las dudas sobre la demanda de IA y el riesgo de impago de CoreWeave.",
-          "source": "뉴데일리",
-          "url": "https://biz.newdaily.co.kr/site/data/html/2026/11/27/2026112750070.html",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-26 19:55:00 EST",
-          "added_at_kst": "2026-11-30 18:14:36 KST"
         }
       ]
     },
@@ -19312,20 +19184,6 @@
       "currency": "USD",
       "news": [
         {
-          "text_kor": "30일 코스피가 6.21% 급등한 5221.17에 마감했고, SK하이닉스 단일종목 레버리지 ETF는 하루 만에 약 20% 올랐다. 반도체 강세로 국내 레버리지 ETF 수익률이 급등했다.",
-          "text_eng": "KOSPI surged 6.21% to close at 5,221.17 on Nov. 30, and SK hynix single-stock leveraged ETFs jumped about 20% in a day, led by chip strength.",
-          "text_jpn": "11月30日、KOSPIは6.21%急騰して5,221.17で引け、SKハイニックス単一銘柄レバレッジETFは1日で約20%上昇した。半導体株の強さが牽引した。",
-          "text_spa": "El 30 de noviembre el KOSPI se disparó un 6,21% hasta 5.221,17 y los ETF apalancados de SK hynix subieron cerca de un 20% en un día, impulsados por los chips.",
-          "source": "뉴스핌",
-          "url": "https://www.newspim.com/news/view/20261130001094",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-30 02:13:00 EST",
-          "added_at_kst": "2026-11-30 20:22:18 KST"
-        },
-        {
           "text_kor": "11월 30일 코스피가 6.21% 급등하며 3배 레버리지 한국 ETF KORU가 약 18.5% 올랐습니다. 증시안정기금 확대 기대가 상승을 이끌었습니다.",
           "text_eng": "KORU, the 3x leveraged Korea ETF, climbed about 18.5% on Nov. 30 as the KOSPI jumped 6.21% on hopes of an expanded stock-market stabilization fund.",
           "text_jpn": "11月30日、KOSPIが6.21%急騰し、3倍レバレッジの韓国ETF「KORU」は約18.5%上昇しました。株式市場安定化基金の拡大期待が背景です。",
@@ -19484,6 +19342,20 @@
       "close_time_et": null,
       "currency": "USD",
       "news": [
+        {
+          "text_kor": "양자 암호 해독 우려와 미국 현물 ETF 대규모 순유출이 겹치며 비트코인이 업비트 기준 한때 6000만원선 아래로 밀렸다가 6000만원대를 회복했다.",
+          "text_eng": "Bitcoin briefly fell below 60 million won on Upbit amid quantum-cryptography fears and heavy US spot ETF outflows, then recovered into the 60-million range.",
+          "text_jpn": "量子暗号解読への懸念と米国現物ETFの大幅な純流出が重なり、ビットコインはUpbitで一時6000万ウォンを割り込んだ後、6000万ウォン台を回復した。",
+          "text_spa": "Bitcoin cayó brevemente por debajo de 60 millones de wones en Upbit por temores a la criptografía cuántica y fuertes salidas de ETF al contado en EE. UU., y luego se recuperó.",
+          "source": "디지털타임스",
+          "url": "https://www.dt.co.kr/article/12099113",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-06 00:59:00 EST",
+          "added_at_kst": "2026-12-07 00:19:14 KST"
+        },
         {
           "text_kor": "비트코인이 5일 오전 코인베이스에서 4만2,000달러 아래로 급락한 뒤 오후 4만4,500달러 안팎으로 반등했다.",
           "text_eng": "Bitcoin briefly fell below $42,000 on Coinbase on Dec 5 before rebounding to around $44,500.",
@@ -20017,20 +19889,6 @@
           "added_at_kst": "2026-12-02 00:18:24 KST"
         },
         {
-          "text_kor": "12월 1일 오전 5시 기준 비트코인은 58,106달러로 전일 대비 3.86% 하락했고, 이더리움은 1,622달러를 기록했습니다.",
-          "text_eng": "As of 5 AM KST on Dec 1, Bitcoin fell 3.86% to $58,106 while Ethereum traded at $1,622.",
-          "text_jpn": "12月1日午前5時時点で、ビットコインは前日比3.86%安の58,106ドル、イーサリアムは1,622ドルでした。",
-          "text_spa": "A las 5:00 (KST) del 1 de diciembre, Bitcoin cayó un 3,86% hasta 58.106 dólares y Ethereum cotizaba a 1.622 dólares.",
-          "source": "토큰포스트",
-          "url": "https://www.tokenpost.kr/news/briefing/446770",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": null,
-          "added_at_kst": "2026-12-01 06:12:51 KST"
-        },
-        {
           "text_kor": "비트코인이 Anthropic의 양자컴퓨팅·암호화 보안 관련 언급 후 6만달러 아래로 밀렸다가 반등했으며, 미국 현물 ETF에서는 5억5420만달러가 순유출됐다.",
           "text_eng": "Bitcoin dipped below $60,000 after Anthropic's comments on quantum computing and cryptography, then rebounded; US spot ETFs saw $554.2M net outflows.",
           "text_jpn": "ビットコインはAnthropicの量子コンピューティングと暗号に関する発言後に6万ドルを割り込んだが反発。米国の現物ETFからは5億5420万ドルが純流出した。",
@@ -20115,10 +19973,10 @@
           "added_at_kst": "2026-12-01 10:21:09 KST"
         },
         {
-          "text_kor": "비트코인이 11월 약 23% 하락해 2022년 6월 이후 최악의 월간 마감이 예상되며, 미국 현물 ETF는 11월 57억 8천만 달러 순유출을 기록했습니다. Deribit에서는 풋옵션 거래량이 콜의 거의 두 배입니다.",
-          "text_eng": "Bitcoin is set for its worst month since June 2022, down about 23% in November, with US spot ETFs seeing $5.78B of outflows. Put volume on Deribit was nearly double calls.",
-          "text_jpn": "ビットコインは11月に約23%下落し、2022年6月以来最悪の月間パフォーマンスとなる見通しです。米国の現物ETFは57.8億ドルの純流出で、Deribitではプット取引量がコールのほぼ2倍でした。",
-          "text_spa": "Bitcoin cerraría noviembre con una caída de cerca del 23%, su peor mes desde junio de 2022, con salidas de 5.780 millones de dólares de los ETF spot de EE. UU. El volumen de opciones put en Deribit fue casi el doble que el de calls.",
+          "text_kor": "비트코인이 5.8만달러 안팎으로 하락해 2022년 6월 이후 최악의 월간 낙폭을 앞두고 있습니다. 미국 현물 ETF는 8거래일 연속 순유출로 11월 누적 57.8억달러가 빠져나갔습니다.",
+          "text_eng": "Bitcoin is near $58,000, set for its worst month since June 2022. US spot Bitcoin ETFs saw eight straight sessions of outflows, totaling $5.78B in November.",
+          "text_jpn": "ビットコインは5.8万ドル前後まで下落し、2022年6月以来最悪の月間下落となる見通しです。米国の現物ETFは8営業日連続で流出し、11月の累計流出額は57.8億ドルに達しました。",
+          "text_spa": "Bitcoin ronda los 58.000 dólares y va camino de su peor mes desde junio de 2022. Los ETF de bitcoin al contado en EE. UU. acumulan ocho sesiones de salidas, con 5.780 millones de dólares en noviembre.",
           "source": "코인데스크코리아",
           "url": "https://www.coindesk.com/ko/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
           "source_jpn": null,
@@ -20126,91 +19984,7 @@
           "source_spa": null,
           "url_spa": null,
           "published_at_et": "2026-11-30 06:30:00 EST",
-          "added_at_kst": "2026-12-01 04:19:39 KST"
-        },
-        {
-          "text_kor": "비트코인이 AI주 반등에도 6만달러선을 재이탈해 5만9천달러대에서 거래됐다. 미국 현물 ETF는 8거래일 연속 순유출, 11월 누적 약 57.8억달러가 빠졌다.",
-          "text_eng": "Bitcoin slipped back below $60,000 (~$59,570) despite an AI-stock rebound; US spot Bitcoin ETFs saw an 8th straight day of outflows, about $5.78B in November.",
-          "text_jpn": "ビットコインはAI株の反発にもかかわらず6万ドルを再び割り込み、5万9千ドル台で推移。米国の現物ETFは8営業日連続の純流出で、11月累計は約57.8億ドル。",
-          "text_spa": "Bitcoin volvió a caer por debajo de 60.000 dólares pese al rebote de las acciones de IA; los ETF spot de EE. UU. suman ocho jornadas de salidas y unos 5.780 millones en noviembre.",
-          "source": "뉴스핌",
-          "url": "https://www.newspim.com/news/view/20261130001331",
-          "source_jpn": "NBTC News",
-          "url_jpn": "https://news.nbtc.finance/ja/bitcoin-holds-above-60-000-as-november-etf-outflows-reach-5-78-billion/",
-          "source_spa": "Bitcoin24.com",
-          "url_spa": "https://www.bitcoin24.com/es/noticias/bitcoin-noviembre-2026-peor-mes-salidas-etf-record",
-          "published_at_et": "2026-11-30 05:41:00 EST",
-          "added_at_kst": "2026-11-30 20:22:18 KST"
-        },
-        {
-          "text_kor": "비트코인이 30일 오전 5만8000달러까지 밀렸다가 6만달러선을 회복했다. 미국 현물 ETF는 8거래일 연속 순유출로 11월 월간 최대 유출을 기록했고 공포·탐욕지수는 10(극도의 공포)이다.",
-          "text_eng": "Bitcoin dipped to $58,000 on Nov. 30 before recovering above $60,000. US spot ETFs saw an 8th straight session of outflows, a record monthly exit for November, and the Fear & Greed index sits at 10 (extreme fear).",
-          "text_jpn": "ビットコインは11月30日午前に5万8000ドルまで下落した後、6万ドル台を回復した。米国現物ETFは8営業日連続の純流出で、11月として月間過去最大の流出となり、恐怖・強欲指数は10（極度の恐怖）。",
-          "text_spa": "Bitcoin cayó a 58.000 dólares el 30 de noviembre antes de recuperar los 60.000. Los ETF spot de EE. UU. acumulan 8 sesiones seguidas de salidas, un récord mensual, y el índice de miedo y codicia marca 10 (miedo extremo).",
-          "source": "아시아투데이",
-          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261130010011657",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-30 01:36:00 EST",
-          "added_at_kst": "2026-11-30 18:14:36 KST"
-        },
-        {
-          "text_kor": "손실 상태인 비트코인이 1110만 개에 달해 바닥에 근접했다는 전망이 나왔다.",
-          "text_eng": "About 11.1 million Bitcoin are held at a loss, which some analysts read as a sign the market is nearing a bottom.",
-          "text_jpn": "含み損の状態にあるビットコインが1,110万BTCに達し、底に近いとの見方が出ている。",
-          "text_spa": "Unos 11,1 millones de bitcoins están en pérdidas, lo que algunos analistas interpretan como señal de que el mercado se acerca a un piso.",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202611301015512380",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-29 20:15:38 EST",
-          "added_at_kst": "2026-11-30 14:20:53 KST"
-        },
-        {
-          "text_kor": "미국 '전략 비트코인 비축' 법안이 하원 본회의 상정을 기다리고 있으며, 비축분은 20년간 매각이 금지된다.",
-          "text_eng": "A US 'Strategic Bitcoin Reserve' bill awaits a House floor vote, and the reserve would be barred from sale for 20 years.",
-          "text_jpn": "米国の「戦略的ビットコイン準備」法案が下院本会議への上程待ちで、準備金は20年間売却が禁止される。",
-          "text_spa": "Un proyecto de ley de 'Reserva Estratégica de Bitcoin' de EE. UU. espera votación en el pleno de la Cámara y prohibiría vender la reserva durante 20 años.",
-          "source": "디지털투데이",
-          "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719029",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-29 06:28:54 EST",
-          "added_at_kst": "2026-11-30 08:14:06 KST"
-        },
-        {
-          "text_kor": "크립토퀀트에 따르면 60일간 이더리움·트론 체인의 테더 공급량이 4.4% 줄어 2022년 8월 이후 최대 감소폭을 기록했고, 비트코인 반등 여력이 제한될 수 있다는 분석이다.",
-          "text_eng": "CryptoQuant data show Tether supply on Ethereum and Tron fell 4.4% over 60 days, the largest drop since August 2022, which may limit Bitcoin's rebound.",
-          "text_jpn": "クリプトクアントによると、60日間でイーサリアムとトロンのテザー供給量が4.4%減少し、2022年8月以来最大の減少幅となり、ビットコインの反発余地が限られる可能性がある。",
-          "text_spa": "Según CryptoQuant, la oferta de Tether en Ethereum y Tron cayó un 4,4 % en 60 días, la mayor caída desde agosto de 2022, lo que podría limitar el rebote de Bitcoin.",
-          "source": "비즈니스포스트",
-          "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453190",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-28 21:02:15 EST",
-          "added_at_kst": "2026-11-30 04:10:14 KST"
-        },
-        {
-          "text_kor": "비트코인이 6만달러선을 회복했지만 갤럭시디지털이 약세장 종료 전망을 철회했고, 미 현물 ETF에서는 이달 54억달러가 순유출돼 추가 하락 우려가 이어지고 있다.",
-          "text_eng": "Bitcoin recovered the $60,000 level, but Galaxy Digital withdrew its call that the bear market is over, and US spot ETFs have seen about $5.4 billion of net outflows this month.",
-          "text_jpn": "ビットコインは6万ドル台を回復したが、ギャラクシー・デジタルが弱気相場終了の見通しを撤回し、米現物ETFでは今月約54億ドルの純流出となり、追加下落への懸念が続いている。",
-          "text_spa": "Bitcoin recuperó los 60.000 dólares, pero Galaxy Digital retiró su previsión de fin del mercado bajista y los ETF al contado de EE. UU. acumulan unos 5.400 millones de dólares de salidas netas este mes.",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/202611274488i",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-28 19:00:00 EST",
-          "added_at_kst": "2026-11-30 04:10:14 KST"
+          "added_at_kst": "2026-12-01 08:15:02 KST"
         }
       ]
     }
