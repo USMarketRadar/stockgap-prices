@@ -1,7 +1,7 @@
 {
   "close_date": "2026-12-04",
   "source": "stock_gap_finance_v7_quote.regularMarketPrice",
-  "fetched_at_kst": "2026-12-05T22:20:23.654964+09:00",
+  "fetched_at_kst": "2026-12-07T00:18:37.858386+09:00",
   "quotes": {
     "CVCO": {
       "close": 698.99,
@@ -20183,34 +20183,6 @@
           "url_spa": null,
           "published_at_et": "2026-11-29 06:28:54 EST",
           "added_at_kst": "2026-11-30 08:14:06 KST"
-        },
-        {
-          "text_kor": "비트코인이 29일 오후 5시 24분 기준 5만8783달러로 1시간 새 1.31% 하락했고, 주요 거래소에서 롱 포지션 1459만달러가 청산됐다.",
-          "text_eng": "Bitcoin fell 1.31% in an hour to about $58,783 on Nov. 29, with roughly $14.59 million of long positions liquidated across major exchanges.",
-          "text_jpn": "ビットコインは11月29日、5万9000ドルを割り込み、ロングの強制清算が発生。米国の現物ETFは8営業日連続の純流出となった。",
-          "text_spa": "Bitcoin cayó por debajo de los 59.000 dólares el 29 de noviembre por las salidas de los ETF y liquidaciones de posiciones largas.",
-          "source": "토큰포스트",
-          "url": "https://www.tokenpost.kr/news/breaking/446074",
-          "source_jpn": "Bloomingbit Japan",
-          "url_jpn": "https://jp.bloomingbit.io/feed/news/125465",
-          "source_spa": "Investing.com España",
-          "url_spa": "https://es.investing.com/news/cryptocurrency-news/bitcoin-cae-por-debajo-de-los-59000-dolares-por-las-salidas-de-los-etf-3942967",
-          "published_at_et": "2026-11-29 03:27:00 EST",
-          "added_at_kst": "2026-11-30 00:11:33 KST"
-        },
-        {
-          "text_kor": "비트코인이 6만달러 선에서 횡보하는 가운데 ETF 자금 이탈, 스트래티지 지수 편출, 미 11월 고용보고서가 시장의 ‘삼중 시험대’로 꼽혔다.",
-          "text_eng": "With Bitcoin range-bound near $60,000, ETF outflows, Strategy's index removal and the U.S. November jobs report are seen as a triple test for the market.",
-          "text_jpn": "ビットコインが6万ドル付近で推移する中、ETF資金流出、ストラテジーの指数除外、米11月雇用統計が三重の試練と指摘された。",
-          "text_spa": "Con Bitcoin estancado cerca de los 60.000 dólares, las salidas de los ETF, la exclusión de Strategy de un índice y el informe de empleo de EE. UU. se perfilan como una triple prueba.",
-          "source": "디지털타임스",
-          "url": "https://www.dt.co.kr/article/12097779",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-11-28 21:09:00 EST",
-          "added_at_kst": "2026-11-30 00:11:33 KST"
         },
         {
           "text_kor": "크립토퀀트에 따르면 60일간 이더리움·트론 체인의 테더 공급량이 4.4% 줄어 2022년 8월 이후 최대 감소폭을 기록했고, 비트코인 반등 여력이 제한될 수 있다는 분석이다.",
