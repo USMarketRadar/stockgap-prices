@@ -1,7 +1,7 @@
 {
   "close_date": "2026-12-07",
   "source": "stock_gap_finance_v7_quote.regularMarketPrice",
-  "fetched_at_kst": "2026-12-08T16:17:56.039307+09:00",
+  "fetched_at_kst": "2026-12-08T18:15:04.545866+09:00",
   "quotes": {
     "CVCO": {
       "close": 682.19,
@@ -12456,20 +12456,6 @@
           "url_spa": null,
           "published_at_et": "2026-12-04 00:52:00 EST",
           "added_at_kst": "2026-12-05 22:21:20 KST"
-        },
-        {
-          "text_kor": "MSCI 지수 제외를 앞두고 스트래티지가 1,195 BTC(약 7,150만 달러)를 추가 매수해 총 852,500 BTC를 보유하게 됐다. 11월 30일 종가는 79.55달러(-2.54%)였다.",
-          "text_eng": "Ahead of its MSCI index removal, Strategy bought another 1,195 BTC (~$71.5M), bringing holdings to 852,500 BTC; MSTR closed at $79.55 (-2.54%) on Nov. 30.",
-          "text_jpn": "MSCI指数除外を控え、ストラテジーは1,195BTC(約7,150万ドル)を買い増し、保有総量は852,500BTCとなった。MSTRの11月30日終値は79.55ドル(-2.54%)。",
-          "text_spa": "Ante su salida del índice MSCI, Strategy compró otros 1.195 BTC (~71,5 M$) y alcanzó 852.500 BTC; MSTR cerró a 79,55 $ (-2,54%) el 30 de nov.",
-          "source": "Yonhap Infomax",
-          "url": "https://en.infomaxai.com/news/articleView.html?idxno=151022",
-          "source_jpn": "CoinPost",
-          "url_jpn": "https://coinpost.jp/?p=750053",
-          "source_spa": "Bitcoin News",
-          "url_spa": "https://news.bitcoin.com/es/crypto-news/strategy-compra-1-195-bitcoins-antes-de-salir-del-indice-msci/",
-          "published_at_et": "2026-11-30 22:57:00 EST",
-          "added_at_kst": "2026-12-01 16:23:23 KST"
         }
       ]
     },
@@ -19859,20 +19845,6 @@
           "added_at_kst": "2026-12-01 22:14:55 KST"
         },
         {
-          "text_kor": "비트코인이 금리 인상 우려와 ETF 자금 이탈 속에 8000만원대 초반에 갇혀 있다. 11월 미국 현물 ETF에서는 사상 최대 규모의 순유출이 발생했다.",
-          "text_eng": "Bitcoin is stuck in the low 80-million-won range amid rate-hike worries and ETF outflows; U.S. spot ETFs saw record monthly net outflows in November.",
-          "text_jpn": "ビットコインは利上げ懸念とETF資金流出の中、8000万ウォン台前半で足踏みしている。11月の米国現物ETFは過去最大の純流出となった。",
-          "text_spa": "Bitcoin sigue atrapado en torno a los 80 millones de wones por temores a subidas de tipos y salidas de ETF; los ETF spot de EE. UU. sufrieron salidas netas récord en noviembre.",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/2026120108721",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-01 01:53:23 EST",
-          "added_at_kst": "2026-12-01 16:23:05 KST"
-        },
-        {
           "text_kor": "앤트로픽이 클로드가 찾은 격자 암호 공격 기법이 비트코인·이더리움에는 위협이 아니라고 밝히면서 비트코인은 저점 5만7,800달러 부근에서 약 4% 반등해 6만1,000달러를 회복했고 지캐시(ZEC)는 10% 급등했다.",
           "text_eng": "Bitcoin rebounded about 4% from a ~$57,800 low to reclaim $61,000 after researchers said Anthropic's lattice-cryptography finding poses no threat to Bitcoin or Ethereum; Zcash jumped 10%.",
           "text_jpn": "アンソロピックのClaudeが見つけた格子暗号攻撃はビットコインにもイーサリアムにも脅威ではないとの見解を受け、ビットコインは5万7,800ドル近辺の安値から約4％反発して6万1,000ドルを回復、ZECは10％急伸した。",
@@ -19885,20 +19857,6 @@
           "url_spa": "https://www.coindesk.com/es/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
           "published_at_et": "2026-12-01 01:35:00 EST",
           "added_at_kst": "2026-12-02 14:23:52 KST"
-        },
-        {
-          "text_kor": "비트코인은 Anthropic의 암호화 기술 관련 발표 직후 6만 달러 아래로 하락했다가 현행 보안 표준에는 위협이 아니라는 설명 뒤 6만 달러를 회복했다.",
-          "text_eng": "Bitcoin dipped below $60,000 after Anthropic's cryptography findings, then recovered above it once Anthropic said current security standards are not threatened.",
-          "text_jpn": "ビットコインはAnthropicの暗号技術に関する発表後に6万ドルを割ったが、現行の安全基準への脅威ではないとの説明を受けて6万ドル超へ回復した。",
-          "text_spa": "Bitcoin cayó por debajo de 60.000 $ tras los hallazgos criptográficos de Anthropic y se recuperó cuando se aclaró que no amenazan los estándares actuales.",
-          "source": "Investing.com 한국어",
-          "url": "https://kr.investing.com/news/cryptocurrency-news/article-2193993",
-          "source_jpn": "Investing.com 日本語",
-          "url_jpn": "https://jp.investing.com/news/cryptocurrency-news/article-1774213",
-          "source_spa": "Investing.com España",
-          "url_spa": "https://es.investing.com/news/cryptocurrency-news/bitcoin-supera-los-60000-dolares-tras-caida-por-temores-criptograficos-de-anthropic-3947444",
-          "published_at_et": "2026-12-01 01:01:00 EST",
-          "added_at_kst": "2026-12-01 16:23:05 KST"
         }
       ]
     }
