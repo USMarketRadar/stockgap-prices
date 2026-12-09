@@ -1,7 +1,7 @@
 {
   "close_date": "2026-12-08",
   "source": "stock_gap_finance_v7_quote.regularMarketPrice",
-  "fetched_at_kst": "2026-12-10T00:14:48.580914+09:00",
+  "fetched_at_kst": "2026-12-10T02:20:31.689136+09:00",
   "quotes": {
     "CVCO": {
       "close": 675.34,
@@ -1882,20 +1882,6 @@
           "url_spa": null,
           "published_at_et": "2026-12-04 09:58:00 EST",
           "added_at_kst": "2026-12-05 02:13:24 KST"
-        },
-        {
-          "text_kor": "젠슨 황 CEO가 약 12시간 의회 면담에서 일부 칩의 중국 우회 반출을 인정했고, 의원들의 '고의적 외면' 비판 속에 엔비디아 주가가 개장 직후 3.7% 하락했습니다.",
-          "text_eng": "After about 12 hours before Congress, Nvidia's Jensen Huang acknowledged some chips were diverted to China; lawmakers accused him of willful blindness and the stock fell 3.7% at the open.",
-          "text_jpn": "NVIDIAのジェンスン・フアンCEOは約12時間の議会聴取で一部チップの中国への迂回を認め、議員から「故意の黙認」と批判され、株価は寄り付き直後に3.7%下落しました。",
-          "text_spa": "Tras unas 12 horas ante el Congreso, Jensen Huang admitió que algunos chips de Nvidia se desviaron a China; los legisladores lo acusaron de ignorarlo deliberadamente y la acción cayó 3,7% en la apertura.",
-          "source": "Investing.com 한국어",
-          "url": "https://kr.investing.com/news/stock-market-news/article-2196195",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": null,
-          "added_at_kst": "2026-12-03 02:19:37 KST"
         },
         {
           "text_kor": "젠슨 황 CEO가 의회 증언에서 엔비디아 칩 일부의 중국 우회 반출을 인정했다는 보도로 엔비디아가 약 3% 하락한 151.72달러에 마감했고 반도체주도 약세였다.",
@@ -4952,20 +4938,6 @@
           "url_spa": null,
           "published_at_et": null,
           "added_at_kst": "2026-12-03 04:18:07 KST"
-        },
-        {
-          "text_kor": "깃랩이 3분기 매출과 EPS가 예상을 웃돌고 연간 가이던스를 상향해 시간외에서 약 27% 급등했습니다.",
-          "text_eng": "GitLab surged about 27% after hours after beating Q3 revenue and EPS estimates and raising its full-year outlook.",
-          "text_jpn": "GitLabは第3四半期の売上高とEPSが予想を上回り通期見通しも引き上げたため、時間外取引で約27%急伸しました。",
-          "text_spa": "GitLab se disparó cerca de un 27% fuera de horario tras superar las previsiones de ingresos y BPA del tercer trimestre y elevar su guía anual.",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/gitlab-shares-climb-on-higher-3q-revenue-outlook-boost-0cc2cc51",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-01 18:53:00 EST",
-          "added_at_kst": "2026-12-03 00:20:47 KST"
         }
       ]
     },
@@ -19276,20 +19248,6 @@
           "url_spa": null,
           "published_at_et": "2026-12-03 05:27:00 EST",
           "added_at_kst": "2026-12-04 00:22:51 KST"
-        },
-        {
-          "text_kor": "미국 현물 비트코인 ETF가 10거래일 연속 순유출을 이어가며 가격 반등세가 둔화됐습니다. 비트코인은 약 5만9600달러 부근입니다.",
-          "text_eng": "US spot Bitcoin ETFs extended outflows to a 10th straight session, fading the price rebound, with Bitcoin near $59,600.",
-          "text_jpn": "米国のスポットビットコインETFは10営業日連続の純流出となり、価格の反発は勢いを失いました。ビットコインは約5万9600ドル付近です。",
-          "text_spa": "Los ETF spot de bitcoin en EE. UU. suman 10 sesiones seguidas de salidas netas y el rebote se desvanece; bitcoin ronda los 59.600 dólares.",
-          "source": "코인데스크코리아",
-          "url": "https://www.coindesk.com/ko/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": null,
-          "added_at_kst": "2026-12-03 02:19:37 KST"
         },
         {
           "text_kor": "미국 현물 비트코인 ETF가 10거래일 만에 1억9020만달러 순유입으로 돌아섰으나, 비트코인은 5만7000달러 아래로 밀렸다.",
