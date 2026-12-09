@@ -1,7 +1,7 @@
 {
   "close_date": "2026-12-08",
   "source": "stock_gap_finance_v7_quote.regularMarketPrice",
-  "fetched_at_kst": "2026-12-09T14:14:26.462515+09:00",
+  "fetched_at_kst": "2026-12-09T16:22:00.102742+09:00",
   "quotes": {
     "CVCO": {
       "close": 675.34,
@@ -2026,22 +2026,7 @@
       "close": 89.6,
       "close_time_et": "2026-12-08 16:00:00 EST",
       "currency": "USD",
-      "news": [
-        {
-          "text_kor": "AI 인프라 투자 둔화 우려로 급락한 샌디스크·마이크론 등 메모리주가 PER 3~4배 수준까지 내려오자 모건스탠리 등 월가에서 2027년까지 공급 부족을 이유로 저가 매수론이 확산하고 있다.",
-          "text_eng": "After a sharp slide on AI-infrastructure spending worries, memory stocks such as Sandisk and Micron trade at single-digit P/Es, and Wall Street (e.g., Morgan Stanley) is increasingly calling it a buy-the-dip on supply shortages through 2027.",
-          "text_jpn": "AIインフラ投資減速懸念で急落したサンディスクやマイクロンなどのメモリ株がPER3〜4倍まで低下し、モルガン・スタンレーなどウォール街では2027年までの供給不足を理由に押し目買い論が広がっている。",
-          "text_spa": "Tras desplomarse por el temor a un freno de la inversión en infraestructura de IA, las acciones de memoria como Sandisk y Micron cotizan con PER de 3 a 4 veces y Wall Street, incluido Morgan Stanley, defiende comprar la caída por la escasez de oferta hasta 2027.",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/202612012989i",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-01 08:37:00 EST",
-          "added_at_kst": "2026-12-02 14:24:01 KST"
-        }
-      ]
+      "news": []
     },
     "LITE": {
       "close": 557.22,
@@ -2053,22 +2038,7 @@
       "close": 90.85,
       "close_time_et": "2026-12-08 16:00:01 EST",
       "currency": "USD",
-      "news": [
-        {
-          "text_kor": "크레도 테크놀로지는 매출 5억4,020만 달러·조정 EPS 1.36달러로 예상을 웃돌았지만, 3분기 비GAAP 매출총이익률 가이던스(65~67%)가 직전 분기 67.6%보다 낮아 시간외에서 8% 안팎 하락했다.",
-          "text_eng": "Credo beat estimates with $540.2M revenue and $1.36 adjusted EPS, but fell about 8% after hours as its Q3 non-GAAP gross-margin guide of 65–67% came in below Q2's 67.6%.",
-          "text_jpn": "クレド・テクノロジーは売上高5億4,020万ドル、調整後EPS1.36ドルと予想を上回ったが、第3四半期の非GAAP粗利益率見通し65〜67%が前四半期の67.6%を下回り、時間外で約8%下落した。",
-          "text_spa": "Credo superó las previsiones con ingresos de 540,2 millones de dólares y BPA ajustado de 1,36, pero cayó cerca de un 8% fuera de horario porque su guía de margen bruto no-GAAP del tercer trimestre (65–67%) quedó por debajo del 67,6% del segundo.",
-          "source": "Investing.com 한국",
-          "url": "https://kr.investing.com/news/stock-market-news/article-93CH-2195410",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": null,
-          "added_at_kst": "2026-12-02 16:17:46 KST"
-        }
-      ]
+      "news": []
     },
     "DELL": {
       "close": 342.04,
@@ -2310,22 +2280,7 @@
       "close": 181.2,
       "close_time_et": "2026-12-08 16:00:01 EST",
       "currency": "USD",
-      "news": [
-        {
-          "text_kor": "SEC 공시상 이사 3명이 약 8,000만 달러 규모 주식 매도를 신고(Form 144)하면서 아스테라랩스가 시간외에서 10% 넘게 하락했다.",
-          "text_eng": "Astera Labs fell over 10% after hours after SEC filings showed three directors plan to sell about $80 million of shares (Form 144).",
-          "text_jpn": "SEC提出書類で取締役3人が合計約8,000万ドルの株式売却を計画していることが判明し、アステラ・ラボは時間外で10％超下落した。",
-          "text_spa": "Astera Labs cayó más de un 10 % fuera de horario tras mostrar documentos de la SEC que tres directores planean vender unos 80 millones de dólares en acciones (Formulario 144).",
-          "source": "Bitget News",
-          "url": "https://www.bitget.com/asia/news/detail/12560606222288",
-          "source_jpn": "Bitgetニュース",
-          "url_jpn": "https://www.bitget.com/ja/news/detail/12560606222288",
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-01 09:17:59 EST",
-          "added_at_kst": "2026-12-02 14:24:01 KST"
-        }
-      ]
+      "news": []
     },
     "WDC": {
       "close": 298.52,
@@ -15751,20 +15706,6 @@
           "url_spa": null,
           "published_at_et": "2026-12-02 16:09:13 EST",
           "added_at_kst": "2026-12-04 00:22:51 KST"
-        },
-        {
-          "text_kor": "반도체 3배 레버리지 ETF SOXL이 12월 1일 정규장에서 15% 폭등한 45.67달러로 마감했고 엔비디아도 약 3% 올랐다(Bitget rSOXL은 종가보다 낮게 거래 중).",
-          "text_eng": "Semiconductor 3x ETF SOXL surged 15% to close at $45.67 in the Dec. 1 regular session, with Nvidia up about 3% (Bitget's rSOXL trades below that close).",
-          "text_jpn": "半導体3倍レバレッジETFのSOXLは12月1日の通常取引で15％急騰し45.67ドルで引け、エヌビディアも約3％上昇した(BitgetのrSOXLは終値を下回って取引)。",
-          "text_spa": "El ETF apalancado x3 de semiconductores SOXL se disparó un 15 % hasta cerrar en 45,67 dólares en la sesión regular del 1 de diciembre y Nvidia subió cerca de un 3 % (rSOXL en Bitget cotiza por debajo de ese cierre).",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612020625538287",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-01 16:29:15 EST",
-          "added_at_kst": "2026-12-02 14:24:01 KST"
         }
       ]
     },
@@ -17925,22 +17866,7 @@
       "close": 8.39,
       "close_time_et": "2026-12-08 16:00:01 EST",
       "currency": "USD",
-      "news": [
-        {
-          "text_kor": "마벨(MRVL)이 3분기 매출 31억6천만 달러로 예상을 소폭 웃돌고 4분기 가이던스 39억 달러를 제시했지만, 루멘텀 인수 관련 우려로 시간외에서 약 6% 하락했다(MVLL은 마벨 2배 레버리지 ETF).",
-          "text_eng": "Marvell (MRVL) edged past estimates with $3.16B Q3 revenue and guided Q4 to $3.9B, yet fell about 6% after hours on Lumentum-deal worries (MVLL is the 2x long MRVL ETF).",
-          "text_jpn": "マーベル(MRVL)は第3四半期売上高31億6,000万ドルで予想をわずかに上回り、第4四半期見通しを39億ドルとしたが、ルメンタム買収への懸念から時間外で約6%下落した(MVLLはMRVLの2倍レバレッジETF)。",
-          "text_spa": "Marvell (MRVL) superó ligeramente las previsiones con 3.160 millones de dólares de ingresos y guio el cuarto trimestre en 3.900 millones, pero cayó cerca de un 6% fuera de horario por las dudas sobre la compra de Lumentum (MVLL es el ETF 2x largo sobre MRVL).",
-          "source": "연합인포맥스",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447547",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-01 18:28:00 EST",
-          "added_at_kst": "2026-12-02 16:17:46 KST"
-        }
-      ]
+      "news": []
     },
     "SGOV": {
       "close": 100.49,
@@ -19574,62 +19500,6 @@
           "url_spa": null,
           "published_at_et": "2026-12-02 01:56:00 EST",
           "added_at_kst": "2026-12-02 20:14:47 KST"
-        },
-        {
-          "text_kor": "비트코인이 6만 달러 아래 약 5만9,800달러대에서 정체된 가운데, 5만8,500달러 지지 방어 여부와 12월 4일(금) 미국 고용지표가 단기 방향을 가를 것으로 지목됐다.",
-          "text_eng": "Bitcoin stalled just under $60,000 near $59,800, with defense of $58,500 support and Friday's (Dec. 4) US jobs report seen as the short-term deciders.",
-          "text_jpn": "ビットコインは6万ドル直下の5万9,800ドル前後で足踏みしており、5万8,500ドルのサポート維持と12月4日(金)の米雇用統計が短期の方向を決めるとみられている。",
-          "text_spa": "Bitcoin se estancó justo por debajo de 60.000 dólares, cerca de 59.800; la defensa del soporte de 58.500 y el informe de empleo de EE. UU. del viernes 4 de diciembre marcarán el rumbo a corto plazo.",
-          "source": "COINOTAG",
-          "url": "https://kr.coinotag.com/bitcoin-btc-stalls-under-60000-58500-support-4",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-02 01:29:00 EST",
-          "added_at_kst": "2026-12-02 16:17:46 KST"
-        },
-        {
-          "text_kor": "미국 현물 비트코인 ETF가 9거래일 연속 유출 뒤 12월 1일 6,300만 달러 잠정 순유입으로 돌아섰고, 글래스노드는 5만4,000~5만9,000달러 구간을 핵심 주봉 지지대로 제시했다.",
-          "text_eng": "US spot Bitcoin ETFs flipped to a provisional $63M net inflow on Dec. 1 after nine straight days of outflows, while Glassnode flagged $54,000–$59,000 as a key weekly support zone.",
-          "text_jpn": "米国の現物ビットコインETFは9営業日連続の流出の後、12月1日に暫定で6,300万ドルの純流入に転じ、グラスノードは5万4,000〜5万9,000ドルを重要な週足サポート帯と指摘した。",
-          "text_spa": "Los ETF de bitcoin al contado de EE. UU. pasaron a una entrada neta provisional de 63 millones de dólares el 1 de diciembre tras nueve sesiones de salidas, y Glassnode señaló la zona de 54.000–59.000 dólares como soporte semanal clave.",
-          "source": "토큰포스트",
-          "url": "https://www.tokenpost.kr/news/briefing/447651",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-01 22:03:00 EST",
-          "added_at_kst": "2026-12-02 16:17:46 KST"
-        },
-        {
-          "text_kor": "앤트로픽이 연구 결과가 비트코인·이더리움 거래 보안을 직접 위협하지 않는다고 해명하자 비트코인이 24시간 동안 약 3% 올라 6만달러선을 회복했지만, 미 현물 ETF는 9거래일 연속 순유출(약 4억2,400만 달러)을 기록했다.",
-          "text_eng": "After Anthropic clarified its research does not directly threaten Bitcoin or Ethereum security, Bitcoin gained about 3% in 24 hours to retake $60,000, though US spot ETFs logged a ninth straight day of outflows (~$424M).",
-          "text_jpn": "アンソロピックが研究はビットコインやイーサリアムの取引セキュリティを直接脅かさないと説明したことで、ビットコインは24時間で約3％上昇し6万ドル台を回復したが、米現物ETFは9営業日連続の純流出(約4億2,400万ドル)となった。",
-          "text_spa": "Tras aclarar Anthropic que su investigación no amenaza directamente la seguridad de Bitcoin ni Ethereum, Bitcoin subió cerca de un 3 % en 24 horas y recuperó los 60.000 dólares, aunque los ETF spot de EE. UU. sumaron nueve sesiones seguidas de salidas (~424 M$).",
-          "source": "블록미디어",
-          "url": "https://www.blockmedia.co.kr/archives/1172876",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-01 12:04:00 EST",
-          "added_at_kst": "2026-12-02 14:23:52 KST"
-        },
-        {
-          "text_kor": "앤트로픽이 클로드가 찾은 격자 암호 공격 기법이 비트코인·이더리움에는 위협이 아니라고 밝히면서 비트코인은 저점 5만7,800달러 부근에서 약 4% 반등해 6만1,000달러를 회복했고 지캐시(ZEC)는 10% 급등했다.",
-          "text_eng": "Bitcoin rebounded about 4% from a ~$57,800 low to reclaim $61,000 after researchers said Anthropic's lattice-cryptography finding poses no threat to Bitcoin or Ethereum; Zcash jumped 10%.",
-          "text_jpn": "アンソロピックのClaudeが見つけた格子暗号攻撃はビットコインにもイーサリアムにも脅威ではないとの見解を受け、ビットコインは5万7,800ドル近辺の安値から約4％反発して6万1,000ドルを回復、ZECは10％急伸した。",
-          "text_spa": "Bitcoin rebotó cerca de un 4 % desde un mínimo de unos 57.800 dólares y recuperó los 61.000 tras indicar investigadores que el hallazgo criptográfico de Anthropic no amenaza a Bitcoin ni a Ethereum; ZEC subió un 10 %.",
-          "source": "코인데스크코리아",
-          "url": "https://www.coindesk.com/ko/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
-          "source_jpn": "コインデスク・ジャパン",
-          "url_jpn": "https://www.coindesk.com/ja/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
-          "source_spa": "CoinDesk en Español",
-          "url_spa": "https://www.coindesk.com/es/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
-          "published_at_et": "2026-12-01 01:35:00 EST",
-          "added_at_kst": "2026-12-02 14:23:52 KST"
         }
       ]
     }
