@@ -1,7 +1,7 @@
 {
   "close_date": "2026-12-08",
   "source": "stock_gap_finance_v7_quote.regularMarketPrice",
-  "fetched_at_kst": "2026-12-09T10:22:09.272854+09:00",
+  "fetched_at_kst": "2026-12-09T12:12:37.030188+09:00",
   "quotes": {
     "CVCO": {
       "close": 675.34,
