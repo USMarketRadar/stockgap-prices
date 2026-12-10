@@ -1,7 +1,7 @@
 {
   "close_date": "2026-12-09",
   "source": "stock_gap_finance_v7_quote.regularMarketPrice",
-  "fetched_at_kst": "2026-12-10T10:12:49.638278+09:00",
+  "fetched_at_kst": "2026-12-10T12:12:51.329184+09:00",
   "quotes": {
     "CVCO": {
       "close": 689.74,
@@ -1681,22 +1681,7 @@
       "close": 20.43,
       "close_time_et": "2026-12-09 16:00:03 EST",
       "currency": "USD",
-      "news": [
-        {
-          "text_kor": "청바지 부진이 연말 전망에 부담이 된다는 우려로 3분기 실적 발표 후 시간외에서 약 10% 하락했다.",
-          "text_eng": "American Eagle shares slid about 10% after hours as weak denim sales clouded its holiday forecast.",
-          "text_jpn": "アメリカン・イーグルは、デニム販売の不振が年末商戦見通しの重荷になるとして、決算後の時間外で約10%下落した。",
-          "text_spa": "American Eagle cayó cerca de 10% fuera de horario porque la debilidad del denim empaña su previsión navideña.",
-          "source": "Reuters (Investing.com)",
-          "url": "https://www.investing.com/news/stock-market-news/american-eagles-denim-weakness-clouds-holiday-forecast-shares-slide-10-5062909",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": null,
-          "added_at_kst": "2026-12-03 10:19:11 KST"
-        }
-      ]
+      "news": []
     },
     "NEOG": {
       "close": 11.08,
@@ -8035,22 +8020,7 @@
       "close": 5.65,
       "close_time_et": "2026-12-09 16:00:02 EST",
       "currency": "USD",
-      "news": [
-        {
-          "text_kor": "C3.ai가 새 C3 Code 사업 모델로 전환하며 연간 전망을 철회해 시간외에서 16~19% 급락했다. 분기 매출은 5,320만 달러로 29% 감소했다.",
-          "text_eng": "C3.ai withdrew its full-year forecast as it shifts to the C3 Code model, falling about 16–19% after hours; quarterly revenue was $53.2M, down 29%.",
-          "text_jpn": "C3.aiは新事業C3 Codeへの移行に伴い通期見通しを撤回し、時間外で16〜19%下落した。四半期売上は5320万ドルで29%減。",
-          "text_spa": "C3.ai retiró su previsión anual al pasar al modelo C3 Code y cayó entre 16% y 19% fuera de horario; los ingresos trimestrales fueron de 53,2 millones de dólares, 29% menos.",
-          "source": "Reuters (Investing.com)",
-          "url": "https://www.investing.com/news/stock-market-news/c3ai-withdraws-fullyear-forecast-as-it-shifts-to-new-c3-code-business-model-5062745",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": null,
-          "added_at_kst": "2026-12-03 10:19:11 KST"
-        }
-      ]
+      "news": []
     },
     "PSQL": {
       "close": 4.8,
@@ -13002,22 +12972,7 @@
       "close": 292.24,
       "close_time_et": "2026-12-09 16:00:02 EST",
       "currency": "USD",
-      "news": [
-        {
-          "text_kor": "3분기 매출이 예상을 웃돌고 연간 전망을 상향하며 마이크로소프트와 계약을 확대해 시간외에서 7~10% 급등했다.",
-          "text_eng": "Snowflake jumped roughly 7–10% after hours on a Q3 revenue beat, raised full-year guidance and an expanded Microsoft deal.",
-          "text_jpn": "スノーフレイクは第3四半期売上が予想を上回り、通期見通しを引き上げ、マイクロソフトとの契約も拡大したため、時間外で7〜10%上昇した。",
-          "text_spa": "Snowflake subió entre 7% y 10% fuera de horario tras superar las previsiones de ingresos del tercer trimestre, elevar su guía anual y ampliar su acuerdo con Microsoft.",
-          "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/snowflake-stock-soars-on-solid-q3-revenue-expanded-microsoft-deal-220011428.html",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-02 17:00:00 EST",
-          "added_at_kst": "2026-12-03 10:19:11 KST"
-        }
-      ]
+      "news": []
     },
     "HWC": {
       "close": 55.51,
@@ -13042,20 +12997,6 @@
       "close_time_et": "2026-12-09 16:00:02 EST",
       "currency": "USD",
       "news": [
-        {
-          "text_kor": "3분기 매출 116.3억 달러·조정 EPS 4.14달러로 예상을 웃돌았지만 4분기 전망이 기대에 못 미쳐 시간외에서 10% 넘게 급락했다.",
-          "text_eng": "Salesforce beat Q3 estimates with $11.63B revenue and $4.14 adjusted EPS, but weak Q4 guidance sent shares down over 10% after hours.",
-          "text_jpn": "セールスフォースは第3四半期売上116.3億ドル、調整後EPS4.14ドルと予想を上回ったが、第4四半期見通しが期待に届かず時間外で10%超下落した。",
-          "text_spa": "Salesforce superó las previsiones del tercer trimestre con ingresos de 11.630 millones de dólares y BPA ajustado de 4,14 dólares, pero la débil guía del cuarto trimestre llevó las acciones a caer más de 10% fuera de horario.",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612030626476009",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-02 16:26:00 EST",
-          "added_at_kst": "2026-12-03 10:19:11 KST"
-        },
         {
           "text_kor": "세일즈포스가 3분기 실적은 예상을 웃돌았지만 4분기 가이던스가 시장 기대에 못 미쳐 프리마켓에서 10% 넘게 하락했다.",
           "text_eng": "Salesforce fell over 10% in premarket after Q3 results beat estimates but Q4 guidance missed expectations.",
@@ -19261,20 +19202,6 @@
           "url_spa": null,
           "published_at_et": "2026-12-02 19:59:00 EST",
           "added_at_kst": "2026-12-03 14:13:14 KST"
-        },
-        {
-          "text_kor": "비트코인이 원화 8000만원, 달러 6만달러선을 하회했으며 미국 현물 ETF에서 12월 첫 거래일 3억1440만달러가 순유출돼 회복세가 더디다.",
-          "text_eng": "Bitcoin fell below 80 million won and $60,000 as US spot Bitcoin ETFs saw $314.4M net outflows on the first trading day of December, slowing the recovery.",
-          "text_jpn": "ビットコインは韓国ウォン建てで8000万ウォン、ドル建てで6万ドルを下回り、米国の現物ETFは12月最初の取引日に3億1440万ドルの純流出となり、回復は鈍い。",
-          "text_spa": "Bitcoin cayó por debajo de 80 millones de wones y de 60.000 dólares, y los ETF al contado de EE. UU. registraron salidas netas de 314,4 millones de dólares el primer día de diciembre, frenando la recuperación.",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612030835259928",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-02 18:35:00 EST",
-          "added_at_kst": "2026-12-03 10:19:24 KST"
         },
         {
           "text_kor": "비트코인이 원화 기준 8000만원, 달러 기준 6만달러선을 하회했다. 미국 현물 ETF에서 12월 1일 3억1440만달러가 순유출되며 투자심리가 '극단적 공포'(12점) 수준에 머물렀다.",
