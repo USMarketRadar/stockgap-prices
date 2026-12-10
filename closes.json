@@ -1,7 +1,7 @@
 {
   "close_date": "2026-12-09",
   "source": "stock_gap_finance_v7_quote.regularMarketPrice",
-  "fetched_at_kst": "2026-12-10T12:12:51.329184+09:00",
+  "fetched_at_kst": "2026-12-10T14:15:35.153770+09:00",
   "quotes": {
     "CVCO": {
       "close": 689.74,
@@ -19188,34 +19188,6 @@
           "url_spa": null,
           "published_at_et": "2026-12-03 00:45:00 EST",
           "added_at_kst": "2026-12-03 16:17:46 KST"
-        },
-        {
-          "text_kor": "거래소 비트코인 순유입이 5일 연속 이어지고 12월 1일 1만9900BTC로 8월 이후 최대를 기록했다. 크립토퀀트는 수요 부진 시 5만달러 부근까지 하락할 수 있다고 분석했다.",
-          "text_eng": "Bitcoin exchange net inflows hit 19,900 BTC on Dec 1, the largest since August and a fifth straight day; CryptoQuant warns of a drop toward $50,000 if demand stays weak.",
-          "text_jpn": "取引所へのビットコイン純流入は12月1日に1万9900BTCと8月以来の高水準となり5日連続となった。クリプトクアントは需要が弱いままなら5万ドル近辺まで下落し得ると分析している。",
-          "text_spa": "Las entradas netas de bitcoin a exchanges alcanzaron 19.900 BTC el 1 de diciembre, el mayor nivel desde agosto y el quinto día seguido; CryptoQuant advierte de una caída hacia 50.000 dólares si la demanda sigue débil.",
-          "source": "파이낸셜뉴스(뉴스1)",
-          "url": "https://www.fnnews.com/news/202612030959587739",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-02 19:59:00 EST",
-          "added_at_kst": "2026-12-03 14:13:14 KST"
-        },
-        {
-          "text_kor": "비트코인이 원화 기준 8000만원, 달러 기준 6만달러선을 하회했다. 미국 현물 ETF에서 12월 1일 3억1440만달러가 순유출되며 투자심리가 '극단적 공포'(12점) 수준에 머물렀다.",
-          "text_eng": "Bitcoin slipped below 80 million won and $60,000 as US spot ETFs saw $314.4M of net outflows on Dec 1, keeping the Fear & Greed index at 12 (extreme fear).",
-          "text_jpn": "ビットコインはウォン建てで8000万ウォン、ドル建てで6万ドルを割り込んだ。12月1日に米国の現物ETFから3億1440万ドルが純流出し、恐怖・強欲指数は12の「極度の恐怖」にとどまった。",
-          "text_spa": "Bitcoin cayó por debajo de 80 millones de wones y de 60.000 dólares tras una salida neta de 314,4 millones de dólares de los ETF al contado de EE. UU. el 1 de diciembre; el índice de miedo y codicia está en 12 (miedo extremo).",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261203_0003893509",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-02 18:34:55 EST",
-          "added_at_kst": "2026-12-03 14:13:14 KST"
         }
       ]
     }
