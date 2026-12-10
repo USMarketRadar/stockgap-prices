@@ -1,7 +1,7 @@
 {
   "close_date": "2026-12-09",
   "source": "stock_gap_finance_v7_quote.regularMarketPrice",
-  "fetched_at_kst": "2026-12-10T20:19:17.219036+09:00",
+  "fetched_at_kst": "2026-12-10T22:19:14.789741+09:00",
   "quotes": {
     "CVCO": {
       "close": 689.74,
@@ -1867,20 +1867,6 @@
           "url_spa": null,
           "published_at_et": "2026-12-04 09:58:00 EST",
           "added_at_kst": "2026-12-05 02:13:24 KST"
-        },
-        {
-          "text_kor": "젠슨 황 CEO가 의회 증언에서 엔비디아 칩 일부의 중국 우회 반출을 인정했다는 보도로 엔비디아가 약 3% 하락한 151.72달러에 마감했고 반도체주도 약세였다.",
-          "text_eng": "Nvidia fell about 3% to $151.72 and chip stocks weakened after reports that CEO Jensen Huang acknowledged in congressional testimony that some chips were diverted to China.",
-          "text_jpn": "ジェンスン・ファンCEOが議会証言で一部のエヌビディア製チップが中国へ迂回流出したことを認めたとの報道で、エヌビディアは約3%安の151.72ドルで終え、半導体株も軟調だった。",
-          "text_spa": "Nvidia cayó cerca de un 3% hasta 151,72 dólares y los fabricantes de chips se debilitaron tras informarse de que Jensen Huang admitió en su testimonio ante el Congreso que parte de los chips se desvió a China.",
-          "source": "톱스타뉴스",
-          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16291974",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-02 16:41:00 EST",
-          "added_at_kst": "2026-12-03 22:13:35 KST"
         },
         {
           "text_kor": "젠슨 황 CEO가 의회 청문회에서 칩의 중국 반출을 인정한 뒤 엔비디아가 3%가량 하락하고 반도체주 전반이 약세를 보였다.",
@@ -19138,20 +19124,6 @@
           "url_spa": null,
           "published_at_et": "2026-12-03 13:36:00 EST",
           "added_at_kst": "2026-12-04 08:22:22 KST"
-        },
-        {
-          "text_kor": "비트코인이 오픈AI·앤트로픽·구글 등 빅테크의 양자내성암호 전환 성명 여파로 11%대 급락해 5만2천달러대로 내려앉았다. 업비트에서는 9% 내린 7천238만원대에 거래됐다.",
-          "text_eng": "Bitcoin plunged about 11% to the $52,000 range after big tech firms including OpenAI, Anthropic and Google backed a shift to post-quantum cryptography. On Upbit it fell 9% to about 72.38 million won.",
-          "text_jpn": "ビットコインは、OpenAIやAnthropic、Googleなど大手テック企業が耐量子暗号への移行を支持する声明を出した影響で約11%急落し、5万2千ドル台まで下落した。アップビットでは9%安の約7238万ウォンで取引された。",
-          "text_spa": "Bitcoin se desplomó cerca de un 11% hasta la zona de 52.000 dólares tras la declaración de grandes tecnológicas como OpenAI, Anthropic y Google a favor de pasar a criptografía poscuántica. En Upbit cayó un 9% hasta unos 72,38 millones de wones.",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261203193600002?section=industry%2Fall",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-03 06:45:00 EST",
-          "added_at_kst": "2026-12-03 22:13:35 KST"
         },
         {
           "text_kor": "미 정부가 양자내성암호 전환을 촉구하고 업계 인사들이 일부 BTC를 매도했다고 밝히면서 비트코인이 최대 11% 급락해 5만3000달러 아래로 떨어졌다.",
