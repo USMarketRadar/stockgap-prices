@@ -1,7 +1,7 @@
 {
   "close_date": "2026-12-09",
   "source": "stock_gap_finance_v7_quote.regularMarketPrice",
-  "fetched_at_kst": "2026-12-11T02:12:29.241917+09:00",
+  "fetched_at_kst": "2026-12-11T04:13:16.206724+09:00",
   "quotes": {
     "CVCO": {
       "close": 689.74,
@@ -19081,20 +19081,6 @@
           "url_spa": null,
           "published_at_et": "2026-12-03 13:36:00 EST",
           "added_at_kst": "2026-12-04 08:22:22 KST"
-        },
-        {
-          "text_kor": "미국 현물 비트코인 ETF가 10거래일 만에 1억9020만달러 순유입으로 돌아섰으나, 비트코인은 5만7000달러 아래로 밀렸다.",
-          "text_eng": "US spot Bitcoin ETFs saw net inflows of $190.2M for the first time in 10 trading days, even as Bitcoin slid below $57,000.",
-          "text_jpn": "米国の現物ビットコインETFが10取引日ぶりに1億9020万ドルの純流入に転じたが、ビットコインは5万7000ドルを割り込んだ。",
-          "text_spa": "Los ETF de Bitcoin al contado de EE.UU. registraron entradas netas de 190,2 millones de dólares por primera vez en 10 sesiones, mientras Bitcoin caía por debajo de 57.000 dólares.",
-          "source": "토큰포스트",
-          "url": "https://www.tokenpost.kr/news/briefing/448393",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-03 02:03:15 EST",
-          "added_at_kst": "2026-12-04 02:16:19 KST"
         }
       ]
     }
