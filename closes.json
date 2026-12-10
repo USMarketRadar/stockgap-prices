@@ -1,7 +1,7 @@
 {
   "close_date": "2026-12-09",
   "source": "stock_gap_finance_v7_quote.regularMarketPrice",
-  "fetched_at_kst": "2026-12-10T18:18:50.438714+09:00",
+  "fetched_at_kst": "2026-12-10T20:19:17.219036+09:00",
   "quotes": {
     "CVCO": {
       "close": 689.74,
@@ -18887,6 +18887,12 @@
     "RIGL": {
       "close": 40.48,
       "close_time_et": "2026-12-09 16:00:01 EST",
+      "currency": "USD",
+      "news": []
+    },
+    "BN": {
+      "close": 42.24,
+      "close_time_et": "2026-12-09 16:00:02 EST",
       "currency": "USD",
       "news": []
     },
