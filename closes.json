@@ -1,7 +1,7 @@
 {
   "close_date": "2026-12-09",
   "source": "stock_gap_finance_v7_quote.regularMarketPrice",
-  "fetched_at_kst": "2026-12-10T14:15:35.153770+09:00",
+  "fetched_at_kst": "2026-12-10T16:21:42.577803+09:00",
   "quotes": {
     "CVCO": {
       "close": 689.74,
@@ -19174,20 +19174,6 @@
           "url_spa": null,
           "published_at_et": "2026-12-03 02:03:15 EST",
           "added_at_kst": "2026-12-04 02:16:19 KST"
-        },
-        {
-          "text_kor": "비트코인이 목요일 아시아 시간대 5만8000달러 아래로 밀렸다. 연준 50bp 인상 가능성 재부각과 미 10년물 금리 5% 돌파, 트럼프미디어의 비트코인 담보 대출 논란이 하방 압력을 키웠다.",
-          "text_eng": "Bitcoin fell below $58,000 in Thursday Asian hours as 50bp Fed hike odds resurfaced, the US 10-year yield topped 5%, and Trump Media's bitcoin-collateralized loan drew scrutiny.",
-          "text_jpn": "ビットコインは木曜のアジア時間に5万8000ドルを割り込んだ。FRBの50bp利上げ観測の再浮上、米10年債利回りの5%超え、トランプメディアのビットコイン担保融資が重しとなった。",
-          "text_spa": "Bitcoin cayó por debajo de 58.000 dólares en horario asiático del jueves por el regreso de las apuestas a una subida de 50 pb de la Fed, el bono a 10 años por encima del 5% y la polémica del préstamo con bitcoin de Trump Media.",
-          "source": "코인데스크코리아",
-          "url": "https://www.coindesk.com/ko/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-03 00:45:00 EST",
-          "added_at_kst": "2026-12-03 16:17:46 KST"
         }
       ]
     }
