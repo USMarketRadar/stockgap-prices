@@ -1,7 +1,7 @@
 {
   "close_date": "2026-12-10",
   "source": "stock_gap_finance_v7_quote.regularMarketPrice",
-  "fetched_at_kst": "2026-12-11T20:18:40.836604+09:00",
+  "fetched_at_kst": "2026-12-11T22:20:55.673238+09:00",
   "quotes": {
     "CVCO": {
       "close": 673.65,
@@ -2093,22 +2093,7 @@
       "close": 709.77,
       "close_time_et": "2026-12-10 16:00:00 EST",
       "currency": "USD",
-      "news": [
-        {
-          "text_kor": "골드만삭스가 마이크론 투자의견을 '중립'에서 '매수'로 올리고 2027년까지 AI 서버용 D램 공급 부족을 전망하면서 마이크론이 5.78% 상승했다.",
-          "text_eng": "Goldman Sachs upgraded Micron from Neutral to Buy, forecasting DRAM supply shortages for AI servers through 2027; Micron rose 5.78%.",
-          "text_jpn": "ゴールドマン・サックスがマイクロンの投資判断を「中立」から「買い」に引き上げ、2027年までAI向けDRAMの供給不足を予想。マイクロンは5.78%上昇した。",
-          "text_spa": "Goldman Sachs elevó a Micron de Neutral a Compra y prevé escasez de DRAM para servidores de IA hasta 2027; Micron subió un 5,78 %.",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/2026120490466",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-03 19:21:13 EST",
-          "added_at_kst": "2026-12-04 22:15:37 KST"
-        }
-      ]
+      "news": []
     },
     "HOOD": {
       "close": 69.2,
@@ -15411,20 +15396,6 @@
           "url_spa": null,
           "published_at_et": "2026-12-04 12:31:00 EST",
           "added_at_kst": "2026-12-05 04:14:19 KST"
-        },
-        {
-          "text_kor": "골드만삭스의 마이크론 상향에 필라델피아 반도체지수가 3.90% 급등한 10002.29로 마감했고 AMD는 7.14% 올랐다.",
-          "text_eng": "The Philadelphia Semiconductor Index jumped 3.90% to 10,002.29 on Goldman's Micron upgrade, with AMD up 7.14%.",
-          "text_jpn": "ゴールドマンによるマイクロン格上げでフィラデルフィア半導体指数が3.90%急騰し10002.29で引け、AMDは7.14%上昇した。",
-          "text_spa": "El índice de semiconductores de Filadelfia subió un 3,90 % hasta 10.002,29 tras la mejora de Micron por Goldman; AMD ganó un 7,14 %.",
-          "source": "이투데이",
-          "url": "https://www.etoday.co.kr/news/view/2656753",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-03 17:59:00 EST",
-          "added_at_kst": "2026-12-04 22:15:37 KST"
         }
       ]
     },
@@ -18924,20 +18895,6 @@
           "url_spa": null,
           "published_at_et": "2026-12-04 01:05:54 EST",
           "added_at_kst": "2026-12-05 00:14:23 KST"
-        },
-        {
-          "text_kor": "비트코인이 4일 오후 2시11분(KST) 기준 5만1609달러로 4시간 전보다 3.24% 하락했고 24시간 전 대비 -12.04%를 기록했다.",
-          "text_eng": "Bitcoin fell 3.24% in four hours to $51,609 as of 2:11 PM KST on Dec 4, down 12.04% from 24 hours earlier.",
-          "text_jpn": "ビットコインは12月4日午後2時11分(KST)時点で4時間前比3.24%下落の5万1609ドル、24時間前比では12.04%安となった。",
-          "text_spa": "Bitcoin cayó un 3,24 % en cuatro horas hasta 51.609 dólares a las 14:11 KST del 4 de dic., un 12,04 % menos que hace 24 horas.",
-          "source": "토큰포스트",
-          "url": "https://www.tokenpost.kr/news/breaking/449105",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-04 00:31:41 EST",
-          "added_at_kst": "2026-12-04 22:15:37 KST"
         }
       ]
     }
