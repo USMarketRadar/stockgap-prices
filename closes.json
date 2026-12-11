@@ -1,7 +1,7 @@
 {
   "close_date": "2026-12-10",
   "source": "stock_gap_finance_v7_quote.regularMarketPrice",
-  "fetched_at_kst": "2026-12-11T14:12:57.813832+09:00",
+  "fetched_at_kst": "2026-12-11T16:18:39.551644+09:00",
   "quotes": {
     "CVCO": {
       "close": 673.65,
@@ -12771,22 +12771,7 @@
       "close": 31.92,
       "close_time_et": "2026-12-10 16:00:02 EST",
       "currency": "USD",
-      "news": [
-        {
-          "text_kor": "센티넬원이 3분기 매출 3억1470만 달러(22%↑)와 EPS 0.11달러로 예상을 웃돌고 연간 전망을 상향해 시간외에서 약 13% 급등했습니다.",
-          "text_eng": "SentinelOne topped Q3 estimates (revenue $314.7M, +22%; EPS $0.11), raised its full-year outlook and authorized a $300M buyback; shares jumped about 13–14% after hours.",
-          "text_jpn": "SentinelOneは第3四半期の売上高3億1,470万ドル、EPS0.11ドルで予想を上回り、通期見通しを引き上げ、時間外で約13%上昇しました。",
-          "text_spa": "SentinelOne superó las previsiones del tercer trimestre, mejoró su guía anual y anunció una recompra de 300 millones de dólares; la acción subió más de un 13% fuera de horario.",
-          "source": "Investing.com Korea",
-          "url": "https://kr.investing.com/news/earnings/article-2198839",
-          "source_jpn": "Investing.com Japan",
-          "url_jpn": "https://jp.investing.com/news/stock-market-news/article-93CH-1779043",
-          "source_spa": "Investing.com España",
-          "url_spa": "https://es.investing.com/news/earnings/sentinelone-sube-tras-superar-previsiones-y-mejorar-perspectivas-3952796",
-          "published_at_et": "2026-12-03 16:27:00 EST",
-          "added_at_kst": "2026-12-04 14:15:59 KST"
-        }
-      ]
+      "news": []
     },
     "SHOP": {
       "close": 146.2,
@@ -15626,22 +15611,7 @@
       "close": 132.5,
       "close_time_et": "2026-12-10 16:00:03 EST",
       "currency": "USD",
-      "news": [
-        {
-          "text_kor": "가이드와이어는 1분기 실적이 예상을 웃돌았지만 2분기 매출 전망이 월가 예상(4억1,860만 달러)에 못 미쳐 시간외에서 약 12.7% 하락했습니다.",
-          "text_eng": "Guidewire beat Q1 estimates, but its Q2 revenue outlook fell short of the $418.6M Street estimate, sending shares down about 12.7% after hours.",
-          "text_jpn": "Guidewireは第1四半期が予想を上回りましたが、第2四半期の売上高見通しが市場予想(4億1,860万ドル)を下回り、時間外で約12.7%下落しました。",
-          "text_spa": "Guidewire superó las previsiones del primer trimestre, pero su guía de ingresos del segundo trimestre quedó por debajo de lo esperado (418,6 millones de dólares) y la acción cayó cerca de un 12,7% fuera de horario.",
-          "source": "Investing.com Korea",
-          "url": "https://kr.investing.com/news/stock-market-news/article-93CH-2198972",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-03 17:54:00 EST",
-          "added_at_kst": "2026-12-04 14:15:59 KST"
-        }
-      ]
+      "news": []
     },
     "ALK": {
       "close": 35.06,
@@ -18943,20 +18913,6 @@
           "added_at_kst": "2026-12-05 08:14:59 KST"
         },
         {
-          "text_kor": "일본 메타플래닛이 최대 4억 달러 규모 비트코인 매도를 검토하며 10만 BTC 보유 목표를 포기했습니다.",
-          "text_eng": "Japan's Metaplanet may sell $400 million of bitcoin and has abandoned its 100,000 BTC target.",
-          "text_jpn": "日本のメタプラネットは最大4億ドル相当のビットコイン売却を検討し、10万BTC保有目標を断念しました。",
-          "text_spa": "La japonesa Metaplanet podría vender 400 millones de dólares en bitcoin y abandona su objetivo de 100.000 BTC.",
-          "source": "CoinDesk",
-          "url": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": null,
-          "added_at_kst": "2026-12-04 14:15:59 KST"
-        },
-        {
           "text_kor": "AI주 매도세 속에 비트코인이 5만달러선을 시험하며 9주 연속 하락을 앞두고 있다. 미국 현물 ETF에서는 목요일 7억1560만달러가 순유출돼 5월 이후 최대 규모였다.",
           "text_eng": "Bitcoin is testing the $50,000 level amid an AI stock selloff and is on track for a ninth straight weekly decline. US spot bitcoin ETFs saw $715.6 million in net outflows Thursday, the largest since May.",
           "text_jpn": "AI株の売りが広がる中、ビットコインは5万ドル水準を試しており、9週連続の下落となる見通し。米国の現物ETFでは木曜に7億1560万ドルの純流出となり、5月以来最大となった。",
@@ -19025,20 +18981,6 @@
           "url_spa": null,
           "published_at_et": "2026-12-04 00:31:41 EST",
           "added_at_kst": "2026-12-04 22:15:37 KST"
-        },
-        {
-          "text_kor": "AI·양자컴퓨터가 기존 암호체계를 위협할 수 있다는 우려로 비트코인이 5만 달러선까지 밀리며 2년여 만에 최저치를 기록했습니다.",
-          "text_eng": "Bitcoin fell toward $50,000, a two-year low, on fears that AI and quantum computing could break existing encryption.",
-          "text_jpn": "AIや量子コンピューターが既存の暗号を破るとの懸念からビットコインは5万ドル近辺まで下落し、約2年ぶりの安値を付けました。",
-          "text_spa": "Bitcoin cayó hasta cerca de los 50.000 dólares, mínimo en dos años, por temores de que la IA y la computación cuántica rompan el cifrado actual.",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/MYH20261204007900038",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-03 20:19:45 EST",
-          "added_at_kst": "2026-12-04 14:15:59 KST"
         }
       ]
     }
