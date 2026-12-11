@@ -1,7 +1,7 @@
 {
   "close_date": "2026-12-10",
   "source": "stock_gap_finance_v7_quote.regularMarketPrice",
-  "fetched_at_kst": "2026-12-11T16:18:39.551644+09:00",
+  "fetched_at_kst": "2026-12-11T18:14:07.120156+09:00",
   "quotes": {
     "CVCO": {
       "close": 673.65,
@@ -18939,20 +18939,6 @@
           "url_spa": null,
           "published_at_et": "2026-12-04 04:00:00 EST",
           "added_at_kst": "2026-12-05 02:13:24 KST"
-        },
-        {
-          "text_kor": "AI·양자컴퓨터가 기존 암호체계를 위협할 수 있다는 우려에 비트코인이 급락해 업비트에서 7000만 원 아래로 내려갔습니다. 2024년 2월 이후 약 2년 10개월 만입니다.",
-          "text_eng": "Bitcoin slid below 70 million won on Upbit for the first time in about 2 years 10 months, as fears that AI and quantum computing could threaten its cryptography triggered a sell-off.",
-          "text_jpn": "AIと量子コンピューターが既存の暗号方式を脅かすとの懸念からビットコインが急落し、アップビットで7000万ウォンを割り込みました。2024年2月以来、約2年10カ月ぶりです。",
-          "text_spa": "Bitcoin cayó por debajo de 70 millones de wones en Upbit por primera vez en unos 2 años y 10 meses, ante el temor de que la IA y la computación cuántica amenacen su criptografía.",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612041519449526",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-04 01:19:00 EST",
-          "added_at_kst": "2026-12-04 16:21:30 KST"
         },
         {
           "text_kor": "타이거리서치는 양자컴퓨터로 비트코인 암호를 뚫을 수 없으며 최근 투매가 과도하다고 평가했다.",
