@@ -1,7 +1,7 @@
 {
   "close_date": "2026-12-11",
   "source": "stock_gap_finance_v7_quote.regularMarketPrice",
-  "fetched_at_kst": "2026-12-12T06:15:27.575651+09:00",
+  "fetched_at_kst": "2026-12-12T08:17:35.490279+09:00",
   "quotes": {
     "CVCO": {
       "close": 688.25,
@@ -1839,20 +1839,6 @@
           "url_spa": "https://capital.es/empresas/nvidia-retrasa-su-informe-trimestral-y-reconoce-deficiencias-en-sus-controles-financieros/240901/",
           "published_at_et": "2026-12-04 19:25:00 EST",
           "added_at_kst": "2026-12-05 20:22:27 KST"
-        },
-        {
-          "text_kor": "엔비디아가 분기 보고서(10-Q) 제출을 연기하고 오픈AI 매출 우려가 겹치며 7.81% 급락한 138.81달러로 마감했다.",
-          "text_eng": "Nvidia fell 7.81% to $138.81 after delaying its 10-Q filing, compounded by OpenAI revenue worries.",
-          "text_jpn": "エヌビディアは10-Q提出の延期とOpenAIの売上懸念が重なり、7.81%急落の138.81ドルで引けた。",
-          "text_spa": "Nvidia cayó un 7,81% hasta 138,81 dólares tras aplazar la presentación de su 10-Q y por las dudas sobre los ingresos de OpenAI.",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612050631036478",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-04 17:34:00 EST",
-          "added_at_kst": "2026-12-05 08:14:59 KST"
         }
       ]
     },
@@ -15339,22 +15325,7 @@
       "close": 33.73,
       "close_time_et": "2026-12-11 16:00:00 EST",
       "currency": "USD",
-      "news": [
-        {
-          "text_kor": "반도체 3배 레버리지 ETF SOXL이 19.78% 폭락한 38.20달러로 마감했고 필라델피아 반도체지수는 6.4% 하락했다.",
-          "text_eng": "Leveraged semiconductor ETF SOXL plunged 19.78% to $38.20 as the Philadelphia semiconductor index dropped 6.4%.",
-          "text_jpn": "半導体3倍レバレッジETFのSOXLは19.78%急落の38.20ドルで引け、フィラデルフィア半導体指数は6.4%下落した。",
-          "text_spa": "El ETF apalancado de semiconductores SOXL se desplomó un 19,78% hasta 38,20 dólares y el índice de semiconductores de Filadelfia cayó un 6,4%.",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612050631036478",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-04 17:34:00 EST",
-          "added_at_kst": "2026-12-05 08:14:59 KST"
-        }
-      ]
+      "news": []
     },
     "SON": {
       "close": 46.6,
@@ -18796,20 +18767,6 @@
           "url_spa": null,
           "published_at_et": "2026-12-04 16:30:23 EST",
           "added_at_kst": "2026-12-05 18:22:08 KST"
-        },
-        {
-          "text_kor": "AI·양자컴퓨터의 암호 해독 우려로 비트코인이 5만 달러 선이 무너지며 2년 4개월 만에 최저로 떨어졌다.",
-          "text_eng": "Bitcoin broke below $50,000 for the first time in 2 years 4 months amid AI/quantum-computing fears over cryptography.",
-          "text_jpn": "AIや量子コンピューターによる暗号解読への懸念でビットコインが5万ドルを割り込み、2年4カ月ぶりの安値となった。",
-          "text_spa": "Bitcoin cayó por debajo de 50.000 dólares por primera vez en 2 años y 4 meses por temores a que la IA y la computación cuántica rompan la criptografía.",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261205006700075?section=international%2Fall",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-04 15:43:26 EST",
-          "added_at_kst": "2026-12-05 08:14:59 KST"
         }
       ]
     }
