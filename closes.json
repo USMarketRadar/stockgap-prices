@@ -1,7 +1,7 @@
 {
   "close_date": "2026-12-10",
   "source": "stock_gap_finance_v7_quote.regularMarketPrice",
-  "fetched_at_kst": "2026-12-12T00:19:22.296104+09:00",
+  "fetched_at_kst": "2026-12-12T02:18:04.293589+09:00",
   "quotes": {
     "CVCO": {
       "close": 673.65,
@@ -1853,20 +1853,6 @@
           "url_spa": null,
           "published_at_et": "2026-12-04 17:34:00 EST",
           "added_at_kst": "2026-12-05 08:14:59 KST"
-        },
-        {
-          "text_kor": "엔비디아가 분기보고서(10-Q) 제출을 연기할 것이라는 보도에 장중 7.55% 급락했고, 오픈AI 매출 부진 우려로 코어위브·ARM·AMD 등 AI·반도체주도 약세를 보였다.",
-          "text_eng": "Nvidia fell 7.55% on reports it will delay filing its quarterly 10-Q, and OpenAI revenue worries also pushed CoreWeave, ARM and AMD lower.",
-          "text_jpn": "エヌビディアは四半期報告書(10-Q)の提出を延期するとの報道で一時7.55%急落し、OpenAIの売上不振懸念でコアウィーブ、ARM、AMDなども下落した。",
-          "text_spa": "Nvidia cayó un 7,55% tras informes de que retrasará la presentación de su 10-Q trimestral, y la preocupación por los ingresos de OpenAI también hundió a CoreWeave, ARM y AMD.",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261204178700009",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-04 09:58:00 EST",
-          "added_at_kst": "2026-12-05 02:13:24 KST"
         }
       ]
     },
@@ -18852,20 +18838,6 @@
           "url_spa": null,
           "published_at_et": "2026-12-04 06:55:00 EST",
           "added_at_kst": "2026-12-05 04:14:19 KST"
-        },
-        {
-          "text_kor": "AI 발전에 따른 기존 암호체계 보안 우려로 비트코인이 10.45% 급락해 5만달러 선까지 내렸고, 미국 현물 BTC·ETH ETF에서 8억7090만달러가 순유출됐다.",
-          "text_eng": "Bitcoin fell 10.45% to around $50,000 on fears that AI advances threaten existing cryptography, with $870.9M in net outflows from US spot BTC and ETH ETFs.",
-          "text_jpn": "AIの進展による既存暗号の安全性懸念でビットコインは10.45%急落し5万ドル付近となり、米国の現物BTC・ETH ETFから8億7090万ドルが純流出した。",
-          "text_spa": "Bitcoin cayó un 10,45% hasta cerca de 50.000 dólares por el temor de que la IA amenace la criptografía actual, con salidas netas de 870,9 millones de dólares en los ETF al contado de BTC y ETH en EE. UU.",
-          "source": "블록미디어",
-          "url": "https://www.blockmedia.co.kr/archives/1174616",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-04 04:00:00 EST",
-          "added_at_kst": "2026-12-05 02:13:24 KST"
         }
       ]
     }
