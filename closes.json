@@ -1,7 +1,7 @@
 {
   "close_date": "2026-12-11",
   "source": "stock_gap_finance_v7_quote.regularMarketPrice",
-  "fetched_at_kst": "2026-12-12T10:19:50.056505+09:00",
+  "fetched_at_kst": "2026-12-12T12:12:56.269969+09:00",
   "quotes": {
     "CVCO": {
       "close": 688.25,
@@ -6023,20 +6023,6 @@
       "close_time_et": "2026-12-11 16:00:00 EST",
       "currency": "USD",
       "news": [
-        {
-          "text_kor": "삼성전자가 약 150억 달러에 인수를 추진 중이라는 보도로 시간외 주가가 약 60% 급등했으나 공식 발표는 없습니다.",
-          "text_eng": "Shares jumped about 60% after hours on a report that Samsung is nearing a $15 billion cash deal; no official announcement yet.",
-          "text_jpn": "サムスンが約150億ドルでの買収に近づいているとの報道で時間外株価が約60%急騰しましたが、正式発表はありません。",
-          "text_spa": "Las acciones se dispararon cerca de un 60% fuera de horario tras un informe de que Samsung se acerca a una compra de 15.000 millones de dólares; sin anuncio oficial.",
-          "source": "Barron's",
-          "url": "https://www.barrons.com/articles/samsung-modexus-ai-cooling-5a50ca8c",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": null,
-          "added_at_kst": "2026-12-05 10:22:57 KST"
-        },
         {
           "text_kor": "삼성전자가 데이터센터 냉각 업체 모덱서스(옛 모딘)를 약 150억 달러 현금에 인수하는 협상을 막바지 단계로 진행 중이라는 블룸버그 보도에 시간외에서 주가가 60% 넘게 급등했다. 발표는 이르면 다음 주 나올 수 있으나 아직 확정되지 않았다.",
           "text_eng": "Shares of Modexus (formerly Modine) surged over 60% after hours on a Bloomberg report that Samsung is in advanced talks to buy the data-center cooling maker for about $15B in cash. An announcement could come as soon as next week; it is unconfirmed.",
@@ -14746,20 +14732,6 @@
           "url_spa": "https://www.kucoin.com/es/news/flash/bitcoin-spot-etfs-see-536m-net-outflow-on-dec-4-blackrock-s-ibit-leads",
           "published_at_et": "2026-12-05 01:00:00 EST",
           "added_at_kst": "2026-12-05 20:22:27 KST"
-        },
-        {
-          "text_kor": "비트코인이 5만 달러에 이어 4만5000달러선까지 무너지며 24시간 기준 약 15% 급락했습니다.",
-          "text_eng": "Bitcoin fell below $50,000 and then $45,000, down about 15% over 24 hours.",
-          "text_jpn": "ビットコインは5万ドル、続いて4万5000ドルを割り込み、24時間で約15%下落しました。",
-          "text_spa": "Bitcoin cayó por debajo de 50.000 y luego de 45.000 dólares, con una baja de cerca del 15% en 24 horas.",
-          "source": "뉴데일리",
-          "url": "https://www.newdaily.co.kr/site/data/html/2026/12/05/2026120550013.html",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-04 19:54:00 EST",
-          "added_at_kst": "2026-12-05 10:22:57 KST"
         }
       ]
     },
@@ -18725,20 +18697,6 @@
           "url_spa": null,
           "published_at_et": "2026-12-04 20:52:00 EST",
           "added_at_kst": "2026-12-05 20:22:29 KST"
-        },
-        {
-          "text_kor": "AI·양자컴퓨터가 암호체계를 위협할 수 있다는 우려와 ETF 자금 이탈로 비트코인이 4만5000달러 아래로 급락하며 대량 청산이 발생했습니다.",
-          "text_eng": "Bitcoin plunged below $45,000 on fears that AI and quantum computing could weaken crypto security, alongside ETF outflows and heavy liquidations.",
-          "text_jpn": "AIや量子コンピューターが暗号の安全性を脅かすとの懸念とETF資金流出でビットコインは4万5000ドルを割り込み、大量の清算が発生しました。",
-          "text_spa": "Bitcoin se desplomó por debajo de 45.000 dólares por temores de que la IA y la computación cuántica debiliten la seguridad cripto, con salidas de ETF y liquidaciones masivas.",
-          "source": "디지털투데이",
-          "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720861",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-04 19:00:39 EST",
-          "added_at_kst": "2026-12-05 10:22:58 KST"
         },
         {
           "text_kor": "양자컴 공포에 비트코인이 14% 급락해 4만달러대로 내려앉았다.",
