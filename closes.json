@@ -1,7 +1,7 @@
 {
   "close_date": "2026-12-11",
   "source": "stock_gap_finance_v7_quote.regularMarketPrice",
-  "fetched_at_kst": "2026-12-12T14:19:05.798410+09:00",
+  "fetched_at_kst": "2026-12-12T16:19:39.215721+09:00",
   "quotes": {
     "CVCO": {
       "close": 688.25,
@@ -18669,20 +18669,6 @@
           "url_spa": null,
           "published_at_et": "2026-12-05 01:47:00 EST",
           "added_at_kst": "2026-12-05 22:21:21 KST"
-        },
-        {
-          "text_kor": "AI·양자컴퓨터 위협 우려와 레버리지 청산이 겹치며 비트코인이 4만5000달러선을 내주고 한때 4만1666달러까지 밀렸습니다.",
-          "text_eng": "Bitcoin broke below $45,000 and touched $41,666 as AI/quantum-computing fears and leveraged liquidations compounded the selloff.",
-          "text_jpn": "AI・量子コンピューターへの懸念とレバレッジ清算が重なり、ビットコインは4万5000ドルを割り込み一時4万1666ドルまで下落した。",
-          "text_spa": "Bitcoin cayó por debajo de 45.000 dólares y llegó a tocar 41.666 por el temor a la IA y la computación cuántica y las liquidaciones apalancadas.",
-          "source": "시사저널",
-          "url": "https://www.sisajournal.com/news/articleView.html?idxno=396472",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-05 00:06:00 EST",
-          "added_at_kst": "2026-12-05 14:20:33 KST"
         },
         {
           "text_kor": "비트코인이 한때 4만1,666달러까지 급락했으며 주요 거래소에서 2시간 동안 9억 달러 넘는 롱 포지션이 청산됐다. AI의 암호 해독설은 확인되지 않았다.",
