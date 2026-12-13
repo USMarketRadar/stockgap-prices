@@ -1,7 +1,7 @@
 {
   "close_date": "2026-12-11",
   "source": "stock_gap_finance_v7_quote.regularMarketPrice",
-  "fetched_at_kst": "2026-12-14T00:16:44.680426+09:00",
+  "fetched_at_kst": "2026-12-14T02:21:09.710807+09:00",
   "quotes": {
     "CVCO": {
       "close": 688.25,
@@ -18548,27 +18548,6 @@
       "close_time_et": "2026-12-11 16:00:00 EST",
       "currency": "USD",
       "news": []
-    },
-    "BTC": {
-      "close": null,
-      "close_time_et": null,
-      "currency": "USD",
-      "news": [
-        {
-          "text_kor": "양자 암호 해독 우려와 미국 현물 ETF 대규모 순유출이 겹치며 비트코인이 업비트 기준 한때 6000만원선 아래로 밀렸다가 6000만원대를 회복했다.",
-          "text_eng": "Bitcoin briefly fell below 60 million won on Upbit amid quantum-cryptography fears and heavy US spot ETF outflows, then recovered into the 60-million range.",
-          "text_jpn": "量子暗号解読への懸念と米国現物ETFの大幅な純流出が重なり、ビットコインはUpbitで一時6000万ウォンを割り込んだ後、6000万ウォン台を回復した。",
-          "text_spa": "Bitcoin cayó brevemente por debajo de 60 millones de wones en Upbit por temores a la criptografía cuántica y fuertes salidas de ETF al contado en EE. UU., y luego se recuperó.",
-          "source": "디지털타임스",
-          "url": "https://www.dt.co.kr/article/12099113",
-          "source_jpn": null,
-          "url_jpn": null,
-          "source_spa": null,
-          "url_spa": null,
-          "published_at_et": "2026-12-06 00:59:00 EST",
-          "added_at_kst": "2026-12-07 00:19:14 KST"
-        }
-      ]
     }
   }
 }
