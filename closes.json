@@ -1,7 +1,7 @@
 {
   "close_date": "2026-12-16",
   "source": "stock_gap_finance_v7_quote.regularMarketPrice",
-  "fetched_at_kst": "2026-12-17T16:16:21.741490+09:00",
+  "fetched_at_kst": "2026-12-17T18:16:42.415216+09:00",
   "quotes": {
     "CVCO": {
       "close": 644.86,
@@ -18540,6 +18540,36 @@
     "RIGL": {
       "close": 36.68,
       "close_time_et": "2026-12-16 16:00:00 EST",
+      "currency": "USD",
+      "news": []
+    },
+    "QTUM": {
+      "close": 124.76,
+      "close_time_et": "2026-12-16 16:00:00 EST",
+      "currency": "USD",
+      "news": []
+    },
+    "BUG": {
+      "close": 55.21,
+      "close_time_et": "2026-12-16 16:00:01 EST",
+      "currency": "USD",
+      "news": []
+    },
+    "HACK": {
+      "close": 139.01,
+      "close_time_et": "2026-12-16 16:00:00 EST",
+      "currency": "USD",
+      "news": []
+    },
+    "IHAK": {
+      "close": 77.02,
+      "close_time_et": "2026-12-16 16:00:00 EST",
+      "currency": "USD",
+      "news": []
+    },
+    "SMDS": {
+      "close": 9.61,
+      "close_time_et": "2026-12-16 16:01:04 EST",
       "currency": "USD",
       "news": []
     }
