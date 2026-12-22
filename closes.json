@@ -1825,13 +1825,57 @@
       "close": 141.44,
       "close_time_et": "2026-12-21 16:00:00 EST",
       "currency": "USD",
-      "news": []
+      "news": [
+        {
+          "text_kor": "젠슨 황 CEO 사태 이후 엔비디아 주주들이 이사 해임 요건을 3분의 2에서 단순 과반으로 낮추고 로비 지출을 공개하라며 이사회를 압박하는 주주제안을 냈다. 21일 엔비디아는 141.4달러로 마감했다.",
+          "text_eng": "After the Jensen Huang controversy, Nvidia shareholders submitted proposals pressing the board to lower the threshold for removing directors from two-thirds to a simple majority and to disclose lobbying spending. Nvidia closed at $141.4 on Dec. 21.",
+          "text_jpn": "アクティビストがエヌビディアに対し、取締役会の説明責任とロビー活動の透明性を巡る2件の株主提案を提出し、フアンCEOへの監督責任を巡る取締役への圧力が強まっている。",
+          "text_spa": "Inversores activistas presentaron dos propuestas en Nvidia dirigidas a la rendición de cuentas del directorio y la transparencia en el cabildeo, lo que aumenta la presión sobre la supervisión del director ejecutivo Jensen Huang.",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261222051300009",
+          "source_jpn": "ニューズウィーク日本版",
+          "url_jpn": "https://www.newsweekjapan.jp/articles/-/344025",
+          "source_spa": "IUX24",
+          "url_spa": "https://www.iux24.com/es/news/investor-activists-file-proposals-at-nvidia-targeting-board-accountability-and-lobbying-transparency-20261221/",
+          "published_at_et": "2026-12-21 20:09:55 EST",
+          "added_at_kst": "2026-12-22 18:20:18 KST"
+        },
+        {
+          "text_kor": "미국 하원이 중국향 AI 반도체와 첨단 장비 수출을 제한하는 '2026년 수출통제 현대화법'을 331대 0으로 통과시켜 트럼프 대통령에게 보냈다. 법안은 엔비디아 등 업체가 최소 18개월 동안 중국 등에 블랙웰급 프로세서를 팔지 못하도록 한다.",
+          "text_eng": "The U.S. House passed the Export Controls Modernization Act of 2026 by 331-0, restricting exports of AI chips and advanced chipmaking equipment to China, and sent it to President Trump. The bill bars Nvidia and peers from selling Blackwell-class processors to China and other countries of concern for at least 18 months.",
+          "text_jpn": "米下院は21日、AI半導体の輸出規制を強化する法案を賛成331、反対0で可決した。エヌビディアの先端半導体が中国へ流出した疑惑を受けたもので、同盟国に中国向け半導体製造装置の販売制限も求める内容だ。",
+          "text_spa": "La Cámara de Representantes de Estados Unidos aprobó el lunes un amplio paquete de controles a las exportaciones de chips y lo remitió al presidente Donald Trump, en medio del escándalo de Nvidia y los envíos irregulares de tecnología a China.",
+          "source": "Investing.com",
+          "url": "https://kr.investing.com/news/stock-market-news/article-2216375",
+          "source_jpn": "朝日新聞",
+          "url_jpn": "https://www.asahi.com/articles/ASVDQ0082VDQUHBI02JM.html",
+          "source_spa": "EFE",
+          "url_spa": "https://efe.com/economia/2026-12-22/congreso-eeuu-aprobacion-controles-exportacion-chips/",
+          "published_at_et": "2026-12-21 17:13:00 EST",
+          "added_at_kst": "2026-12-22 18:20:18 KST"
+        }
+      ]
     },
     "TSLA": {
       "close": 391.54,
       "close_time_et": "2026-12-21 16:00:01 EST",
       "currency": "USD",
-      "news": []
+      "news": [
+        {
+          "text_kor": "정부가 중국산 테슬라 모델Y·모델3에도 감독형 FSD를 허용할지 본격 검토하기 시작했다. 기술 자료 검토와 국내 도로 실차 검증이 필요해 이른 시일 내 결론은 어렵다는 전망이다.",
+          "text_eng": "South Korean authorities have begun a full review of whether to allow Tesla's supervised FSD on China-made Model Y and Model 3 vehicles. A decision is not expected soon because the process requires reviewing technical data and real-road testing in Korea.",
+          "text_jpn": "韓国の交通当局は、テスラが中国製車両にもFSDを拡大するよう申請した件を再検討しており、12月18日にテスラ側と初の技術審査会議を開いた。",
+          "text_spa": "Las autoridades de transporte de Corea del Sur están reevaluando la solicitud de Tesla de ampliar su FSD a los vehículos fabricados en China, tras la reciente aprobación de esa tecnología en la Unión Europea.",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612211925425983",
+          "source_jpn": "The Finance Journal",
+          "url_jpn": "https://thefinance.co.kr/ja/consumer-discretionary/story/2026/12/n-6166",
+          "source_spa": "The Finance Journal",
+          "url_spa": "https://thefinance.co.kr/es/consumer-discretionary/story/2026/12/n-6166",
+          "published_at_et": "2026-12-21 05:25:43 EST",
+          "added_at_kst": "2026-12-22 18:20:18 KST"
+        }
+      ]
     },
     "QQQ": {
       "close": 677.99,
@@ -1855,7 +1899,22 @@
       "close": 91.85,
       "close_time_et": "2026-12-21 16:00:00 EST",
       "currency": "USD",
-      "news": []
+      "news": [
+        {
+          "text_kor": "샌디스크 주가는 장 초반 4.7% 하락한 87.95달러를 기록하며 내림세를 이어갔다. 웰스파고가 목표주가를 163달러에서 100달러로 낮춘 데 이어 마이크론의 신중한 NAND 전망이 부담으로 작용했다.",
+          "text_eng": "SanDisk shares fell 4.7% to $87.95 in early trading, extending a multi-session decline. The drop followed Wells Fargo's cut of its price target from $163 to $100, compounded by Micron's cautious NAND outlook.",
+          "text_jpn": "サンディスク株は序盤の取引で4.7%下落し87.95ドルとなり、数日にわたる下落が続いた。ウェルズ・ファーゴが目標株価を163ドルから100ドルへ引き下げ、マイクロンの慎重なNAND見通しも重荷となった。",
+          "text_spa": "Las acciones de SanDisk cayeron un 4,7% durante la sesión matutina hasta los 87,95 dólares, extendiendo una caída de varias sesiones que comenzó después de que Wells Fargo recortara su precio objetivo de 163 a 100 dólares.",
+          "source": "Investing.com",
+          "url": "https://kr.investing.com/news/stock-market-news/article-93CH-2216178",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": "Investing.com",
+          "url_spa": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-sandisk-93CH-3971775",
+          "published_at_et": "2026-12-21 10:10:00 EST",
+          "added_at_kst": "2026-12-22 18:20:18 KST"
+        }
+      ]
     },
     "LITE": {
       "close": 688.78,
@@ -15247,7 +15306,22 @@
       "close": 44.23,
       "close_time_et": "2026-12-21 16:00:00 EST",
       "currency": "USD",
-      "news": []
+      "news": [
+        {
+          "text_kor": "미국 의회가 대중 반도체 수출통제 강화 법안을 통과시킨 여파로 22일 삼성전자는 3.61%, SK하이닉스는 5.21% 내린 채 마감했다. 간밤 필라델피아 반도체지수도 0.67% 하락했다.",
+          "text_eng": "After the U.S. Congress passed a bill tightening semiconductor export controls on China, Samsung Electronics closed down 3.61% and SK hynix fell 5.21% on Dec. 22. The Philadelphia semiconductor index had dropped 0.67% overnight.",
+          "text_jpn": "米国の対中国AI半導体輸出規制強化を受け、22日の韓国株式市場ではサムスン電子が3.61%下落し、SKハイニックスは5%超下落した。",
+          "text_spa": "Las acciones de Samsung Electronics y SK Hynix cayeron con fuerza el martes después de que el Congreso de EE. UU. aprobara una amplia legislación que restringe el acceso de China a semiconductores avanzados y equipos para fabricar chips.",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261222044551008",
+          "source_jpn": "亜洲日報",
+          "url_jpn": "https://japan.ajunews.com/view/20261222160070953",
+          "source_spa": "Invezz",
+          "url_spa": "https://invezz.com/es/noticias/2026/12/22/por-que-caen-hoy-mas-de-un-4percent-las-acciones-de-samsung-y-sk-hynix/",
+          "published_at_et": "2026-12-22 01:52:15 EST",
+          "added_at_kst": "2026-12-22 18:20:18 KST"
+        }
+      ]
     },
     "SON": {
       "close": 43.75,
@@ -18572,6 +18646,41 @@
       "close_time_et": "2026-12-21 16:00:00 EST",
       "currency": "USD",
       "news": []
+    },
+    "BTC": {
+      "close": null,
+      "close_time_et": null,
+      "currency": "USD",
+      "news": [
+        {
+          "text_kor": "비트코인이 화요일 ETF 자금 유출과 유동성 악화, 위험자산 약세로 4만5,000달러 아래로 떨어졌다. 미국 현물 비트코인 ETF는 월요일 2억1,670만 달러, 12월 18일까지 한 주 동안 약 9억200만 달러가 순유출됐다.",
+          "text_eng": "Bitcoin fell below $45,000 on Tuesday as ETF outflows, weaker liquidity and a broader risk-asset selloff weighed on sentiment. U.S. spot bitcoin ETFs saw $216.7 million of net outflows on Monday and about $902 million in the week ended Dec. 18.",
+          "text_jpn": "ビットコインの価格が4万5000ドルを割り込んだ。米国の現物ETFから1週間で9億ドルを超える資金が流出し、投資家心理は悪化傾向にある。",
+          "text_spa": "Bitcoin cayó por debajo de los 45.000 dólares el martes ante la persistencia de los reembolsos en los ETF, el deterioro de la liquidez del mercado y una retirada generalizada de los activos de riesgo.",
+          "source": "Investing.com",
+          "url": "https://kr.investing.com/news/cryptocurrency-news/article-2216646",
+          "source_jpn": "ChosunBiz",
+          "url_jpn": "https://biz.chosun.com/jp/jp-finance/2026/12/22/5TPIFU5HQBH25JOE6FGBYIA6QY/",
+          "source_spa": "Investing.com",
+          "url_spa": "https://es.investing.com/news/cryptocurrency-news/bitcoin-cae-por-debajo-de-los-45000-dolares-mientras-continuan-las-salidas-de-los-etf-3972156",
+          "published_at_et": "2026-12-22 01:15:00 EST",
+          "added_at_kst": "2026-12-22 18:20:18 KST"
+        },
+        {
+          "text_kor": "윈터뮤트는 22일 보고서에서 비트코인이 성탄절 전 4만2500~4만8000달러 사이에서 등락할 것으로 전망했다. 미국 현물 비트코인 ETF는 지난주 9억200만 달러 순유출을 기록했다.",
+          "text_eng": "Wintermute said in a Dec. 22 report that bitcoin is likely to trade between $42,500 and $48,000 ahead of Christmas. U.S. spot bitcoin ETFs recorded about $902 million in net outflows last week.",
+          "text_jpn": "Wintermuteは、ビットコインが4万8000ドルの買い集め水準を下回りETF資金フローも不利だとして、休暇期間は慎重姿勢を維持し4万2500ドルから4万8000ドルのレンジを予想した。",
+          "text_spa": "Wintermute pronosticó que bitcoin se moverá en un rango de 42.500 a 48.000 dólares durante la semana de Navidad, después de que los ETF de bitcoin al contado de EE. UU. registraran 902 millones de dólares en salidas netas la semana pasada.",
+          "source": "토큰포스트",
+          "url": "https://www.tokenpost.kr/news/cryptocurrency/458419",
+          "source_jpn": "PANews",
+          "url_jpn": "https://www.panewslab.com/ja/articles/01a29b1a-fd82-75ed-819c-8176dcd87983",
+          "source_spa": "Crypto News",
+          "url_spa": "https://cryptodailywire.com/es/mercados/wintermute-bitcoin-42500-48000-range-christmas-week-es/",
+          "published_at_et": "2026-12-21 19:25:00 EST",
+          "added_at_kst": "2026-12-22 18:20:18 KST"
+        }
+      ]
     }
   }
 }
