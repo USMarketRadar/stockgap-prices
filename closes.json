@@ -1869,6 +1869,20 @@
           "added_at_kst": "2026-12-23 00:21:21 KST"
         },
         {
+          "text_kor": "엔비디아가 해외 고객을 대상으로 AI 반도체 판매 대신 임대하는 방식으로 사업 모델을 전환해 소유권을 유지하며 칩의 위치와 사용 현황을 추적하겠다고 밝혔다. 젠슨 황 CEO는 22일(현지시간) 팟캐스트에서 이 방향을 밝혔고, 엔비디아는 미국 정보기관 출신 전문가를 채용해 수출통제 내부 감시체계도 강화한다.",
+          "text_eng": "Nvidia said it will shift to leasing rather than selling AI chips to overseas customers, keeping ownership so it can track each chip's location and use. CEO Jensen Huang outlined the change on a podcast released Dec. 22 (local time), and Nvidia is also hiring former U.S. intelligence experts to strengthen internal export-control monitoring.",
+          "text_jpn": "エヌビディアのジェンセン・フアンCEOは、中国への先端AI半導体の密輸を防ぐ計画として、クラウド事業者に供給する一部システムの所有権を同社が保持する方針を示した。これにより機器の所在を追跡し、出荷後も数年間その機器が生む収益に対する権利を持てる一方、信頼できるパートナーへの直接販売は続けると述べた。",
+          "text_spa": "Jensen Huang dijo que Nvidia quiere quedarse con parte del alquiler de sus chips de IA y aspira a construir uno de los negocios de ingresos recurrentes más grandes del mundo. Nvidia mantendría la propiedad de algunos sistemas que suministra a proveedores de nube, lo que le permitiría rastrear el equipo y participar en los ingresos que genera, aunque seguirá vendiendo chips directamente a sus socios de mayor confianza.",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612222343181225",
+          "source_jpn": "Investing.com 日本語",
+          "url_jpn": "https://jp.investing.com/news/stock-market-news/article-1797139",
+          "source_spa": "Investing.com Español",
+          "url_spa": "https://es.investing.com/news/stock-market-news/nvidia-se-enriquece-vendiendo-chips-de-ia-y-ahora-quiere-alquilarlos-3972914",
+          "published_at_et": "2026-12-22 10:00:00 EST",
+          "added_at_kst": "2026-12-23 06:18:07 KST"
+        },
+        {
           "text_kor": "젠슨 황 CEO 사태 이후 엔비디아 주주들이 이사 해임 요건을 3분의 2에서 단순 과반으로 낮추고 로비 지출을 공개하라며 이사회를 압박하는 주주제안을 냈다. 21일 엔비디아는 141.4달러로 마감했다.",
           "text_eng": "After the Jensen Huang controversy, Nvidia shareholders submitted proposals pressing the board to lower the threshold for removing directors from two-thirds to a simple majority and to disclose lobbying spending. Nvidia closed at $141.4 on Dec. 21.",
           "text_jpn": "アクティビストがエヌビディアに対し、取締役会の説明責任とロビー活動の透明性を巡る2件の株主提案を提出し、フアンCEOへの監督責任を巡る取締役への圧力が強まっている。",
@@ -1959,6 +1973,20 @@
       "close_time_et": "2026-12-21 16:00:01 EST",
       "currency": "USD",
       "news": [
+        {
+          "text_kor": "유럽자동차제조업협회(ACEA) 통계에 따르면 테슬라의 11월 EU 신차 등록은 2만9183대로 전년 동월보다 140.7% 급증했고, 영국·EFTA를 포함한 유럽 전체로는 3만8923대로 70.7% 늘었다. 다만 영국과 EFTA 국가에서는 약 8.7% 감소했고, 중국 비야디는 유럽 전체에서 테슬라보다 많은 4만2275대를 등록했다.",
+          "text_eng": "ACEA data showed Tesla's November new-car registrations in the EU jumped 140.7% year over year to 29,183, and rose 70.7% to 38,923 across Europe including the UK and EFTA. Registrations in the UK and EFTA fell about 8.7%, and China's BYD registered 42,275 vehicles across Europe, more than Tesla.",
+          "text_jpn": "欧州自動車工業会(ACEA)の統計によると、テスラの11月のEU新車登録台数は前年同月比140.7%増の2万9183台、英国とEFTAを含む欧州全体では70.7%増の3万8923台だった。一方、英国とEFTA諸国では約8.7%減少し、中国のBYDは欧州全体でテスラを上回る4万2275台を登録した。",
+          "text_spa": "Según datos de ACEA, las matriculaciones de coches nuevos de Tesla en la UE en noviembre subieron un 140,7% interanual hasta 29.183 unidades, y un 70,7% hasta 38.923 en toda Europa, incluidos el Reino Unido y la AELC. En el Reino Unido y los países de la AELC cayeron alrededor de un 8,7%, y la china BYD matriculó 42.275 vehículos en Europa, más que Tesla.",
+          "source": "글로벌이코노믹",
+          "url": "https://www.g-enews.com/article/World/2026/12/2026122221411786739a1f309431_1",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-22 13:00:00 EST",
+          "added_at_kst": "2026-12-23 06:18:07 KST"
+        },
         {
           "text_kor": "테슬라의 운전자 보조 시스템 'Tesla Assisted Driving'(북미명 FSD)이 12월 15일 EU 차원의 찬성 표결 이후 독일에서 처음으로 승인돼 배포가 시작됐다. 독일 교통부는 네덜란드 RDW의 형식승인을 국내에서 인정하는 방식으로 12월 22일부터 승인이 유효하다고 밝혔다.",
           "text_eng": "Tesla Assisted Driving, known as Full Self-Driving in North America, received its first approval in Germany after the EU-wide vote in favor on Dec. 15, and Tesla began rolling it out there. Germany's transport ministry said the approval has been valid since Dec. 22, based on national recognition of the Dutch RDW type approval.",
@@ -18893,6 +18921,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "비트코인이 3% 넘게 올라 4만7000달러선을 돌파했고, 23일 오케이엑스 기준 3.24% 오른 4만7043.10달러에 거래됐다. 급등 과정에서 30분 동안 약 1억10만달러 규모의 포지션이 강제 청산됐으며, 이 가운데 숏 포지션이 9600만달러로 96%를 차지했다.",
+          "text_eng": "Bitcoin rose more than 3% and broke above $47,000, trading at $47,043.10, up 3.24%, on OKX on Dec. 23. About $100.1 million of positions were liquidated within 30 minutes during the surge, of which short positions accounted for $96 million, or 96%.",
+          "text_jpn": "ビットコインは上げ幅を広げ、一時4万7000ドル台を回復した。12月23日午前5時53分時点のバイナンスで24時間前比5.21%高の4万7003.55ドルとなり、午前2時36分の4万4995.13ドルから約3時間で2000ドル超反発した。",
+          "text_spa": "Bitcoin subió más de un 3% y superó los 47.000 dólares, cotizando a 47.043,10 dólares, un alza del 3,24%, en OKX el 23 de diciembre. Durante el repunte se liquidaron unos 100,1 millones de dólares en posiciones en 30 minutos, de los cuales 96 millones, el 96%, correspondieron a posiciones cortas.",
+          "source": "블록미디어",
+          "url": "https://www.blockmedia.co.kr/archives/1182518",
+          "source_jpn": "Bloomingbit 日本語",
+          "url_jpn": "https://jp.bloomingbit.io/feed/news/127150",
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-22 15:57:00 EST",
+          "added_at_kst": "2026-12-23 06:18:07 KST"
+        },
+        {
           "text_kor": "비트코인은 12월 5일 급락 이후 2주 넘게 4만1000~5만1000달러 구간에서 횡보했다. 글래스노드는 22일 보고서에서 연휴 기간 거래량이 적은 박스권 장세를 예상하면서도 단기 흐름은 약세로 평가했다.",
           "text_eng": "Bitcoin has traded sideways between $41,000 and $51,000 for more than two weeks since its Dec. 5 plunge. In a Dec. 22 report, Glassnode said it expects a low-volume range through the holidays but assessed the short-term trend as weak.",
           "text_jpn": "グラスノードは「ホリデー・レンジ」リポートで、ビットコインが年末まで4万1000〜5万1000ドルのレンジでボックス圏相場を続けると予想した。現物取引量の減少やマックスペインの6万1000ドル下回りを背景に、下落基調はなお維持されていると分析した。",
@@ -18947,6 +18989,20 @@
           "url_spa": "https://www.gate.com/es/news/detail/mysterious-whale-converts-3914-btc-to-127232-eth-over-past-month-26430577",
           "published_at_et": "2026-12-22 08:40:00 EST",
           "added_at_kst": "2026-12-23 00:21:21 KST"
+        },
+        {
+          "text_kor": "가상자산 전체 시가총액에서 비트코인이 차지하는 비중(도미넌스)이 54.2%로 떨어져 2024년 7월 이후 2년 5개월 만에 가장 낮아졌다. 최근 30일간 비트코인은 가치의 약 4분의 1을 잃은 반면, 스테이블코인을 제외한 알트코인 전체 시가총액은 약 14% 감소하는 데 그쳤다.",
+          "text_eng": "Bitcoin's share of total crypto market capitalization, its dominance, fell to 54.2%, the lowest level in 29 months, since July 2024. Over the past 30 days bitcoin lost about a quarter of its value, while the combined market cap of altcoins excluding stablecoins fell only about 14%.",
+          "text_jpn": "仮想通貨全体の時価総額に占めるビットコインの割合を示すビットコイン・ドミナンスが54.2%まで低下し、2024年7月以来、2年5カ月ぶりの低水準となった。過去30日間でビットコインは価値の約4分の1を失った一方、ステーブルコインを除くアルトコイン全体の時価総額は約14%の減少にとどまった。",
+          "text_spa": "La dominancia de bitcoin, su participación en la capitalización total del mercado cripto, cayó al 54,2%, su nivel más bajo en 29 meses, desde julio de 2024. En los últimos 30 días bitcoin perdió cerca de una cuarta parte de su valor, mientras que la capitalización conjunta de las altcoins, excluidas las stablecoins, bajó solo alrededor de un 14%.",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=06077846645681144&mediaCodeNo=257",
+          "source_jpn": "イーデイリー (EDAILY)",
+          "url_jpn": "https://ja.edaily.co.kr/news/eda202612225690/",
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-22 07:58:34 EST",
+          "added_at_kst": "2026-12-23 06:18:07 KST"
         },
         {
           "text_kor": "비트코인이 장기 보유자 매도와 고금리 부담에 밀려 22일 오후 3시 30분 4만4884달러로 24시간 전보다 2.17% 하락했다. 가상자산 공포·탐욕 지수는 '극단적 공포' 단계에 머물렀고, 시장은 25일 만기인 99억달러 규모 옵션을 단기 변수로 꼽는다.",
