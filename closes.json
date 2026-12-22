@@ -1867,6 +1867,20 @@
           "url_spa": "https://www.bloomberglinea.com/tecnologia/jensen-huang-pide-disculpas-a-empleados-de-nvidia-y-promete-recuperar-su-confianza/",
           "published_at_et": "2026-12-21 15:27:00 EST",
           "added_at_kst": "2026-12-22 20:16:02 KST"
+        },
+        {
+          "text_kor": "반도체 분석업체 세미애널리시스는 오픈AI가 GPT-Ada 모델을 AI 에이전트로 활용해 소프트웨어 스택을 자율 작성하며 엔비디아의 '소프트웨어 해자' 대부분을 우회했다고 밝혔다. 이를 통해 이전 세대 GB300이 엔비디아 공식 소프트웨어 스택으로 구동되는 루빈보다 우수한 성능을 냈다는 설명이다.",
+          "text_eng": "Chip research firm SemiAnalysis said OpenAI used its GPT-Ada model as an AI agent to autonomously write a software stack, bypassing much of Nvidia's \"software moat.\" It said the previous-generation GB300, optimized this way, outperformed Rubin running Nvidia's official software stack.",
+          "text_jpn": "半導体分析機関SemiAnalysisによると、OpenAIはモデル「GPT-Ada」を活用してエージェント方式でソフトウェアスタックを自律的に構築し、エヌビディアの「ソフトウェアの堀」の大部分を回避した。GPT-Adaで最適化したGB300 NVL72は、エヌビディア純正スタックを実行するVera Rubin NVL72をTCO1ドル当たりの生成トークン数で全面的に上回った。",
+          "text_spa": "Según la firma de investigación SemiAnalysis, OpenAI utilizó su modelo GPT-Ada para reescribir el código de bajo nivel para las GPU y la programación multi-GPU, lo que podría permitir superar importantes barreras de software de NVIDIA. Tras optimizar el código, la MI355X de AMD alcanzó una eficiencia de costes de hasta 2,09 veces la de los métodos disponibles públicamente para la GB300.",
+          "source": "코인니스",
+          "url": "https://coinness.com/stock-news/199045",
+          "source_jpn": "BigGo ファイナンス",
+          "url_jpn": "https://finance.biggo.jp/news/b9abc25a-edb5-4362-bf8a-6f42c904d16d",
+          "source_spa": "Gate News",
+          "url_spa": "https://www.gate.com/es/news/detail/openai-rewrites-gpu-code-with-gpt-ada-amd-chips-achieve-209x-cost-26420027",
+          "published_at_et": "2026-12-21 13:26:00 EST",
+          "added_at_kst": "2026-12-22 22:22:32 KST"
         }
       ]
     },
@@ -1875,6 +1889,20 @@
       "close_time_et": "2026-12-21 16:00:01 EST",
       "currency": "USD",
       "news": [
+        {
+          "text_kor": "테슬라가 텍사스 반도체 혁신 기금(TSIF)에서 4000만 달러(약 530억원) 규모의 보조금을 받아 기가텍사스에 반도체 연구·제조 학습 시설을 구축하고, 자율주행·AI 칩 개발 주기를 앞당긴다. 시설 확장에는 80억 달러가 투입될 예정이다.",
+          "text_eng": "Tesla secured a $40 million grant from the Texas Semiconductor Innovation Fund to build a semiconductor research and manufacturing learning facility at Gigafactory Texas, aiming to speed up development of self-driving and AI chips. The expansion represents an $8 billion investment.",
+          "text_jpn": "米テキサス州のアボット知事は12月18日、テスラにテキサス半導体革新基金（TSIF）から4,000万ドルの補助金を交付すると発表した。テスラはオースティンのギガファクトリー・テキサスに80億ドルを投じ、半導体の研究・試作ファブを拡張する計画である。",
+          "text_spa": "El gobernador de Texas, Greg Abbott, anunció un subsidio de 40 millones de dólares del Fondo de Innovación Semiconductora de Texas (TSIF) a Tesla para una instalación de investigación y fabricación de semiconductores en Gigafactory Texas, en Austin. La expansión representa una inversión de 8.000 millones de dólares y se espera que genere 500 empleos.",
+          "source": "더구루(Investing.com)",
+          "url": "https://kr.investing.com/news/stock-market-news/article-2216525",
+          "source_jpn": "日刊AI・半導体新聞",
+          "url_jpn": "https://ai-handotai.com/articles/tesla-texas-tsif-grant-40m-research-fab",
+          "source_spa": "Investing.com México",
+          "url_spa": "https://mx.investing.com/news/assorted/texas-otorga-a-tesla-subsidio-de-40m-para-expansion-en-gigafactory-432SI-3888019",
+          "published_at_et": "2026-12-22 00:40:00 EST",
+          "added_at_kst": "2026-12-22 22:22:32 KST"
+        },
         {
           "text_kor": "테슬라가 크리스마스 전 개인용 사이버캡 첫 차량 인도를 준비하는 가운데, 구매자 맷 홀름은 결제 안내를 받았고 24~48시간 안에 차를 받을 것으로 예상한다고 밝혔다. 차량 가격은 2만9990달러이며 월 299달러 자율주행 구독이 필요하다.",
           "text_eng": "As Tesla prepares to deliver the first privately owned Cybercab before Christmas, buyer Matt Holm said he received payment instructions and expects to get the car within 24 to 48 hours. The vehicle is priced at $29,990 and requires a $299 monthly autonomy subscription.",
@@ -18711,6 +18739,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "비트코인이 장기 보유자 매도와 고금리 부담에 밀려 22일 오후 3시 30분 4만4884달러로 24시간 전보다 2.17% 하락했다. 가상자산 공포·탐욕 지수는 '극단적 공포' 단계에 머물렀고, 시장은 25일 만기인 99억달러 규모 옵션을 단기 변수로 꼽는다.",
+          "text_eng": "Bitcoin fell 2.17% from a day earlier to $44,884 at 3:30 p.m. KST on Dec. 22, pressured by long-term holder selling and high interest rates. The crypto fear and greed index remained in \"extreme fear,\" and the market sees the roughly $9.9 billion in options expiring on Dec. 25 as a near-term variable.",
+          "text_jpn": "ビットコインは長期保有者の売りと高金利の重荷に押され、22日午後3時30分（韓国時間）に前日比2.17%安の4万4884ドルとなった。暗号資産の恐怖・強欲指数は「極度の恐怖」にとどまり、市場は25日に満期を迎える約99億ドル規模のオプションを短期的な変動要因とみている。",
+          "text_spa": "El bitcoin cayó un 2,17% frente al día anterior, hasta los 44.884 dólares, a las 15:30 hora de Corea del 22 de diciembre, presionado por las ventas de tenedores a largo plazo y los altos tipos de interés. El índice de miedo y codicia de las criptomonedas se mantuvo en \"miedo extremo\", y el mercado considera las opciones por unos 9.900 millones de dólares que vencen el 25 de diciembre como un factor de corto plazo.",
+          "source": "세계일보",
+          "url": "https://www.segyebiz.com/newsView/20261222518326",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-22 04:55:02 EST",
+          "added_at_kst": "2026-12-22 22:22:32 KST"
+        },
+        {
           "text_kor": "비트코인이 화요일 ETF 자금 유출과 유동성 악화, 위험자산 약세로 4만5,000달러 아래로 떨어졌다. 미국 현물 비트코인 ETF는 월요일 2억1,670만 달러, 12월 18일까지 한 주 동안 약 9억200만 달러가 순유출됐다.",
           "text_eng": "Bitcoin fell below $45,000 on Tuesday as ETF outflows, weaker liquidity and a broader risk-asset selloff weighed on sentiment. U.S. spot bitcoin ETFs saw $216.7 million of net outflows on Monday and about $902 million in the week ended Dec. 18.",
           "text_jpn": "ビットコインの価格が4万5000ドルを割り込んだ。米国の現物ETFから1週間で9億ドルを超える資金が流出し、投資家心理は悪化傾向にある。",
@@ -18765,6 +18807,20 @@
           "url_spa": "https://economyradar.com/es/noticias/bitcoin-cae-45000-dolares-amenaza-irani-bloqueo-naval",
           "published_at_et": "2026-12-21 18:18:00 EST",
           "added_at_kst": "2026-12-22 20:16:02 KST"
+        },
+        {
+          "text_kor": "국내 디지털자산 재무전략(DAT) 기업 비트맥스가 보유 비트코인 551.5개를 분할 매각해 약 2577만 USDT(약 349억6000만원)를 받기로 했다. 발표 다음 날인 22일 비트맥스 주가는 코스닥에서 29.98% 오른 1214원으로 상한가를 기록했다.",
+          "text_eng": "South Korean digital-asset treasury company Bitmax decided to sell its entire holdings of 551.5 bitcoin in stages in exchange for about 25.77 million USDT (about 35 billion won). The next day, Dec. 22, Bitmax shares hit the daily limit on Kosdaq, up 29.98% at 1,214 won.",
+          "text_jpn": "韓国のビットマックス株は、保有するビットコインの全量売却計画と、経営権の移転を伴う460億ウォンの第三者割当増資の発表を受け、火曜日にストップ高となった。同社は損失拡大を抑え財務の安定を図るため、保有する551.5BTCを12月31日までに売却し、約2577万USDTを受け取る計画だ。",
+          "text_spa": "Bitmax, que intentó copiar la estrategia de MicroStrategy con bitcoin en Corea del Sur, planea vender la totalidad de sus 551,5 BTC y espera recuperar aproximadamente la mitad de su inversión. Su acción se disparó tras el anuncio, junto con una venta de acciones y una adquisición en el sector energético.",
+          "source": "증권플러스",
+          "url": "https://newsroom.stockplus.com/news/16697879",
+          "source_jpn": "CoinDesk Japan",
+          "url_jpn": "https://www.coindesk.com/ja/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc",
+          "source_spa": "BeInCrypto",
+          "url_spa": "https://es.beincrypto.com/bitmax-vende-bitcoin-tesoreria-acciones-suben/",
+          "published_at_et": "2026-12-21 06:31:00 EST",
+          "added_at_kst": "2026-12-22 22:22:32 KST"
         }
       ]
     }
