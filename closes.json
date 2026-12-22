@@ -1827,6 +1827,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "S&P가 22일(현지시간) 엔비디아의 장기 신용등급을 'AA'에서 'AA-'로 강등하고 전망을 '부정적'으로 제시했다. 잠재적 수출통제 위반과 진행 중인 조사가 하방 리스크로 지목됐고, 칩 수출통제법 통과와 겹치며 엔비디아 주가는 장중 5% 하락했다.",
+          "text_eng": "S&P downgraded Nvidia's long-term credit rating to AA- from AA on Dec. 22 (local time) and assigned a negative outlook. It cited potential export-control violations and ongoing investigations as downside risks, and Nvidia shares fell 5% intraday as the move coincided with passage of the chip export-control bill.",
+          "text_jpn": "米格付け会社S&Pグローバル・レーティングは22日、半導体大手エヌビディアの長期発行体格付けを「AA」から1段階引き下げ「AA-」にしたと発表した。内部統制の不備が明らかになったためとしている。",
+          "text_spa": "S&P Global Ratings rebajó el martes la calificación crediticia de Nvidia de AA a AA-, el cuarto nivel más alto, tras una serie de escándalos relacionados con su CEO, Jensen Huang, y el presunto fallo de la empresa para prevenir el contrabando de chips. S&P citó deficiencias importantes en los controles internos y en la supervisión de la alta dirección.",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261223004000075",
+          "source_jpn": "共同通信 (Yahoo!ニュース)",
+          "url_jpn": "https://news.yahoo.co.jp/articles/118d9938482920cf8e5582517146c91bacc9341c",
+          "source_spa": "Bloomberg Línea",
+          "url_spa": "https://www.bloomberglinea.com/negocios/sp-rebaja-la-calificacion-crediticia-de-nvidia-por-fallas-en-la-alta-direccion/",
+          "published_at_et": "2026-12-22 13:09:00 EST",
+          "added_at_kst": "2026-12-23 04:17:56 KST"
+        },
+        {
           "text_kor": "엔비디아는 3분기 매출이 전년 대비 103% 늘어난 1158억달러로 사상 최대를 기록했지만, 주가는 10월 6일 최고가 239.24달러 대비 절반 수준으로 떨어졌다. 메모리 가격 상승으로 4분기 매출총이익률 전망이 71~72%로 낮아지는 등 AI 산업의 이익이 메모리 업체로 이동하고 있다는 분석이 나온다.",
           "text_eng": "Nvidia posted record fiscal Q3 revenue of $115.8 billion, up 103% year over year, yet its shares have roughly halved from the Oct. 6 record close of $239.24. Analysts say rising memory prices, which pushed its Q4 gross-margin outlook down to 71-72%, are shifting AI-industry profits toward memory makers.",
           "text_jpn": "エヌビディアは2027会計年度第3四半期の売上高が前年同期比103%増の1158億ドルと過去最高を記録したが、株価は10月6日の最高値239.24ドルからほぼ半値に下落した。メモリー価格の上昇で第4四半期の粗利益率見通しが71〜72%に低下するなど、AI産業の利益がメモリーメーカーへ移っているとの分析が出ている。",
@@ -15506,6 +15520,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "뉴욕증시는 22일(현지시간) 칩 수출통제법 하원 통과와 엔비디아 신용등급 강등이라는 이중 악재로 닷새 만에 하락 전환했고, 필라델피아 반도체지수는 5.68% 급락했다. 반도체 3배 레버리지 ETF SOXL은 16.7% 폭락한 36.87달러로 마감했다.",
+          "text_eng": "U.S. stocks turned lower on Dec. 22 (local time) for the first time in five sessions, hit by House passage of the chip export-control bill and S&P's downgrade of Nvidia, and the Philadelphia Semiconductor Index sank 5.68%. The 3x leveraged semiconductor ETF SOXL plunged 16.7% to close at $36.87.",
+          "text_jpn": "米国株は22日（現地時間）、下院での半導体輸出規制強化法案の可決とS&Pによるエヌビディアの信用格付け引き下げという二重の悪材料で5営業日ぶりに下落し、フィラデルフィア半導体株指数は5.68%急落した。半導体3倍レバレッジETFのSOXLは16.7%暴落し、36.87ドルで引けた。",
+          "text_spa": "Wall Street giró a la baja el 22 de diciembre (hora local) por primera vez en cinco sesiones, golpeado por la aprobación en la Cámara de Representantes de la ley de control de exportaciones de chips y la rebaja crediticia de Nvidia por S&P, y el índice de semiconductores de Filadelfia cayó un 5,68%. El ETF apalancado 3x de semiconductores SOXL se desplomó un 16,7% hasta cerrar en 36,87 dólares.",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612230219405556",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-22 13:12:00 EST",
+          "added_at_kst": "2026-12-23 04:17:56 KST"
+        },
+        {
           "text_kor": "12월 22일 비트 주식 플랫폼 데이터에 따르면 디렉시온 데일리 3배 롱 반도체 ETF 'SOXL'이 16.34% 하락해 37.01달러에 거래되고 있다.",
           "text_eng": "Direxion's daily 3x long semiconductor ETF SOXL fell 16.34% to $37.01 on Dec. 22, according to BIT stock platform data.",
           "text_jpn": "米国の半導体関連指数の日次騰落率の3倍を目指すETF、SOXLは12月22日に16.34%下落し、37.01ドルを付けた。SOXLはDirexionが運用する3倍ブル型の半導体ETFだ。",
@@ -18864,6 +18892,34 @@
       "close_time_et": null,
       "currency": "USD",
       "news": [
+        {
+          "text_kor": "비트코인은 12월 5일 급락 이후 2주 넘게 4만1000~5만1000달러 구간에서 횡보했다. 글래스노드는 22일 보고서에서 연휴 기간 거래량이 적은 박스권 장세를 예상하면서도 단기 흐름은 약세로 평가했다.",
+          "text_eng": "Bitcoin has traded sideways between $41,000 and $51,000 for more than two weeks since its Dec. 5 plunge. In a Dec. 22 report, Glassnode said it expects a low-volume range through the holidays but assessed the short-term trend as weak.",
+          "text_jpn": "グラスノードは「ホリデー・レンジ」リポートで、ビットコインが年末まで4万1000〜5万1000ドルのレンジでボックス圏相場を続けると予想した。現物取引量の減少やマックスペインの6万1000ドル下回りを背景に、下落基調はなお維持されていると分析した。",
+          "text_spa": "Glassnode señaló que el bitcoin se ha movido lateralmente entre US$41.000 y US$51.000 desde el desplome del 5 de diciembre. Espera un volumen bajo, una volatilidad media y algunos vaivenes durante las fiestas, aunque considera que la tendencia sigue siendo bajista.",
+          "source": "토큰포스트",
+          "url": "https://www.tokenpost.kr/news/cryptocurrency/458965",
+          "source_jpn": "Bloomingbit (日本語)",
+          "url_jpn": "https://jp.bloomingbit.io/feed/news/127139",
+          "source_spa": "Glassnode (Español)",
+          "url_spa": "https://research.glassnode.com/spanish/the-week-onchain-week-51-2026-spanish/",
+          "published_at_et": "2026-12-22 14:00:00 EST",
+          "added_at_kst": "2026-12-23 04:17:56 KST"
+        },
+        {
+          "text_kor": "비트코인의 네 번째 반감기 974일째 종가는 4만6404달러로, 반감기 당일 종가 6만4979달러보다 28.6% 낮았다. 같은 시점의 종가가 반감기 당일 종가를 밑돈 것은 네 차례 주기 가운데 처음이다.",
+          "text_eng": "Bitcoin's close on day 974 of its fourth halving cycle was $46,404, 28.6% below the halving-day close of $64,979. It is the first of the four cycles in which the close at that point was below the halving-day close.",
+          "text_jpn": "半減期から974日目のビットコイン価格は46,404ドルで、2024年4月の半減当日の終値64,979ドルを28%超下回った。アナリストGaahの比較によると、この段階で半減当日終値を割り込んだサイクルは過去にない。",
+          "text_spa": "El cierre del bitcoin en el día 974 de su cuarto ciclo de halving fue de 46.404 dólares, un 28,6% por debajo del cierre del día del halving de abril de 2024 (64.979 dólares). Es la primera vez en los cuatro ciclos que el cierre en ese punto queda por debajo del cierre del día del halving.",
+          "source": "토큰포스트",
+          "url": "https://www.tokenpost.kr/news/cryptocurrency/458874",
+          "source_jpn": "COINOTAG",
+          "url_jpn": "https://jp.coinotag.com/bitcoin-btc-28-6-below-halving-day-close-day-974-3",
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-22 10:56:00 EST",
+          "added_at_kst": "2026-12-23 04:17:56 KST"
+        },
         {
           "text_kor": "블랙록의 현물 비트코인 ETF IBIT 관련 지갑에서 22일 비트코인 2378.292개(약 1억800만달러)가 새 지갑을 거쳐 코인베이스 프라임으로 이동했다. 온체인렌즈는 매도 가능성을 거론했지만 지갑 전송만으로 매도 여부는 확인할 수 없다.",
           "text_eng": "On Dec. 22, a wallet linked to BlackRock's spot bitcoin ETF IBIT moved 2,378.292 BTC (about $108 million) through a new wallet to Coinbase Prime. Onchain Lens raised the possibility of a sale, though wallet transfers alone cannot confirm whether a sale occurred.",
