@@ -1827,6 +1827,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "엔비디아는 3분기 매출이 전년 대비 103% 늘어난 1158억달러로 사상 최대를 기록했지만, 주가는 10월 6일 최고가 239.24달러 대비 절반 수준으로 떨어졌다. 메모리 가격 상승으로 4분기 매출총이익률 전망이 71~72%로 낮아지는 등 AI 산업의 이익이 메모리 업체로 이동하고 있다는 분석이 나온다.",
+          "text_eng": "Nvidia posted record fiscal Q3 revenue of $115.8 billion, up 103% year over year, yet its shares have roughly halved from the Oct. 6 record close of $239.24. Analysts say rising memory prices, which pushed its Q4 gross-margin outlook down to 71-72%, are shifting AI-industry profits toward memory makers.",
+          "text_jpn": "エヌビディアは2027会計年度第3四半期の売上高が前年同期比103%増の1158億ドルと過去最高を記録したが、株価は10月6日の最高値239.24ドルからほぼ半値に下落した。メモリー価格の上昇で第4四半期の粗利益率見通しが71〜72%に低下するなど、AI産業の利益がメモリーメーカーへ移っているとの分析が出ている。",
+          "text_spa": "Nvidia registró ingresos récord de 115.800 millones de dólares en su tercer trimestre fiscal, un 103% más interanual, pero sus acciones han caído casi a la mitad desde el máximo de cierre de 239,24 dólares del 6 de octubre. Los analistas señalan que el alza de los precios de la memoria, que rebajó su previsión de margen bruto del cuarto trimestre al 71-72%, está trasladando los beneficios de la industria de la IA hacia los fabricantes de memoria.",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612230031169914",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-22 10:30:55 EST",
+          "added_at_kst": "2026-12-23 02:20:57 KST"
+        },
+        {
           "text_kor": "미국 의회의 반도체 수출통제법 통과를 소화하며 22일(현지시간) 뉴욕증시는 혼조세로 출발했고, 엔비디아는 4.02%, 인텔은 5.47%, 마이크론은 4.45% 내리는 등 반도체주가 일제히 하락했다. 반면 중국의 희토류 수출 제한 보복 우려로 희토류 광산주는 강세를 보였다.",
           "text_eng": "U.S. stocks opened mixed on Dec. 22 as markets digested Congress's passage of a semiconductor export-control bill, with chip stocks falling across the board: Nvidia dropped 4.02%, Intel 5.47% and Micron 4.45%. Rare-earth mining stocks rose on concerns that China could retaliate by restricting rare-earth exports.",
           "text_jpn": "22日の米株式市場でダウ工業株30種平均は一進一退で始まり、米連邦議会下院が21日にAI半導体の輸出規制を強化する法案を可決したことを受けて半導体関連株に売りが膨らんだ。エヌビディアが安く、AMDやインテル、半導体製造装置株も下げ、フィラデルフィア半導体株指数（SOX）は一時5%あまり下落した。",
@@ -1932,6 +1946,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "테슬라의 운전자 보조 시스템 'Tesla Assisted Driving'(북미명 FSD)이 12월 15일 EU 차원의 찬성 표결 이후 독일에서 처음으로 승인돼 배포가 시작됐다. 독일 교통부는 네덜란드 RDW의 형식승인을 국내에서 인정하는 방식으로 12월 22일부터 승인이 유효하다고 밝혔다.",
+          "text_eng": "Tesla Assisted Driving, known as Full Self-Driving in North America, received its first approval in Germany after the EU-wide vote in favor on Dec. 15, and Tesla began rolling it out there. Germany's transport ministry said the approval has been valid since Dec. 22, based on national recognition of the Dutch RDW type approval.",
+          "text_jpn": "北米でFSDと呼ばれるテスラの運転支援システム「Tesla Assisted Driving」が、12月15日のEU全体での賛成投票を受け、ドイツで初めて承認され、提供が始まった。ドイツ運輸省は、オランダRDWの型式認証を国内で承認する形で、12月22日から承認が有効になったと明らかにした。",
+          "text_spa": "Tesla Assisted Driving, conocido como Full Self-Driving en Norteamérica, recibió su primera aprobación en Alemania tras el voto favorable a escala de la UE del 15 de diciembre, y Tesla comenzó allí su despliegue. El Ministerio de Transportes alemán indicó que la aprobación es válida desde el 22 de diciembre, basada en el reconocimiento nacional de la homologación de la autoridad neerlandesa RDW.",
+          "source": "Teslarati",
+          "url": "https://www.teslarati.com/tesla-assisted-driving-gets-first-approval-following-eu-wide-green-light-germany/",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-22 11:05:56 EST",
+          "added_at_kst": "2026-12-23 02:20:57 KST"
+        },
+        {
           "text_kor": "Piper Sandler는 22일 테슬라 목표주가를 475달러에서 490달러로 올리고 투자의견 '비중확대'를 유지했다. 중국 수요 부진으로 4분기 인도량 전망은 약 48만 2,500대로 낮췄지만, 미국·유럽 점유율 상승으로 이익률 전망이 개선됐다며 2027회계연도 EPS 전망치를 2.10달러로 높였다.",
           "text_eng": "Piper Sandler raised its Tesla price target to $490 from $475 on Dec. 22 and kept an Overweight rating. It cut its Q4 delivery estimate to about 482,500 units on weak demand in China, but lifted its fiscal 2027 EPS estimate to $2.10, citing improved margin prospects from share gains in the U.S. and Europe.",
           "text_jpn": "パイパー・サンドラーは12月22日、テスラの目標株価を475ドルから490ドルに引き上げ、投資判断「オーバーウェイト」を維持した。中国の需要軟化で第4四半期の納車台数予想を約48万2,500台に下方修正した一方、利益率の高い米国・欧州でのシェア拡大を理由に2027年度のEPS予想を2.10ドルに引き上げた。",
@@ -2012,6 +2040,20 @@
       "close_time_et": "2026-12-21 16:00:00 EST",
       "currency": "USD",
       "news": [
+        {
+          "text_kor": "미국 의회가 대중 반도체 수출통제를 강화하는 '2026년 수출통제 현대화법'을 통과시키면서 간밤 거래에서 샌디스크(SNDK)는 5% 가까이, 마이크론은 3% 넘게 하락했다. 법안은 해외 클라우드 연산력과 반도체 제조장비 유지보수까지 규제 범위를 넓혔고, 중국은 대응 조치 가능성을 경고했다.",
+          "text_eng": "After the U.S. Congress passed the Export Controls Modernization Act of 2026 tightening chip export controls on China, Sandisk (SNDK) fell nearly 5% and Micron more than 3% in overnight trading. The bill extends controls to overseas cloud computing access and chipmaking-equipment maintenance, and China warned of possible countermeasures.",
+          "text_jpn": "米連邦議会が対中半導体輸出規制を強化する「2026年輸出管理近代化法案」を可決し、夜間取引でサンディスク（SNDK）が5%近く、マイクロンは3%超下落した。法案は海外クラウドの計算能力や半導体製造装置の保守にまで規制を広げており、中国は対抗措置の可能性を警告した。",
+          "text_spa": "Tras la aprobación por el Congreso de EE. UU. de la Ley de Modernización del Control de Exportaciones de 2026, que endurece los controles a las exportaciones de chips a China, Sandisk (SNDK) cayó cerca de un 5% y Micron más de un 3% en la negociación nocturna. La ley amplía los controles al acceso a capacidad de cómputo en la nube en el extranjero y al mantenimiento de equipos de fabricación, y China advirtió de posibles represalias.",
+          "source": "TradingKey",
+          "url": "https://www.tradingkey.com/kr/analysis/stocks/us-stocks/262357596-sandisk-micron-retreat-us-congress-clears-sweeping-ai-chip-export-tradingkey",
+          "source_jpn": "TradingKey",
+          "url_jpn": "https://www.tradingkey.com/jp/analysis/stocks/us-stocks/262357595-sandisk-micron-retreat-us-congress-clears-sweeping-ai-chip-export-tradingkey",
+          "source_spa": "TradingKey",
+          "url_spa": "https://www.tradingkey.com/es/analysis/stocks/us-stocks/262357594-sandisk-micron-retreat-us-congress-clears-sweeping-ai-chip-export-tradingkey",
+          "published_at_et": "2026-12-22 03:31:18 EST",
+          "added_at_kst": "2026-12-23 02:20:57 KST"
+        },
         {
           "text_kor": "샌디스크 주가는 장 초반 4.7% 하락한 87.95달러를 기록하며 내림세를 이어갔다. 웰스파고가 목표주가를 163달러에서 100달러로 낮춘 데 이어 마이크론의 신중한 NAND 전망이 부담으로 작용했다.",
           "text_eng": "SanDisk shares fell 4.7% to $87.95 in early trading, extending a multi-session decline. The drop followed Wells Fargo's cut of its price target from $163 to $100, compounded by Micron's cautious NAND outlook.",
@@ -2235,6 +2277,20 @@
           "url_spa": "https://invezz.com/es/noticias/2026/12/22/micron-sufre-otro-reves-analista-recorta-dollar300-su-precio-objetivo/",
           "published_at_et": "2026-12-22 04:47:00 EST",
           "added_at_kst": "2026-12-22 20:16:02 KST"
+        },
+        {
+          "text_kor": "파이낸셜타임스에 따르면 중국 국가발전개혁위원회는 지난주 창신메모리(CXMT)와 양쯔메모리(YMTC)를 소집해 심자외선(DUV) 노광장비와 핵심 부품 재고를 보고받고 상무부 등과 대응책을 검토 중이다. 미 의회를 통과한 수출통제 현대화법으로 동맹국까지 통제가 확대되면 중국 메모리 업체의 장비 유지·보수에 차질이 우려된다.",
+          "text_eng": "China's state planner summoned the country's two major memory-chip makers, CXMT and YMTC, last week to review their stocks of DUV lithography tools and key spare parts as it weighs responses to new U.S. export controls, the Financial Times reported. If the Export Controls Modernization Act extends controls to allies, Chinese memory makers could face trouble maintaining chipmaking equipment.",
+          "text_jpn": "中国の国家発展改革委員会は先週、国内のメモリー半導体大手の長鑫存儲科技（CXMT）と長江存儲科技（YMTC）を招集し、深紫外線（DUV）露光装置と主要な交換部品の保有状況を報告させ、対抗措置を検討していると英紙フィナンシャル・タイムズが報じた。",
+          "text_spa": "La Comisión Nacional de Desarrollo y Reforma de China convocó la semana pasada a los fabricantes de memoria CXMT y YMTC y les pidió informar sobre sus reservas de equipos de litografía DUV y piezas de repuesto esenciales, mientras las autoridades estudian posibles contramedidas, según el Financial Times. Las acciones de CXMT cayeron un 3,1% tras conocerse la noticia.",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261222126300009",
+          "source_jpn": "ニューズウィーク日本版",
+          "url_jpn": "https://www.newsweekjapan.jp/articles/-/344130",
+          "source_spa": "Investing.com España",
+          "url_spa": "https://es.investing.com/news/stock-market-news/china-convoca-a-cxmt-e-ymtc-por-las-restricciones-de-eeuu-a-equipos-de-chips-3972160",
+          "published_at_et": "2026-12-22 01:16:00 EST",
+          "added_at_kst": "2026-12-23 02:20:57 KST"
         }
       ]
     },
@@ -15450,6 +15506,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "12월 22일 비트 주식 플랫폼 데이터에 따르면 디렉시온 데일리 3배 롱 반도체 ETF 'SOXL'이 16.34% 하락해 37.01달러에 거래되고 있다.",
+          "text_eng": "Direxion's daily 3x long semiconductor ETF SOXL fell 16.34% to $37.01 on Dec. 22, according to BIT stock platform data.",
+          "text_jpn": "米国の半導体関連指数の日次騰落率の3倍を目指すETF、SOXLは12月22日に16.34%下落し、37.01ドルを付けた。SOXLはDirexionが運用する3倍ブル型の半導体ETFだ。",
+          "text_spa": "El ETF SOXL de Direxion, que busca triplicar el movimiento diario de las acciones de semiconductores, cayó un 16,34% hasta los 37,01 dólares el 22 de diciembre, según datos de la plataforma bursátil BIT.",
+          "source": "BlockBeats",
+          "url": "https://ko.theblockbeats.news/flash/384216",
+          "source_jpn": "TokenPost Japan",
+          "url_jpn": "https://www.tokenpost.jp/news/investing/10421",
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-22 09:47:12 EST",
+          "added_at_kst": "2026-12-23 02:20:57 KST"
+        },
+        {
           "text_kor": "미국 의회가 대중 반도체 수출통제 강화 법안을 통과시킨 여파로 22일 삼성전자는 3.61%, SK하이닉스는 5.21% 내린 채 마감했다. 간밤 필라델피아 반도체지수도 0.67% 하락했다.",
           "text_eng": "After the U.S. Congress passed a bill tightening semiconductor export controls on China, Samsung Electronics closed down 3.61% and SK hynix fell 5.21% on Dec. 22. The Philadelphia semiconductor index had dropped 0.67% overnight.",
           "text_jpn": "米国の対中国AI半導体輸出規制強化を受け、22日の韓国株式市場ではサムスン電子が3.61%下落し、SKハイニックスは5%超下落した。",
@@ -18794,6 +18864,20 @@
       "close_time_et": null,
       "currency": "USD",
       "news": [
+        {
+          "text_kor": "블랙록의 현물 비트코인 ETF IBIT 관련 지갑에서 22일 비트코인 2378.292개(약 1억800만달러)가 새 지갑을 거쳐 코인베이스 프라임으로 이동했다. 온체인렌즈는 매도 가능성을 거론했지만 지갑 전송만으로 매도 여부는 확인할 수 없다.",
+          "text_eng": "On Dec. 22, a wallet linked to BlackRock's spot bitcoin ETF IBIT moved 2,378.292 BTC (about $108 million) through a new wallet to Coinbase Prime. Onchain Lens raised the possibility of a sale, though wallet transfers alone cannot confirm whether a sale occurred.",
+          "text_jpn": "12月22日、ブラックロックのIBITが新規ウォレット宛に累計約2378.292BTC（約1億823万ドル相当）を転送し、その後Coinbase Primeへ移動した。監視側は売却用である可能性を指摘している。",
+          "text_spa": "El 22 de diciembre, una billetera vinculada al ETF de bitcoin al contado IBIT de BlackRock movió 2.378,292 BTC (unos 108 millones de dólares) a través de una nueva billetera hacia Coinbase Prime. Onchain Lens planteó la posibilidad de una venta, aunque las transferencias por sí solas no permiten confirmar si se produjo.",
+          "source": "토큰포스트",
+          "url": "https://www.tokenpost.kr/news/cryptocurrency/458866",
+          "source_jpn": "TechFlow",
+          "url_jpn": "https://www.techflowpost.com/ja-JP/newsletter/150854/blackrock-ibit-transfers-bitcoin-to-coinbase-prime-possibly-for-sale",
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-22 10:42:00 EST",
+          "added_at_kst": "2026-12-23 02:20:57 KST"
+        },
         {
           "text_kor": "온체인 분석업체 룩온체인에 따르면 익명의 대형 보유자가 최근 한 달간 비트코인 3914개(약 1억7700만 달러)를 이더리움 12만7232개(약 1억8600만 달러)로 교환했다. 전날 공개된 27일 집계보다 비트코인 410개 많은 누적치다.",
           "text_eng": "According to on-chain analytics firm Lookonchain, an anonymous large holder swapped 3,914 bitcoin (about $177 million) for 127,232 ether (about $186 million) over the past month. The cumulative total is 410 bitcoin higher than the 27-day tally released a day earlier.",
