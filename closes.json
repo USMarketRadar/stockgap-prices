@@ -1827,6 +1827,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "미국 의회의 반도체 수출통제법 통과를 소화하며 22일(현지시간) 뉴욕증시는 혼조세로 출발했고, 엔비디아는 4.02%, 인텔은 5.47%, 마이크론은 4.45% 내리는 등 반도체주가 일제히 하락했다. 반면 중국의 희토류 수출 제한 보복 우려로 희토류 광산주는 강세를 보였다.",
+          "text_eng": "U.S. stocks opened mixed on Dec. 22 as markets digested Congress's passage of a semiconductor export-control bill, with chip stocks falling across the board: Nvidia dropped 4.02%, Intel 5.47% and Micron 4.45%. Rare-earth mining stocks rose on concerns that China could retaliate by restricting rare-earth exports.",
+          "text_jpn": "22日の米株式市場でダウ工業株30種平均は一進一退で始まり、米連邦議会下院が21日にAI半導体の輸出規制を強化する法案を可決したことを受けて半導体関連株に売りが膨らんだ。エヌビディアが安く、AMDやインテル、半導体製造装置株も下げ、フィラデルフィア半導体株指数（SOX）は一時5%あまり下落した。",
+          "text_spa": "Wall Street abrió el martes 22 de diciembre a la baja por el peso de Nvidia, cuyas acciones caían cerca de 5% después de que el Congreso de EE.UU. aprobara un paquete de leyes que endurece los controles a la exportación de semiconductores. La medida arrastró a otras compañías del sector y llevó al Nasdaq a perder más de 1%.",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261223000300009",
+          "source_jpn": "日本経済新聞",
+          "url_jpn": "https://www.nikkei.com/article/DGXZQOFL22BQY0S6A221C2000000/",
+          "source_spa": "Infobae",
+          "url_spa": "https://www.infobae.com/america/mundo/2026/12/22/wall-street-abrio-a-la-baja-por-los-chips-nvidia-cede-casi-5-tras-la-ley-que-endurece-la-venta-de-tecnologia-de-ia-a-china/",
+          "published_at_et": "2026-12-22 10:01:00 EST",
+          "added_at_kst": "2026-12-23 00:21:21 KST"
+        },
+        {
           "text_kor": "젠슨 황 CEO 사태 이후 엔비디아 주주들이 이사 해임 요건을 3분의 2에서 단순 과반으로 낮추고 로비 지출을 공개하라며 이사회를 압박하는 주주제안을 냈다. 21일 엔비디아는 141.4달러로 마감했다.",
           "text_eng": "After the Jensen Huang controversy, Nvidia shareholders submitted proposals pressing the board to lower the threshold for removing directors from two-thirds to a simple majority and to disclose lobbying spending. Nvidia closed at $141.4 on Dec. 21.",
           "text_jpn": "アクティビストがエヌビディアに対し、取締役会の説明責任とロビー活動の透明性を巡る2件の株主提案を提出し、フアンCEOへの監督責任を巡る取締役への圧力が強まっている。",
@@ -1839,6 +1853,20 @@
           "url_spa": "https://www.iux24.com/es/news/investor-activists-file-proposals-at-nvidia-targeting-board-accountability-and-lobbying-transparency-20261221/",
           "published_at_et": "2026-12-21 20:09:55 EST",
           "added_at_kst": "2026-12-22 18:20:18 KST"
+        },
+        {
+          "text_kor": "마이클 버리는 21일(현지시간) 엔비디아 콜옵션을 매수 닷새 만에 모두 처분해 현재 엔비디아 관련 포지션이 없다고 밝혔고, 이 기간 엔비디아 주가는 종가 기준 약 15% 상승했다. 버리는 팔란티어 공매도를 재개하고 팔로알토네트웍스 등 기존 공매도를 늘렸다.",
+          "text_eng": "Michael Burry said on Dec. 21 that he had sold all of his Nvidia call options five days after buying them and now holds no Nvidia position; Nvidia's stock rose about 15% on a closing basis over that period. He also resumed shorting Palantir and increased existing short positions such as Palo Alto Networks.",
+          "text_jpn": "著名投資家マイケル・バーリ氏は21日、サブスタックへの投稿で、保有していた米エヌビディア株のコールオプションを売却し、同社株の持ち高を解消したと明らかにした。",
+          "text_spa": "Michael Burry cerró en menos de una semana sus opciones call sobre Nvidia tras un rebote de cerca del 19% en el valor; las había comprado como cobertura táctica ante un posible repunte de las acciones de IA. Ahora ha retomado una postura bajista, aumentando apuestas cortas en empresas como Palantir y Palo Alto Networks.",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261222000214",
+          "source_jpn": "TBS CROSS DIG with Bloomberg",
+          "url_jpn": "https://newsdig.tbs.co.jp/articles/withbloomberg/3173536",
+          "source_spa": "TradingKey",
+          "url_spa": "https://www.tradingkey.com/es/analysis/stocks/us-stocks/262357212-why-big-short-michael-burry-unwound-nvidia-tradingkey",
+          "published_at_et": "2026-12-21 18:47:00 EST",
+          "added_at_kst": "2026-12-23 00:21:21 KST"
         },
         {
           "text_kor": "미국 하원이 중국향 AI 반도체와 첨단 장비 수출을 제한하는 '2026년 수출통제 현대화법'을 331대 0으로 통과시켜 트럼프 대통령에게 보냈다. 법안은 엔비디아 등 업체가 최소 18개월 동안 중국 등에 블랙웰급 프로세서를 팔지 못하도록 한다.",
@@ -1881,6 +1909,20 @@
           "url_spa": "https://www.gate.com/es/news/detail/openai-rewrites-gpu-code-with-gpt-ada-amd-chips-achieve-209x-cost-26420027",
           "published_at_et": "2026-12-21 13:26:00 EST",
           "added_at_kst": "2026-12-22 22:22:32 KST"
+        },
+        {
+          "text_kor": "엔비디아가 동남아를 거점으로 중국의 AI 수요를 흡수하다가 수출통제 감시가 강화되자 현지 고객사들에 중국인 경영진과 투자자 퇴출을 요구한 것으로 전해졌다. 월스트리트저널 보도에 따르면 검증이 허술해 일부 고객사는 반도체를 중국으로 빼돌린 혐의도 받고 있다.",
+          "text_eng": "Nvidia, which had absorbed Chinese AI demand through Southeast Asia, reportedly asked local customers to remove Chinese executives and investors once export-control scrutiny tightened. According to the Wall Street Journal, weak vetting also left some customers under suspicion of diverting chips to China.",
+          "text_jpn": "米国の対中半導体輸出規制が強化されるなか、エヌビディアが東南アジアのデータセンターを通じて中国のAI半導体需要を取り込む一方、顧客企業の審査を怠っていたとの疑惑が浮上した。エヌビディアは昨年から監視が強まると、東南アジアの顧客企業に中国国籍の幹部や中国人投資家を排除するよう求めたと伝えられている。",
+          "text_spa": "Según el Wall Street Journal, Nvidia pidió a sus clientes del sudeste asiático que apartaran a directivos de nacionalidad china y a inversores chinos cuando se intensificó la vigilancia sobre los controles de exportación. Algunos de esos clientes están bajo sospecha de haber desviado chips a China.",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261222001900072",
+          "source_jpn": "毎日経済新聞（MK）日本語版",
+          "url_jpn": "https://www.mk.co.kr/jp/world/12240044",
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-21 12:16:00 EST",
+          "added_at_kst": "2026-12-23 00:21:21 KST"
         }
       ]
     },
@@ -1889,6 +1931,20 @@
       "close_time_et": "2026-12-21 16:00:01 EST",
       "currency": "USD",
       "news": [
+        {
+          "text_kor": "Piper Sandler는 22일 테슬라 목표주가를 475달러에서 490달러로 올리고 투자의견 '비중확대'를 유지했다. 중국 수요 부진으로 4분기 인도량 전망은 약 48만 2,500대로 낮췄지만, 미국·유럽 점유율 상승으로 이익률 전망이 개선됐다며 2027회계연도 EPS 전망치를 2.10달러로 높였다.",
+          "text_eng": "Piper Sandler raised its Tesla price target to $490 from $475 on Dec. 22 and kept an Overweight rating. It cut its Q4 delivery estimate to about 482,500 units on weak demand in China, but lifted its fiscal 2027 EPS estimate to $2.10, citing improved margin prospects from share gains in the U.S. and Europe.",
+          "text_jpn": "パイパー・サンドラーは12月22日、テスラの目標株価を475ドルから490ドルに引き上げ、投資判断「オーバーウェイト」を維持した。中国の需要軟化で第4四半期の納車台数予想を約48万2,500台に下方修正した一方、利益率の高い米国・欧州でのシェア拡大を理由に2027年度のEPS予想を2.10ドルに引き上げた。",
+          "text_spa": "Piper Sandler elevó el martes su precio objetivo para Tesla a 490 dólares desde 475 dólares, manteniendo una calificación de Sobreponderación. Redujo su estimación de entregas del cuarto trimestre de 2026 a unas 482.500 unidades por la debilidad en China, pero elevó su previsión de BPA para 2027 a 2,10 dólares por la mejora de márgenes gracias a la ganancia de cuota en EE.UU. y Europa.",
+          "source": "Investing.com",
+          "url": "https://kr.investing.com/news/analyst-ratings/article-93CH-2217167",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": "Investing.com Español",
+          "url_spa": "https://es.investing.com/news/analyst-ratings/piper-sandler-eleva-el-precio-objetivo-de-tesla-a-490-dolares-por-perspectivas-de-margenes-93CH-3972742",
+          "published_at_et": "2026-12-22 09:15:00 EST",
+          "added_at_kst": "2026-12-23 00:21:21 KST"
+        },
         {
           "text_kor": "테슬라가 텍사스 반도체 혁신 기금(TSIF)에서 4000만 달러(약 530억원) 규모의 보조금을 받아 기가텍사스에 반도체 연구·제조 학습 시설을 구축하고, 자율주행·AI 칩 개발 주기를 앞당긴다. 시설 확장에는 80억 달러가 투입될 예정이다.",
           "text_eng": "Tesla secured a $40 million grant from the Texas Semiconductor Innovation Fund to build a semiconductor research and manufacturing learning facility at Gigafactory Texas, aiming to speed up development of self-driving and AI chips. The expansion represents an $8 billion investment.",
@@ -18738,6 +18794,20 @@
       "close_time_et": null,
       "currency": "USD",
       "news": [
+        {
+          "text_kor": "온체인 분석업체 룩온체인에 따르면 익명의 대형 보유자가 최근 한 달간 비트코인 3914개(약 1억7700만 달러)를 이더리움 12만7232개(약 1억8600만 달러)로 교환했다. 전날 공개된 27일 집계보다 비트코인 410개 많은 누적치다.",
+          "text_eng": "According to on-chain analytics firm Lookonchain, an anonymous large holder swapped 3,914 bitcoin (about $177 million) for 127,232 ether (about $186 million) over the past month. The cumulative total is 410 bitcoin higher than the 27-day tally released a day earlier.",
+          "text_jpn": "Lookonchainによると、謎の巨鯨が過去1か月で計3914BTC（約1億7700万ドル）を127232ETH（約1億8600万ドル）に交換した。",
+          "text_spa": "Según Lookonchain, una misteriosa ballena ha convertido 3.914 BTC (unos 177 millones de dólares) en 127.232 ETH (unos 186 millones de dólares) durante el último mes, hasta el 22 de diciembre.",
+          "source": "토큰포스트",
+          "url": "https://www.tokenpost.kr/news/cryptocurrency/458792",
+          "source_jpn": "PANews",
+          "url_jpn": "https://www.panewslab.com/ja/articles/01a29deb-96c7-722d-b988-a69b2b8a84f1",
+          "source_spa": "Gate News",
+          "url_spa": "https://www.gate.com/es/news/detail/mysterious-whale-converts-3914-btc-to-127232-eth-over-past-month-26430577",
+          "published_at_et": "2026-12-22 08:40:00 EST",
+          "added_at_kst": "2026-12-23 00:21:21 KST"
+        },
         {
           "text_kor": "비트코인이 장기 보유자 매도와 고금리 부담에 밀려 22일 오후 3시 30분 4만4884달러로 24시간 전보다 2.17% 하락했다. 가상자산 공포·탐욕 지수는 '극단적 공포' 단계에 머물렀고, 시장은 25일 만기인 99억달러 규모 옵션을 단기 변수로 꼽는다.",
           "text_eng": "Bitcoin fell 2.17% from a day earlier to $44,884 at 3:30 p.m. KST on Dec. 22, pressured by long-term holder selling and high interest rates. The crypto fear and greed index remained in \"extreme fear,\" and the market sees the roughly $9.9 billion in options expiring on Dec. 25 as a near-term variable.",
