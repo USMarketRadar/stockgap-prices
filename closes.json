@@ -1853,6 +1853,20 @@
           "url_spa": "https://efe.com/economia/2026-12-22/congreso-eeuu-aprobacion-controles-exportacion-chips/",
           "published_at_et": "2026-12-21 17:13:00 EST",
           "added_at_kst": "2026-12-22 18:20:18 KST"
+        },
+        {
+          "text_kor": "젠슨 황 엔비디아 CEO가 21일(현지시간) 직원들에게 보낸 연말 서한에서 개인적 과오로 실망을 안겼다며 다시 사과하고, 신뢰를 되찾고 더 나은 리더가 되도록 '올인'하겠다고 밝혔다. 그는 AI를 개방형으로 유지해야 한다고 강조했다.",
+          "text_eng": "Nvidia CEO Jensen Huang again apologized to employees in a year-end letter on Dec. 21, saying he had let them down, and pledged to go 'all in' to regain their trust and become a better leader. He also stressed that AI should remain open.",
+          "text_jpn": "エヌビディアのジェンスン・フアンCEOは21日、数週間にわたり同社を揺るがした一連の騒動について従業員に謝罪し、新年に向けて社員の士気を高めようと「全力を尽くす」と述べた。",
+          "text_spa": "El director ejecutivo de Nvidia, Jensen Huang, pidió disculpas a los empleados por las semanas de turbulencias que sacudieron a la compañía e intentó levantar el ánimo del personal de cara al próximo año, prometiendo trabajar para recuperar su confianza.",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261222006500075",
+          "source_jpn": "TBS CROSS DIG with Bloomberg",
+          "url_jpn": "https://newsdig.tbs.co.jp/articles/withbloomberg/3173515",
+          "source_spa": "Bloomberg Línea",
+          "url_spa": "https://www.bloomberglinea.com/tecnologia/jensen-huang-pide-disculpas-a-empleados-de-nvidia-y-promete-recuperar-su-confianza/",
+          "published_at_et": "2026-12-21 15:27:00 EST",
+          "added_at_kst": "2026-12-22 20:16:02 KST"
         }
       ]
     },
@@ -1861,6 +1875,20 @@
       "close_time_et": "2026-12-21 16:00:01 EST",
       "currency": "USD",
       "news": [
+        {
+          "text_kor": "테슬라가 크리스마스 전 개인용 사이버캡 첫 차량 인도를 준비하는 가운데, 구매자 맷 홀름은 결제 안내를 받았고 24~48시간 안에 차를 받을 것으로 예상한다고 밝혔다. 차량 가격은 2만9990달러이며 월 299달러 자율주행 구독이 필요하다.",
+          "text_eng": "As Tesla prepares to deliver the first privately owned Cybercab before Christmas, buyer Matt Holm said he received payment instructions and expects to get the car within 24 to 48 hours. The vehicle is priced at $29,990 and requires a $299 monthly autonomy subscription.",
+          "text_jpn": "テスラの個人向け自動運転車「サイバーキャブ」の初納車がクリスマス前に実現する可能性が出てきた。米オースティンの購入者マット・ホルム氏は、テスラから残金決済用の振込案内が届いたと明かし、24〜48時間以内に納車される見込みだと語った。",
+          "text_spa": "Tesla se prepara para entregar el primer Cybercab de propiedad privada antes de Navidad. El comprador Matt Holm dijo que recibió las instrucciones de pago y espera recibir el coche en un plazo de 24 a 48 horas. El vehículo cuesta 29.990 dólares y requiere una suscripción de autonomía de 299 dólares al mes.",
+          "source": "미코",
+          "url": "https://meeco.kr/news/42638382",
+          "source_jpn": "EVX News",
+          "url_jpn": "https://evxnews.com/jp/tesla-first-personal-cybercab-delivery-wiring-instructions-48-hours-jp/",
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-22 00:16:00 EST",
+          "added_at_kst": "2026-12-22 20:16:02 KST"
+        },
         {
           "text_kor": "정부가 중국산 테슬라 모델Y·모델3에도 감독형 FSD를 허용할지 본격 검토하기 시작했다. 기술 자료 검토와 국내 도로 실차 검증이 필요해 이른 시일 내 결론은 어렵다는 전망이다.",
           "text_eng": "South Korean authorities have begun a full review of whether to allow Tesla's supervised FSD on China-made Model Y and Model 3 vehicles. A decision is not expected soon because the process requires reviewing technical data and real-road testing in Korea.",
@@ -2040,7 +2068,22 @@
       "close": 59.2,
       "close_time_et": "2026-12-21 16:00:01 EST",
       "currency": "USD",
-      "news": []
+      "news": [
+        {
+          "text_kor": "인텔이 바이트댄스·알리바바·텐센트 등 중국 빅테크로부터 신형 AI 칩 '크레센트 아일랜드' 등 200만 개 이상 구매 약정을 받았다고 로이터가 보도했다. 확정 발주는 아니지만 거래 규모는 200억 달러를 웃돌 것으로 예상되며, 양산은 2027년 2분기 시작될 전망이다.",
+          "text_eng": "Reuters reported that Intel secured commitments from Chinese tech giants including ByteDance, Alibaba and Tencent to buy more than 2 million of its AI chips such as Crescent Island. The orders are not yet firm, but the potential value is estimated at over $20 billion, with mass production expected to start in the second quarter of 2027.",
+          "text_jpn": "米インテルは中国で新しいAIチップの大規模な購入コミットメントを獲得したと関係筋が明らかにした。バイトダンス、アリババ、テンセントなどは2027年第2四半期の量産が計画される「クレセント・アイランド」を200万個以上購入することにコミットしており、潜在的な契約額は200億ドルを超える可能性があるが、注文はまだ確定していない。",
+          "text_spa": "Intel ha conseguido importantes compromisos de compra para sus nuevos chips de inteligencia artificial en China, según personas familiarizadas con el asunto, aprovechando los crecientes problemas de Nvidia. ByteDance, Alibaba y Tencent comprarían chips de IA a Intel por unos 20.000 millones de dólares.",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/world/northeast-asia/6395532",
+          "source_jpn": "ニューズウィーク日本版",
+          "url_jpn": "https://www.newsweekjapan.jp/articles/-/344138",
+          "source_spa": "LA NACION",
+          "url_spa": "https://www.lanacion.com.ar/agencias/intel-consigue-en-china-importantes-compromisos-de-compra-de-chips-de-ia-nid22122026/",
+          "published_at_et": "2026-12-22 03:08:00 EST",
+          "added_at_kst": "2026-12-22 20:16:02 KST"
+        }
+      ]
     },
     "MSFT": {
       "close": 458.76,
@@ -2094,7 +2137,22 @@
       "close": 800.0,
       "close_time_et": "2026-12-21 16:00:01 EST",
       "currency": "USD",
-      "news": []
+      "news": [
+        {
+          "text_kor": "아거스 리서치는 마이크론 목표주가를 1500달러에서 1200달러로 20% 낮추면서 '매수' 의견을 유지했다. 마이크론 주가는 실적 발표 뒤 두 거래일 연속 하락했다.",
+          "text_eng": "Argus Research cut Micron's price target by 20% from $1,500 to $1,200 while keeping a Buy rating. Micron shares fell for two straight sessions after its earnings report.",
+          "text_jpn": "マイクロンテクノロジーの株価は午前取引で下落し、決算後の下げが続いた。主な要因はアーガス・リサーチが目標株価を1,500ドルから1,200ドルに引き下げたことで、同社は買い推奨を維持した。",
+          "text_spa": "Las acciones de Micron prolongaron su caída tras los resultados después de que Argus Research recortara un 20% su precio objetivo, aunque mantuvo la recomendación de compra. Los resultados trimestrales récord no disiparon el temor a una ralentización del crecimiento.",
+          "source": "토큰포스트",
+          "url": "https://www.tokenpost.kr/news/market/458678",
+          "source_jpn": "Investing.com 日本語",
+          "url_jpn": "https://jp.investing.com/news/stock-market-news/article-93CH-1796021",
+          "source_spa": "Invezz",
+          "url_spa": "https://invezz.com/es/noticias/2026/12/22/micron-sufre-otro-reves-analista-recorta-dollar300-su-precio-objetivo/",
+          "published_at_et": "2026-12-22 04:47:00 EST",
+          "added_at_kst": "2026-12-22 20:16:02 KST"
+        }
+      ]
     },
     "HOOD": {
       "close": 75.05,
@@ -18667,6 +18725,20 @@
           "added_at_kst": "2026-12-22 18:20:18 KST"
         },
         {
+          "text_kor": "비트코인이 사상 처음으로 2년 연속 연간 하락을 기록할 가능성이 제기됐다. 암호화폐 애널리스트 스콧 멜커는 양자컴퓨팅과 AI를 둘러싼 우려가 해소되기 전까지 비트코인이 다른 기술 자산보다 부진할 수 있다고 전망했다.",
+          "text_eng": "Bitcoin may be headed for its first-ever back-to-back annual loss. Crypto analyst Scott Melker said bitcoin could keep lagging other tech assets until concerns around quantum computing and AI are resolved.",
+          "text_jpn": "ビットコインは、2026年も下落して終えれば史上初めて2年連続で年間マイナスとなる見通しだ。",
+          "text_spa": "El bitcóin se encamina a cerrar dos años consecutivos con pérdidas por primera vez en su historia.",
+          "source": "토큰포스트",
+          "url": "https://www.tokenpost.kr/news/cryptocurrency/458483",
+          "source_jpn": "CoinDesk Japan",
+          "url_jpn": "https://www.coindesk.com/ja/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
+          "source_spa": "CoinDesk Español",
+          "url_spa": "https://www.coindesk.com/es/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
+          "published_at_et": "2026-12-21 21:53:00 EST",
+          "added_at_kst": "2026-12-22 20:16:02 KST"
+        },
+        {
           "text_kor": "윈터뮤트는 22일 보고서에서 비트코인이 성탄절 전 4만2500~4만8000달러 사이에서 등락할 것으로 전망했다. 미국 현물 비트코인 ETF는 지난주 9억200만 달러 순유출을 기록했다.",
           "text_eng": "Wintermute said in a Dec. 22 report that bitcoin is likely to trade between $42,500 and $48,000 ahead of Christmas. U.S. spot bitcoin ETFs recorded about $902 million in net outflows last week.",
           "text_jpn": "Wintermuteは、ビットコインが4万8000ドルの買い集め水準を下回りETF資金フローも不利だとして、休暇期間は慎重姿勢を維持し4万2500ドルから4万8000ドルのレンジを予想した。",
@@ -18679,6 +18751,20 @@
           "url_spa": "https://cryptodailywire.com/es/mercados/wintermute-bitcoin-42500-48000-range-christmas-week-es/",
           "published_at_et": "2026-12-21 19:25:00 EST",
           "added_at_kst": "2026-12-22 18:20:18 KST"
+        },
+        {
+          "text_kor": "비트코인이 미국과 이란 간 군사적 긴장이 고조되면서 한때 4만5000달러선 아래로 떨어졌다. 국제유가 상승에 따른 인플레이션 우려 속에 연준이 내년 1월 기준금리를 추가 인상할 가능성도 80%를 넘어섰다.",
+          "text_eng": "Bitcoin briefly fell below $45,000 as military tensions between the United States and Iran escalated. With inflation concerns rising alongside oil prices, markets priced more than an 80% chance that the Fed will hike rates again in January.",
+          "text_jpn": "ビットコインは、イランが米国の海上封鎖を突破する作戦を近く実行すると予告したことを受け、地政学的な緊張の高まりから4万5000ドルを下回る水準へ下落した。国際原油相場の上昇と米国の追加利上げ観測も市場の重荷になっている。",
+          "text_spa": "Bitcoin cayó por debajo de 45.000 dólares tras la amenaza de Irán de romper el bloqueo naval de Estados Unidos. El mercado asigna un 83% de probabilidad a otra subida de tipos de la Fed.",
+          "source": "블록미디어",
+          "url": "https://www.blockmedia.co.kr/archives/1182095",
+          "source_jpn": "블루밍비트 일본어",
+          "url_jpn": "https://jp.bloomingbit.io/feed/news/127068",
+          "source_spa": "Economy Radar",
+          "url_spa": "https://economyradar.com/es/noticias/bitcoin-cae-45000-dolares-amenaza-irani-bloqueo-naval",
+          "published_at_et": "2026-12-21 18:18:00 EST",
+          "added_at_kst": "2026-12-22 20:16:02 KST"
         }
       ]
     }
