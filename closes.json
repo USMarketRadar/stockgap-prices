@@ -1827,6 +1827,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "월가 투자 전문가 제프 킬버그는 사법 리스크와 반도체 수출규제 강화에도 엔비디아 주가 급락이 매력적인 매수 기회라고 평가했다. 10월 6일 최고치 239.24달러 대비 약 43% 하락했고, 2028회계연도 예상 EPS 기준 PER은 8배를 소폭 웃도는 수준이라고 설명했다.",
+          "text_eng": "Wall Street investor Jeff Kilburg said Nvidia's sharp decline offers an attractive buying opportunity despite legal risks and tighter chip export controls. He noted the stock is down about 43% from its Oct. 6 high of $239.24 and trades at just over 8 times fiscal 2028 expected EPS.",
+          "text_jpn": "米ウォール街の投資家ジェフ・キルバーグ氏は、司法リスクや半導体輸出規制の強化にもかかわらず、エヌビディア株の急落は魅力的な買いの好機だと評価した。10月6日の最高値239.24ドルから約43%下落し、2028年度予想EPS基準のPERは8倍をわずかに上回る水準だと説明した。",
+          "text_spa": "El inversor de Wall Street Jeff Kilburg dijo que la fuerte caída de Nvidia ofrece una atractiva oportunidad de compra pese a los riesgos legales y al endurecimiento de los controles a la exportación de chips. Señaló que la acción ha bajado cerca de un 43% desde su máximo de 239,24 dólares del 6 de octubre y cotiza a poco más de 8 veces el BPA previsto para el año fiscal 2028.",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01954886645681472",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-22 15:31:18 EST",
+          "added_at_kst": "2026-12-23 08:20:14 KST"
+        },
+        {
           "text_kor": "S&P가 22일(현지시간) 엔비디아의 장기 신용등급을 'AA'에서 'AA-'로 강등하고 전망을 '부정적'으로 제시했다. 잠재적 수출통제 위반과 진행 중인 조사가 하방 리스크로 지목됐고, 칩 수출통제법 통과와 겹치며 엔비디아 주가는 장중 5% 하락했다.",
           "text_eng": "S&P downgraded Nvidia's long-term credit rating to AA- from AA on Dec. 22 (local time) and assigned a negative outlook. It cited potential export-control violations and ongoing investigations as downside risks, and Nvidia shares fell 5% intraday as the move coincided with passage of the chip export-control bill.",
           "text_jpn": "米格付け会社S&Pグローバル・レーティングは22日、半導体大手エヌビディアの長期発行体格付けを「AA」から1段階引き下げ「AA-」にしたと発表した。内部統制の不備が明らかになったためとしている。",
@@ -2063,7 +2077,22 @@
       "close": 669.19,
       "close_time_et": "2026-12-22 16:00:00 EST",
       "currency": "USD",
-      "news": []
+      "news": [
+        {
+          "text_kor": "미 콘퍼런스보드는 12월 소비자신뢰지수가 92.2로 전월(102.4)보다 10.2포인트 급락했다고 22일(현지시간) 발표했다. 중간선거 이후 뛰어올랐던 소비심리가 증시 하락과 연준 금리 인상, 고용 둔화 우려로 한 달 만에 꺾였다.",
+          "text_eng": "The Conference Board said on Dec. 22 (local time) that its U.S. consumer confidence index fell 10.2 points to 92.2 in December from 102.4 in November. The post-midterm improvement in sentiment reversed within a month amid stock-market losses, Fed rate hikes and worries about slowing hiring.",
+          "text_jpn": "米コンファレンス・ボードが22日発表した12月の消費者信頼感指数は92.2と、11月（102.4）から10.2ポイント低下した。下げ幅はコロナ禍の2020年4月以来の大きさで、株安やFRBの追加利上げ観測が消費者心理を冷やした。",
+          "text_spa": "El índice de confianza del consumidor de Estados Unidos, elaborado por la Conference Board, retrocedió en diciembre hasta 92,2 puntos desde los 102,4 de noviembre, ante una inflación persistente, y quedó por debajo de las 101,6 unidades previstas por el consenso.",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01407126645681472",
+          "source_jpn": "日本経済新聞",
+          "url_jpn": "https://www.nikkei.com/article/DGXZQOGN22COS0S6A221C2000000/",
+          "source_spa": "Bolsamania",
+          "url_spa": "https://www.bolsamania.com/noticias/economia/confianza-consumidor-eeuu-baja-diciembre-inflacion-persistente--24495432.html",
+          "published_at_et": "2026-12-22 11:05:30 EST",
+          "added_at_kst": "2026-12-23 08:20:14 KST"
+        }
+      ]
     },
     "AXTI": {
       "close": 34.58,
@@ -2306,6 +2335,20 @@
       "close_time_et": "2026-12-22 16:00:01 EST",
       "currency": "USD",
       "news": [
+        {
+          "text_kor": "마이크론테크놀로지가 메모리 반도체 가격 고점 우려와 기술주 투자심리 위축으로 22일(현지시간) 3%대 하락했다. 다만 스티펠의 토레 스반버그 애널리스트는 메모리 업종 비관론이 과도하다며 매수 의견과 목표주가 1000달러를 유지했다.",
+          "text_eng": "Micron fell more than 3% on Dec. 22 (local time) amid concerns that memory-chip prices have peaked and weaker tech sentiment. Stifel analyst Tore Svanberg said pessimism toward memory stocks is excessive and kept a Buy rating and a $1,000 price target.",
+          "text_jpn": "マイクロン・テクノロジーは、メモリー価格のピーク懸念とハイテク株の投資心理悪化を受け、22日（現地時間）に3%台下落した。一方、スティフェルのトーレ・スワンバーグ氏はメモリー業界への悲観は行き過ぎだとし、買い推奨と目標株価1000ドルを維持した。",
+          "text_spa": "Micron cayó más de un 3% el 22 de diciembre (hora local) por temores de que los precios de los chips de memoria hayan tocado techo y por el deterioro del ánimo hacia las tecnológicas. El analista de Stifel Tore Svanberg dijo que el pesimismo sobre el sector de memoria es excesivo y mantuvo su recomendación de compra y un precio objetivo de 1.000 dólares.",
+          "source": "이데일리",
+          "url": "https://www2.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01744966645681472",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-22 14:43:38 EST",
+          "added_at_kst": "2026-12-23 08:20:14 KST"
+        },
         {
           "text_kor": "아거스 리서치는 마이크론 목표주가를 1500달러에서 1200달러로 20% 낮추면서 '매수' 의견을 유지했다. 마이크론 주가는 실적 발표 뒤 두 거래일 연속 하락했다.",
           "text_eng": "Argus Research cut Micron's price target by 20% from $1,500 to $1,200 while keeping a Buy rating. Micron shares fell for two straight sessions after its earnings report.",
@@ -18920,6 +18963,20 @@
       "close_time_et": null,
       "currency": "USD",
       "news": [
+        {
+          "text_kor": "앤트로픽이 깃허브를 통해 디지털자산 지갑을 양자컴퓨팅 위협으로부터 보호하기 위한 암호학 연구 자료를 공개하면서 비트코인이 급등했다. 22일(현지시간) 뉴욕 오후 거래에서 비트코인은 장중 최대 5.7% 올라 4만7400달러선까지 올랐고, 지캐시도 장중 최대 19% 급등했다.",
+          "text_eng": "Bitcoin rallied after Anthropic published cryptography research on GitHub aimed at protecting digital-asset wallets from quantum-computing threats. In New York afternoon trading on Dec. 22 (local time), bitcoin rose as much as 5.7% intraday to around $47,400, while Zcash jumped as much as 19%.",
+          "text_jpn": "AI企業AnthropicがGitHubに、Claudeが作成した暗号学の研究ノート222本を公開したことを受け、ビットコインとZcashが急騰した。22日（米国東部時間）午後5時4分時点でビットコインはBitstampで約4万8280ドル、当日7%高で取引され、Zcashは22.27%上昇した。",
+          "text_spa": "El bitcoin y el zcash se dispararon el martes después de que la empresa de IA Anthropic publicara en GitHub 222 notas de investigación sobre criptografía redactadas por Claude, incluidas análisis sobre la seguridad poscuántica de ambas redes.",
+          "source": "블루밍비트",
+          "url": "https://bloomingbit.io/feed/news/127152",
+          "source_jpn": "Bitcoin News",
+          "url_jpn": "https://news.bitcoin.com/ja/market-updates/anthropic-no-kuroodo-shi-ryoushi-kenkyuu-de-bitkoin-to-zcash-joushou/",
+          "source_spa": "Bitcoin News",
+          "url_spa": "https://news.bitcoin.com/es/market-updates/claude-de-anthropic-impulsa-subida-de-bitcoin-y-zcash-por-computacion-cuantica/",
+          "published_at_et": "2026-12-22 16:39:57 EST",
+          "added_at_kst": "2026-12-23 08:20:14 KST"
+        },
         {
           "text_kor": "비트코인이 3% 넘게 올라 4만7000달러선을 돌파했고, 23일 오케이엑스 기준 3.24% 오른 4만7043.10달러에 거래됐다. 급등 과정에서 30분 동안 약 1억10만달러 규모의 포지션이 강제 청산됐으며, 이 가운데 숏 포지션이 9600만달러로 96%를 차지했다.",
           "text_eng": "Bitcoin rose more than 3% and broke above $47,000, trading at $47,043.10, up 3.24%, on OKX on Dec. 23. About $100.1 million of positions were liquidated within 30 minutes during the surge, of which short positions accounted for $96 million, or 96%.",
