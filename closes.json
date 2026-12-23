@@ -1827,6 +1827,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "미 CBS는 지난 3년간 상하이·선전·홍콩·대만 증권거래소 공시를 분석해 미국의 수출통제를 우회한 엔비디아 반도체 거래 23건, 5억1210만달러 규모를 확인했다고 23일(현지시간) 보도했다. 보석·주류 등 본업과 무관해 보이는 기업도 거래에 나섰고, 미 의회와 행정부는 배후에 중국 정부나 군이 있을 것으로 보고 있다.",
+          "text_eng": "CBS reported on Dec. 23 (local time) that a review of exchange filings in Shanghai, Shenzhen, Hong Kong and Taiwan over the past three years found 23 Nvidia chip deals worth $512.1 million that circumvented U.S. export controls. Companies whose main businesses, such as jewelry and liquor, seemed unrelated also traded the chips, and U.S. lawmakers and officials suspect the Chinese government or military may be behind the deals.",
+          "text_jpn": "米CBSは23日（現地時間）、過去3年間の上海・深圳・香港・台湾の取引所開示を分析し、米国の輸出規制を迂回したエヌビディア半導体取引23件、総額5億1210万ドルを確認したと報じた。宝飾品や酒類など本業と無関係に見える企業も取引に関与しており、米議会と政府は背後に中国政府や軍がいる可能性があるとみている。",
+          "text_spa": "CBS informó el 23 de diciembre (hora local) que una revisión de los registros bursátiles de Shanghái, Shenzhen, Hong Kong y Taiwán de los últimos tres años halló 23 operaciones con chips de Nvidia por 512,1 millones de dólares que eludieron los controles de exportación de EE.UU. También participaron empresas cuyo negocio principal, como joyería o licores, parecía ajeno, y el Congreso y el Gobierno estadounidenses sospechan que detrás podría estar el Gobierno o el ejército chino.",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261224002800071",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-23 12:57:03 EST",
+          "added_at_kst": "2026-12-24 04:22:32 KST"
+        },
+        {
           "text_kor": "블룸버그에 따르면 미국 투자자들이 연말을 앞두고 손실이 난 기술주를 팔아 실현 자본이익을 줄이고 있으며, 엔비디아와 알파벳이 공제 가능 손실의 상당 부분을 차지했다. 웰스프론트는 11월 초부터 12월 21일까지 고객 계좌에서 약 1억8900만 달러의 손실을 확정했다.",
           "text_eng": "Bloomberg reported that U.S. investors are selling losing tech stocks ahead of year-end to offset realized capital gains, with Nvidia and Alphabet accounting for a large share of deductible losses. Wealthfront realized about $189 million of investment losses in client accounts from early November through Dec. 21.",
           "text_jpn": "ブルームバーグの報道によると、エヌビディアやアルファベットなどのハイテク株が高値から下落するなか、米国の投資家は年末を前に含み損のある株式を売却し、年内の実現益と相殺する「税務損失の確定」を進めている。",
@@ -2517,6 +2531,20 @@
       "close_time_et": "2026-12-22 16:00:01 EST",
       "currency": "USD",
       "news": [
+        {
+          "text_kor": "미국 의회의 대중국 반도체 수출통제 법안 통과로 함께 급락했던 엔비디아와 메모리 업체 주가가 하루 만에 엇갈렸다. 24일 오전 2시10분(한국시간) 엔비디아는 0.66% 오른 반면 마이크론은 1.22% 내린 764.44달러, SK하이닉스 ADR은 0.63% 하락하며 뉴욕에서 이틀째 약세를 보였다.",
+          "text_eng": "Nvidia and memory-chip makers that fell together after Congress passed a bill tightening semiconductor export controls on China diverged a day later. As of 2:10 a.m. KST on Dec. 24, Nvidia was up 0.66%, while Micron fell 1.22% to $764.44 and SK hynix ADRs slipped 0.63%, extending their weakness in New York for a second day.",
+          "text_jpn": "米議会の対中半導体輸出規制法案の可決でそろって急落したエヌビディアとメモリー企業の株価は、翌日にまちまちとなった。韓国時間24日午前2時10分時点でエヌビディアは0.66%上昇した一方、マイクロンは1.22%安の764.44ドル、SKハイニックスADRは0.63%安となり、ニューヨークで2日続けて軟調だった。",
+          "text_spa": "Nvidia y los fabricantes de memoria que cayeron juntos tras la aprobación en el Congreso de un proyecto que endurece los controles de exportación de semiconductores a China se movieron de forma dispar un día después. A las 2:10 a.m. hora de Corea del 24 de diciembre, Nvidia subía un 0,66%, mientras Micron bajaba un 1,22% a 764,44 dólares y los ADR de SK hynix cedían un 0,63%, prolongando su debilidad en Nueva York por segundo día.",
+          "source": "녹색경제신문",
+          "url": "https://www.greened.kr/news/articleView.html?idxno=358507",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-23 12:35:38 EST",
+          "added_at_kst": "2026-12-24 04:22:32 KST"
+        },
         {
           "text_kor": "마이크론테크놀로지가 메모리 반도체 가격 고점 우려와 기술주 투자심리 위축으로 22일(현지시간) 3%대 하락했다. 다만 스티펠의 토레 스반버그 애널리스트는 메모리 업종 비관론이 과도하다며 매수 의견과 목표주가 1000달러를 유지했다.",
           "text_eng": "Micron fell more than 3% on Dec. 22 (local time) amid concerns that memory-chip prices have peaked and weaker tech sentiment. Stifel analyst Tore Svanberg said pessimism toward memory stocks is excessive and kept a Buy rating and a $1,000 price target.",
@@ -19189,6 +19217,34 @@
       "close_time_et": null,
       "currency": "USD",
       "news": [
+        {
+          "text_kor": "비트코인은 12월 들어 20% 넘게 하락했지만 크리스마스를 앞두고 소셜미디어에서 산타랠리 기대감이 확산하고 있다. 지난 16년간 산타랠리 기간 비트코인은 8차례 상승하고 8차례 하락했으며, 수익률 중앙값은 0.06%에 그쳤다.",
+          "text_eng": "Bitcoin has fallen more than 20% in December, but expectations for a Santa rally are spreading on social media ahead of Christmas. Over the past 16 years, bitcoin rose in eight Santa-rally periods and fell in eight, and the median return was only 0.06%.",
+          "text_jpn": "クリスマスが近づき、2026年12月にビットコインの価格が20％以上下落したことを受け、ソーシャルメディア上では「サンタクロース・ラリー」の可能性をめぐる議論が活発化している。過去16年間のホリデーシーズンのうち、ビットコインが上昇したのは8回、下落したのも8回で、中央値のリターンはわずか0.06％だった。",
+          "text_spa": "Con la Navidad cerca y el bitcoin con una caída superior al 20% en diciembre de 2026, se han intensificado en las redes sociales los debates sobre un posible rally de Papá Noel. En las 16 temporadas navideñas anteriores, el bitcoin subió en ocho periodos y bajó en otros ocho, y la rentabilidad mediana fue de solo 0,06%.",
+          "source": "블록미디어",
+          "url": "https://www.blockmedia.co.kr/archives/1183103",
+          "source_jpn": "Bitcoin News",
+          "url_jpn": "https://news.bitcoin.com/ja/featured/12gatsu-no-oohaba-geraku-mo-bitcoin-santa-rarii-wadai-wa-140percent-kyuuzou/",
+          "source_spa": "Bitcoin News",
+          "url_spa": "https://news.bitcoin.com/es/featured/comentarios-sobre-el-rally-de-navidad-del-bitcoin-suben-140-pese-a-perdidas-en-diciembre/",
+          "published_at_et": "2026-12-23 14:12:47 EST",
+          "added_at_kst": "2026-12-24 04:22:32 KST"
+        },
+        {
+          "text_kor": "볼로디미르 젤렌스키 우크라이나 대통령이 비트코인을 비롯한 가상자산의 보유·거래·과세 기준을 담은 법안에 서명했다. 단순 보유는 세무 신고 의무가 없고, 개인 투자자의 거래 수익에는 소득세 18%와 군사세 5%를 합한 23%가 적용되며 주요 규정은 2027년 7월 1일부터 시행될 예정이다.",
+          "text_eng": "Ukrainian President Volodymyr Zelensky signed a bill setting rules for holding, trading and taxing virtual assets including bitcoin. Simply holding crypto does not require a tax filing, personal investors' trading gains face a combined 23% rate of 18% income tax and 5% military tax, and the main provisions are due to take effect on July 1, 2027.",
+          "text_jpn": "ウクライナのウォロディミル・ゼレンスキー大統領は、ビットコインを含む暗号資産の保有と取引に関する規則を定め、新たな課税基準を設ける法案に署名した。暗号資産を保有しているだけの国民は個別の税務申告が免除され、個人投資家の取引益には所得税18%と軍事税5%を合わせた23%が課され、主要条項は2027年7月1日に施行される予定だ。",
+          "text_spa": "El presidente de Ucrania, Volodímir Zelenski, promulgó el 23 de diciembre la Ley N.º 5085-IX sobre activos virtuales, que legaliza y regula las criptomonedas en el país. La norma fija un régimen de impuestos y licencias y entrará en vigor el 1 de julio de 2027.",
+          "source": "블루밍비트",
+          "url": "https://bloomingbit.io/feed/news/127225",
+          "source_jpn": "Gate News",
+          "url_jpn": "https://www.gate.com/ja/news/detail/BTC/zelenskiy-signs-ukraine-crypto-bill-exempts-bitcoin-holdings-from-tax-26455950",
+          "source_spa": "Cripto247",
+          "url_spa": "https://cripto247.com/regulacion/ucrania-legaliza-las-criptomonedas-que-dice-la-ley-cripto-promulgada-por-zelensky",
+          "published_at_et": "2026-12-23 12:23:46 EST",
+          "added_at_kst": "2026-12-24 04:22:32 KST"
+        },
         {
           "text_kor": "비트코인의 양자컴퓨팅 보안 위협을 둘러싼 구글 검색 관심도는 직전 최고치의 약 6배, X 게시물 수는 평소의 58배 이상으로 늘었다. 미국 당국의 양자 내성 암호체계 전환 권고 이후 가상자산 업계 전반으로 관련 우려가 확산된 영향으로 분석됐다.",
           "text_eng": "Google search interest in bitcoin's quantum-computing security threat rose to about six times its previous peak, and related posts on X increased more than 58-fold. The surge followed U.S. agencies' recommendation to transition to post-quantum cryptography, which spread concern across the crypto industry.",
