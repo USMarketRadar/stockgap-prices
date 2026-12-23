@@ -1827,6 +1827,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "블룸버그에 따르면 미국 투자자들이 연말을 앞두고 손실이 난 기술주를 팔아 실현 자본이익을 줄이고 있으며, 엔비디아와 알파벳이 공제 가능 손실의 상당 부분을 차지했다. 웰스프론트는 11월 초부터 12월 21일까지 고객 계좌에서 약 1억8900만 달러의 손실을 확정했다.",
+          "text_eng": "Bloomberg reported that U.S. investors are selling losing tech stocks ahead of year-end to offset realized capital gains, with Nvidia and Alphabet accounting for a large share of deductible losses. Wealthfront realized about $189 million of investment losses in client accounts from early November through Dec. 21.",
+          "text_jpn": "ブルームバーグの報道によると、エヌビディアやアルファベットなどのハイテク株が高値から下落するなか、米国の投資家は年末を前に含み損のある株式を売却し、年内の実現益と相殺する「税務損失の確定」を進めている。",
+          "text_spa": "Según Bloomberg, los inversores estadounidenses están vendiendo acciones tecnológicas con pérdidas antes de fin de año para compensar ganancias de capital realizadas, y Nvidia y Alphabet concentran buena parte de las pérdidas deducibles. Wealthfront materializó unos 189 millones de dólares en pérdidas en cuentas de clientes entre principios de noviembre y el 21 de diciembre.",
+          "source": "토큰포스트",
+          "url": "https://www.tokenpost.kr/news/market/459605",
+          "source_jpn": "0x News",
+          "url_jpn": "https://0xzx.com/ja/flash/384433",
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-23 09:39:31 EST",
+          "added_at_kst": "2026-12-24 00:25:03 KST"
+        },
+        {
           "text_kor": "도널드 트럼프 미국 대통령이 대중 반도체 수출 통제 강화법이 시행되면 대규모 무역 전쟁을 촉발할 것이라며 부정적 입장을 밝혔다고 월스트리트저널이 보도했다. 트럼프 대통령은 블랙웰 칩과 향후 최첨단 칩은 보호해야 하지만 그 외 제품은 중국에 판매해야 한다고 말했다.",
           "text_eng": "President Donald Trump said a law tightening semiconductor export controls on China would likely trigger a large-scale trade war, The Wall Street Journal reported. He said the U.S. should protect Nvidia's Blackwell chips and future elite chips, while selling everything else to China.",
           "text_jpn": "トランプ米大統領は23日、ウォール・ストリート・ジャーナルに対し、米国が対中販売を制限すべきなのはエヌビディアのブラックウェルと将来の最先端チップのみで、それ以外は中国に販売すべきだと述べた。同氏は半導体輸出規制強化法案が大規模な貿易戦争、あるいはさらに悪い事態を引き起こす可能性が高いと付け加えた。",
@@ -1839,6 +1853,20 @@
           "url_spa": null,
           "published_at_et": "2026-12-23 05:25:07 EST",
           "added_at_kst": "2026-12-23 20:19:41 KST"
+        },
+        {
+          "text_kor": "뉴욕타임스 보도에 따르면 엔비디아는 스페이스X에 칩 등 제품 할인을 제공하고 일부 경우 부품 구매 순서를 앞당겨 줬다. 스페이스X는 내년에 약 2500억 달러어치의 엔비디아 칩을 구매할 것으로 예상되며, 이는 엔비디아 예상 매출 7000억 달러의 약 3분의 1에 해당한다.",
+          "text_eng": "The New York Times reported that Nvidia gave SpaceX discounts on chips and other products and in some cases let it move ahead in the queue for components. SpaceX is expected to buy about $250 billion of Nvidia chips next year, roughly a third of Nvidia's projected $700 billion in sales.",
+          "text_jpn": "「ニューヨーク・タイムズ」によると、SpaceXはエヌビディア最大の顧客となっており、2027年にエヌビディア製チップを約2500億ドル分調達する見通しだ。これはエヌビディアの予想売上高7000億ドルの3割を超える規模となる。",
+          "text_spa": "Según el New York Times, Nvidia otorgó a SpaceX mayores descuentos que a todos sus otros clientes combinados en los últimos trimestres. Se espera que SpaceX compre unos 250.000 millones de dólares en chips de Nvidia el próximo año, cerca de un tercio de las ventas proyectadas de Nvidia.",
+          "source": "PANews",
+          "url": "https://www.panewslab.com/ko/articles/01a2a264-f8ac-75df-9a24-61ffac856d75",
+          "source_jpn": "WEEX",
+          "url_jpn": "https://www.weex.com/ja/news/detail/spacex-plans-to-buy-250-billion-in-nvidia-chips-next-year-over-30-of-nvidias-projected-sales-fvvwd5t52gbfkn80wc47lb06",
+          "source_spa": "DailyAI",
+          "url_spa": "https://dailyai.com/es/2026/12/nvidia-spacex-rebates-250-billion-chips/",
+          "published_at_et": "2026-12-23 05:14:15 EST",
+          "added_at_kst": "2026-12-24 00:25:03 KST"
         },
         {
           "text_kor": "월스트리트저널은 미국 상무부가 지난해 수출통제법 위반 혐의를 받는 기업 수십 곳을 블랙리스트에 올리지 않았다고 22일(현지시간) 보도했다. 부처 간 협의체가 2025년 여름 추가를 제안한 곳 가운데 메가스피드 등은 나중에 등재됐지만, BGI그룹과 딥시크 등은 권고에도 추가되지 않았다.",
@@ -2163,6 +2191,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "뉴욕증시 3대 지수는 11월 PCE 결과를 소화하며 23일(현지시간) 상승 출발했다. 11월 근원 PCE는 전년 대비 3.4% 올라 직전월과 예상치(3.3%)를 모두 웃돌았고, 스페이스X는 엔비디아 반도체 2500억 달러어치 구매 예정이라는 뉴욕타임스 보도에 3.75% 올랐다.",
+          "text_eng": "The three major New York indexes opened higher on Dec. 23 as markets digested the November PCE report. Core PCE rose 3.4% from a year earlier, above both the prior month and the 3.3% forecast, and SpaceX gained 3.75% after the New York Times reported it plans to buy $250 billion of Nvidia chips.",
+          "text_jpn": "ニューヨーク株式市場の主要3指数は、11月のPCE物価統計を消化しながら23日（現地時間）に上昇して始まった。11月のコアPCEは前年比3.4%上昇し、前月と予想（3.3%）を上回った。",
+          "text_spa": "Wall Street inició la sesión del miércoles con la atención puesta en posibles nuevas subidas de tasas de la Fed, mientras las restricciones a las exportaciones de chips a China seguían presionando al sector tecnológico. La inflación PCE subyacente anual alcanzó el 3,4%, su mayor nivel desde finales de 2023 y por encima del 3,3% previsto.",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261224000300009",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": "Bloomberg Línea",
+          "url_spa": "https://www.bloomberglinea.com/mercados/wall-street-opera-mixto-mientras-inversionistas-evaluan-datos-de-inflacion-y-restricciones-a-chips/",
+          "published_at_et": "2026-12-23 10:01:34 EST",
+          "added_at_kst": "2026-12-24 00:25:03 KST"
+        },
+        {
           "text_kor": "23일(현지시간) 뉴욕증시 개장 전 주요 지수 선물이 11월 PCE 물가 발표를 앞두고 소폭 올랐다. 전날 급락했던 반도체주는 혼조세를 보였고, 중국의 희토류 수출 규제 검토 소식에 희토류 관련주는 급등했다.",
           "text_eng": "U.S. stock index futures edged higher before the open on Dec. 23 as investors awaited November PCE inflation data. Chip stocks that fell sharply a day earlier were mixed, while rare-earth shares jumped on reports that China is considering tighter rare-earth export controls.",
           "text_jpn": "12月23日、米国株の主要3指数先物は小幅高となり、市場は11月のPCE価格指数を注視した。プレマーケットではレアアース関連株が急騰し、エヌビディアは約0.5%上昇した一方、他の半導体銘柄には下落圧力が残った。",
@@ -2364,6 +2406,20 @@
       "close_time_et": "2026-12-22 16:00:01 EST",
       "currency": "USD",
       "news": [
+        {
+          "text_kor": "인텔 주가는 23일 미국 증시 장전 거래에서 1.8% 내린 55.84달러에 거래됐다. 미 의회를 통과한 반도체 수출통제 강화 법안은 트럼프 대통령의 서명을 기다리고 있으며, 로이터는 바이트댄스·알리바바·텐센트 등이 인텔 AI 칩 구매 약속에 참여했다고 보도했다.",
+          "text_eng": "Intel fell 1.8% to $55.84 in U.S. premarket trading on Dec. 23. The chip export-control bill passed by Congress still awaits President Trump's signature, and Reuters reported that ByteDance, Alibaba and Tencent were among companies that committed to buying Intel AI chips.",
+          "text_jpn": "インテル株は23日の米国市場の時間外取引で1.8%安の55.84ドルとなった。議会を通過した半導体輸出規制強化法案はトランプ大統領の署名を待っており、ロイターはバイトダンス、アリババ、テンセントなどがインテルのAIチップ購入の約束に加わったと報じた。",
+          "text_spa": "Las acciones de Intel bajaron un 1,8%, a 55,84 dólares, en las operaciones previas a la apertura del mercado estadounidense del 23 de diciembre. El proyecto de ley que endurece los controles a la exportación de chips, ya aprobado por el Congreso, sigue pendiente de la firma del presidente Trump.",
+          "source": "토큰포스트",
+          "url": "https://www.tokenpost.kr/news/market/459597",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-23 09:26:04 EST",
+          "added_at_kst": "2026-12-24 00:25:03 KST"
+        },
         {
           "text_kor": "인텔이 바이트댄스·알리바바·텐센트 등 중국 빅테크로부터 신형 AI 칩 '크레센트 아일랜드' 등 200만 개 이상 구매 약정을 받았다고 로이터가 보도했다. 확정 발주는 아니지만 거래 규모는 200억 달러를 웃돌 것으로 예상되며, 양산은 2027년 2분기 시작될 전망이다.",
           "text_eng": "Reuters reported that Intel secured commitments from Chinese tech giants including ByteDance, Alibaba and Tencent to buy more than 2 million of its AI chips such as Crescent Island. The orders are not yet firm, but the potential value is estimated at over $20 billion, with mass production expected to start in the second quarter of 2027.",
@@ -19090,6 +19146,34 @@
       "close_time_et": null,
       "currency": "USD",
       "news": [
+        {
+          "text_kor": "캐나다 ETF 운용사 CI글로벌애셋매니지먼트가 10,392 BTC를 단일 거래로 신규 월렛으로 옮겼다. 온체인렌즈에 따르면 약 4.86억 달러 규모이며, 기존에 추적되던 CI글로벌 지갑에는 비트코인이 남아 있지 않다.",
+          "text_eng": "Canadian ETF manager CI Global Asset Management moved 10,392 BTC to a new wallet in a single transaction. Onchain Lens said the transfer was worth about $486 million and left the previously tracked CI Global wallet with no bitcoin.",
+          "text_jpn": "Onchain Lensによると、CI Global Asset Managementは12月23日、保有する10,392 BTC全額を新しいウォレットに移転した。評価額は約4億8,685万ドル。",
+          "text_spa": "Según Onchain Lens, CI Global Asset Management transfirió sus 10.392 BTC a una nueva billetera el 23 de diciembre, por un valor aproximado de 486,85 millones de dólares.",
+          "source": "블록미디어",
+          "url": "https://www.blockmedia.co.kr/archives/1183053",
+          "source_jpn": "Gate News",
+          "url_jpn": "https://www.gate.com/ja/news/detail/ci-global-asset-management-transfers-all-10392-btc-to-new-wallet-on-26453905",
+          "source_spa": "Gate News",
+          "url_spa": "https://www.gate.com/es/news/detail/ci-global-asset-management-transfers-all-10392-btc-to-new-wallet-on-26453905",
+          "published_at_et": "2026-12-23 10:18:52 EST",
+          "added_at_kst": "2026-12-24 00:25:03 KST"
+        },
+        {
+          "text_kor": "미국 11월 PCE 물가가 전년 대비 3.8% 올라 예상치 3.7%를 웃돈 뒤 뉴욕증시 3대 지수는 장 초반 혼조세를 보였고, 비트코인은 4만6327달러에 거래됐다. CME 페드워치는 내년 1월 연준의 기준금리 25bp 인상 확률을 85.0%로 반영했다.",
+          "text_eng": "After November U.S. PCE inflation rose 3.8% from a year earlier, above the 3.7% forecast, the three major New York indexes were mixed early in the session and bitcoin traded at $46,327. CME FedWatch priced an 85.0% chance of a 25 bp Fed rate hike in January.",
+          "text_jpn": "米11月PCE物価が前年比3.8%上昇し予想の3.7%を上回った後、ニューヨーク株式市場の主要3指数は取引序盤にまちまちとなり、ビットコインは4万6327ドルで取引された。CMEのフェッドウォッチは来年1月の25bp利上げ確率を85.0%と織り込んだ。",
+          "text_spa": "Tras conocerse que la inflación PCE de noviembre subió un 3,8% interanual, por encima del 3,7% previsto, los tres principales índices de Nueva York mostraban un tono mixto al inicio de la sesión y el bitcoin cotizaba en 46.327 dólares. CME FedWatch reflejaba un 85,0% de probabilidad de una subida de 25 pb en enero.",
+          "source": "블록미디어",
+          "url": "https://www.blockmedia.co.kr/archives/1183046",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-23 09:57:27 EST",
+          "added_at_kst": "2026-12-24 00:25:03 KST"
+        },
         {
           "text_kor": "미국 비트코인 현물 ETF에서 자금 이탈이 이어지는 가운데 헤지펀드 등 레버리지 펀드가 CME 비트코인 선물 숏 포지션을 3주 남짓한 기간에 64.2% 늘렸다. 과거 2년간 이런 흐름이 나타난 8차례 중 7차례는 이후 일주일간 비트코인 가격이 하락했다.",
           "text_eng": "As money continued to leave U.S. spot bitcoin ETFs, leveraged funds including hedge funds raised their CME bitcoin futures short positions by 64.2% in a little over three weeks. In seven of the eight similar episodes over the past two years, bitcoin fell over the following week.",
