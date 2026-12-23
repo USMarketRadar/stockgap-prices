@@ -1869,6 +1869,20 @@
           "added_at_kst": "2026-12-23 18:19:30 KST"
         },
         {
+          "text_kor": "중동 내 미군 기지를 공격한 이란산 드론에서 엔비디아의 AI 칩 '젯슨 오린'과 '젯슨 토르'가 발견됐다고 뉴욕타임스가 22일(현지시간) 보도했다. 미 국방부 관계자들은 이 칩들이 말레이시아 등 동남아시아와 중국을 거쳐 올해 이란으로 밀반입된 것으로 파악했다고 밝혔다.",
+          "text_eng": "The New York Times reported that Nvidia AI chips, Jetson Orin and Jetson Thor, were found in Iranian drones used to attack U.S. military bases in the Middle East. U.S. defense officials said the chips appeared to have been smuggled into Iran this year through Southeast Asia, including Malaysia, and China.",
+          "text_jpn": "米紙ニューヨーク・タイムズは22日、エヌビディア製半導体がイランのドローンに搭載され、中東の米軍への攻撃に利用されていたと報じた。米国は1995年にイランへの販売を禁止したが、東南アジアや中国などを経由して密輸されたとみられる。",
+          "text_spa": "Estados Unidos encontró chips de Nvidia dentro de drones iraníes usados en ataques, según The New York Times. Las autoridades detectaron que muchos de esos semiconductores llegan a Teherán a través de China y países del sureste de Asia.",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261223031300009",
+          "source_jpn": "日本経済新聞",
+          "url_jpn": "https://www.nikkei.com/article/DGXZQOCB233FN0T21C26A2000000/",
+          "source_spa": "El Periódico Mediterráneo",
+          "url_spa": "https://www.elperiodicomediterraneo.com/internacional/2026/12/23/estados-unidos-encuentra-chips-nvidia-drones-guerra-iran-contrabando-137774246.html",
+          "published_at_et": "2026-12-22 19:13:00 EST",
+          "added_at_kst": "2026-12-23 22:26:14 KST"
+        },
+        {
           "text_kor": "월가 투자 전문가 제프 킬버그는 사법 리스크와 반도체 수출규제 강화에도 엔비디아 주가 급락이 매력적인 매수 기회라고 평가했다. 10월 6일 최고치 239.24달러 대비 약 43% 하락했고, 2028회계연도 예상 EPS 기준 PER은 8배를 소폭 웃도는 수준이라고 설명했다.",
           "text_eng": "Wall Street investor Jeff Kilburg said Nvidia's sharp decline offers an attractive buying opportunity despite legal risks and tighter chip export controls. He noted the stock is down about 43% from its Oct. 6 high of $239.24 and trades at just over 8 times fiscal 2028 expected EPS.",
           "text_jpn": "米ウォール街の投資家ジェフ・キルバーグ氏は、司法リスクや半導体輸出規制の強化にもかかわらず、エヌビディア株の急落は魅力的な買いの好機だと評価した。10月6日の最高値239.24ドルから約43%下落し、2028年度予想EPS基準のPERは8倍をわずかに上回る水準だと説明した。",
@@ -2030,6 +2044,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "수입된 중국산 테슬라에도 감독형 완전자율주행(FSD)을 허용할지를 놓고 국회 토론회에서 찬반 의견이 맞붙었다. 테슬라 차주는 내년 1분기까지 결론을 요구했고, 자동차업계는 테슬라만 예외로 인정하면 형평성 문제가 생긴다고 우려했다.",
+          "text_eng": "A National Assembly debate in South Korea split over whether imported China-built Teslas should be allowed to use supervised Full Self-Driving. Tesla owners urged a decision by the first quarter of next year, while the auto industry warned that an exception only for Tesla would raise fairness issues.",
+          "text_jpn": "韓国国会の討論会で、輸入された中国製テスラにも監督型の完全自動運転（FSD）を認めるかをめぐり賛否が対立した。テスラの所有者は来年第1四半期までに結論を出すよう求め、自動車業界はテスラだけを例外扱いすれば公平性の問題が生じると懸念した。",
+          "text_spa": "En un debate de la Asamblea Nacional de Corea del Sur hubo posturas encontradas sobre si los Tesla fabricados en China e importados deberían poder usar la conducción autónoma supervisada (FSD). Los propietarios pidieron una decisión antes del primer trimestre del próximo año, mientras la industria automotriz advirtió que una excepción solo para Tesla plantearía problemas de equidad.",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612232024035",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-23 06:24:00 EST",
+          "added_at_kst": "2026-12-23 22:26:14 KST"
+        },
+        {
           "text_kor": "지난해 미국에서 오토파일럿을 켠 테슬라 모델3를 운전하다 트럭과 충돌해 숨진 운전자의 유족이 최근 테슬라를 상대로 소송을 제기했다. 유족은 카메라가 충돌 11.2초 전에 트럭을 감지하고도 제동하거나 경고하지 않았다고 주장했다.",
           "text_eng": "The family of a driver who died last year in the U.S. when his Tesla Model 3, with Autopilot engaged, collided with a truck has recently sued Tesla. The family alleges the cameras detected the truck 11.2 seconds before impact but the car neither braked nor warned the driver.",
           "text_jpn": "米イリノイ州の医師サイード・イマム氏（44）が2025年5月、オートパイロットを作動させたテスラのモデル3で走行中、進路に割り込んだ大型トレーラーの下に潜り込み死亡した事故で、遺族が21日、ウィル郡巡回裁判所に過失致死訴訟を提起した。訴状は、車載カメラが衝突の11・2秒前にトレーラーを検知し横断を予測しながら、警告も制動も行わなかったと主張する。",
@@ -2134,6 +2162,20 @@
       "close_time_et": "2026-12-22 16:00:00 EST",
       "currency": "USD",
       "news": [
+        {
+          "text_kor": "23일(현지시간) 뉴욕증시 개장 전 주요 지수 선물이 11월 PCE 물가 발표를 앞두고 소폭 올랐다. 전날 급락했던 반도체주는 혼조세를 보였고, 중국의 희토류 수출 규제 검토 소식에 희토류 관련주는 급등했다.",
+          "text_eng": "U.S. stock index futures edged higher before the open on Dec. 23 as investors awaited November PCE inflation data. Chip stocks that fell sharply a day earlier were mixed, while rare-earth shares jumped on reports that China is considering tighter rare-earth export controls.",
+          "text_jpn": "12月23日、米国株の主要3指数先物は小幅高となり、市場は11月のPCE価格指数を注視した。プレマーケットではレアアース関連株が急騰し、エヌビディアは約0.5%上昇した一方、他の半導体銘柄には下落圧力が残った。",
+          "text_spa": "Wall Street anticipa compras moderadas este miércoles, a la espera del índice de inflación PCE, y con el foco en Nvidia y otros fabricantes de chips tras las restricciones a la exportación de semiconductores.",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261223001340",
+          "source_jpn": "TechFlow",
+          "url_jpn": "https://www.techflowpost.com/ja-JP/newsletter/150983/us-premarket-20261223-futures-rare-earth-pce-gdp",
+          "source_spa": "Bolsamania",
+          "url_spa": "https://www.bolsamania.com/noticias/mercados/wall-street-miercoles-23-diciembre-pce-foco-fabricantes-chips--24499521.html",
+          "published_at_et": "2026-12-23 08:10:00 EST",
+          "added_at_kst": "2026-12-23 22:26:14 KST"
+        },
         {
           "text_kor": "미 콘퍼런스보드는 12월 소비자신뢰지수가 92.2로 전월(102.4)보다 10.2포인트 급락했다고 22일(현지시간) 발표했다. 중간선거 이후 뛰어올랐던 소비심리가 증시 하락과 연준 금리 인상, 고용 둔화 우려로 한 달 만에 꺾였다.",
           "text_eng": "The Conference Board said on Dec. 22 (local time) that its U.S. consumer confidence index fell 10.2 points to 92.2 in December from 102.4 in November. The post-midterm improvement in sentiment reversed within a month amid stock-market losses, Fed rate hikes and worries about slowing hiring.",
@@ -19048,6 +19090,20 @@
       "close_time_et": null,
       "currency": "USD",
       "news": [
+        {
+          "text_kor": "미국 비트코인 현물 ETF에서 자금 이탈이 이어지는 가운데 헤지펀드 등 레버리지 펀드가 CME 비트코인 선물 숏 포지션을 3주 남짓한 기간에 64.2% 늘렸다. 과거 2년간 이런 흐름이 나타난 8차례 중 7차례는 이후 일주일간 비트코인 가격이 하락했다.",
+          "text_eng": "As money continued to leave U.S. spot bitcoin ETFs, leveraged funds including hedge funds raised their CME bitcoin futures short positions by 64.2% in a little over three weeks. In seven of the eight similar episodes over the past two years, bitcoin fell over the following week.",
+          "text_jpn": "米国のビットコイン現物ETFから資金流出が続くなか、ヘッジファンドなどレバレッジファンドはCMEのビットコイン先物のショートを3週間余りで64.2%増やした。過去2年間で同様の動きが見られた8回のうち7回は、その後1週間でビットコイン価格が下落した。",
+          "text_spa": "Mientras continuaba la salida de dinero de los ETF de bitcoin al contado en Estados Unidos, los fondos apalancados, incluidos los hedge funds, aumentaron un 64,2% sus posiciones cortas en futuros de bitcoin del CME en poco más de tres semanas. En siete de los ocho episodios similares de los últimos dos años, el precio del bitcoin bajó durante la semana siguiente.",
+          "source": "블록미디어",
+          "url": "https://www.blockmedia.co.kr/archives/1182768",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-23 06:33:00 EST",
+          "added_at_kst": "2026-12-23 22:26:14 KST"
+        },
         {
           "text_kor": "모건스탠리가 양자컴퓨터의 발전이 비트코인 투자 논리를 무효화하지는 않는다고 밝혔다. 비트코인의 양자컴퓨터 위협은 기술 자체보다 업그레이드를 실행하는 거버넌스 문제에 가깝고, 중앙에서 보안 업그레이드를 명령할 권한이 없어 다른 블록체인보다 대응이 늦어질 수 있다고 설명했다.",
           "text_eng": "Morgan Stanley said advances in quantum computing do not invalidate the investment case for bitcoin. It said bitcoin's quantum threat is closer to a governance problem of executing upgrades than a technology problem, and that bitcoin may respond more slowly than other blockchains because no central authority can order a security upgrade.",
