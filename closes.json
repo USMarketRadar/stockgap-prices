@@ -15163,7 +15163,22 @@
       "close": 37.76,
       "close_time_et": "2026-12-22 16:00:00 EST",
       "currency": "USD",
-      "news": []
+      "news": [
+        {
+          "text_kor": "미국 의회의 대중 AI 반도체 수출통제 강화 법안 통과와 엔비디아 신용등급 강등이 겹치면서 22일(현지시간) 필라델피아 반도체지수가 4.57% 급락했다.",
+          "text_eng": "Chip stocks fell on Dec. 22 after Congress passed bills tightening AI-chip export controls on China, and the Philadelphia Semiconductor Index closed down 4.57%, also pressured by S&P's downgrade of Nvidia.",
+          "text_jpn": "米国議会が先端半導体の輸出規制を強める法案を可決し、22日の米国市場で半導体株が売られ、フィラデルフィア半導体株指数は前日比5%安となった。中国の報復警戒とエヌビディアの格下げも投資家心理を冷やした。",
+          "text_spa": "Las restricciones a las exportaciones de chips de inteligencia artificial a China y la rebaja de la calificación crediticia de Nvidia frenaron la recuperación de Wall Street. El S&P 500 cayó un 0,42% y el Nasdaq retrocedió un 1,08%.",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261223006851072",
+          "source_jpn": "日本経済新聞",
+          "url_jpn": "https://www.nikkei.com/article/DGXZQOGN22CT80S6A221C2000000/",
+          "source_spa": "Bloomberg Línea",
+          "url_spa": "https://www.bloomberglinea.com/mercados/sp-500-cae-arrastrado-por-nvidia-ante-nuevos-controles-a-las-exportaciones-de-chips-a-china/",
+          "published_at_et": "2026-12-22 18:17:00 EST",
+          "added_at_kst": "2026-12-23 12:24:56 KST"
+        }
+      ]
     },
     "DFTX": {
       "close": 33.85,
@@ -19006,6 +19021,20 @@
           "added_at_kst": "2026-12-23 06:18:07 KST"
         },
         {
+          "text_kor": "비트코인 옵션 92억4000만달러어치가 성탄절인 25일 데리빗에서 만기를 맞는다. 23일 오전 집계에서 이는 데리빗 비트코인 옵션 미결제약정의 41.3%였다.",
+          "text_eng": "About $9.24 billion of bitcoin options are set to expire on Deribit on Christmas Day, Dec. 25. As of the morning of Dec. 23 KST, that was 41.3% of Deribit bitcoin options open interest.",
+          "text_jpn": "クリスマス前後に約100億ドル相当のビットコイン派生商品が満期を迎える。CMEの12月先物と月次オプションは24日、Deribitのビットコインオプションは25日08:00 UTCに決済される。",
+          "text_spa": "Las opciones sobre bitcoin que vencen en Deribit el viernes 25 de diciembre suman alrededor de 10.000 millones de dólares en valor nocional, cerca del 44% del interés abierto de opciones de bitcoin en Deribit.",
+          "source": "토큰포스트",
+          "url": "https://www.tokenpost.kr/news/cryptocurrency/459019",
+          "source_jpn": "Crypto News",
+          "url_jpn": "https://cryptodailywire.com/ja/markets-ja/cme-deribit-bitcoin-christmas-expiry-16-hours-ja/",
+          "source_spa": "The Benchmark",
+          "url_spa": "https://portal.thebenchmark.es/economicas/mercados-financieros/bitcoin-vencimiento-opciones-navidad-deribit-volatilidad",
+          "published_at_et": "2026-12-22 15:31:00 EST",
+          "added_at_kst": "2026-12-23 12:24:57 KST"
+        },
+        {
           "text_kor": "비트코인은 12월 5일 급락 이후 2주 넘게 4만1000~5만1000달러 구간에서 횡보했다. 글래스노드는 22일 보고서에서 연휴 기간 거래량이 적은 박스권 장세를 예상하면서도 단기 흐름은 약세로 평가했다.",
           "text_eng": "Bitcoin has traded sideways between $41,000 and $51,000 for more than two weeks since its Dec. 5 plunge. In a Dec. 22 report, Glassnode said it expects a low-volume range through the holidays but assessed the short-term trend as weak.",
           "text_jpn": "グラスノードは「ホリデー・レンジ」リポートで、ビットコインが年末まで4万1000〜5万1000ドルのレンジでボックス圏相場を続けると予想した。現物取引量の減少やマックスペインの6万1000ドル下回りを背景に、下落基調はなお維持されていると分析した。",
@@ -19018,6 +19047,20 @@
           "url_spa": "https://research.glassnode.com/spanish/the-week-onchain-week-51-2026-spanish/",
           "published_at_et": "2026-12-22 14:00:00 EST",
           "added_at_kst": "2026-12-23 04:17:56 KST"
+        },
+        {
+          "text_kor": "피터 시프는 스트래티지에 비트코인 일부를 팔아 부채와 우선주를 갚고, 소프트웨어 사업을 분리하거나 매각해 비트코인 ETF 형태로 바꾸라고 촉구했다.",
+          "text_eng": "Peter Schiff urged Strategy to sell part of its bitcoin to repay debt and preferred shares, and to spin off or sell its software business and convert the company into a bitcoin ETF.",
+          "text_jpn": "ピーター・シフ氏は、ストラテジーのビットコイン中心の財務戦略は失敗したとして、破産を避けるには保有ビットコインの一部を売却すべきだと述べた。売却代金で優先株と転換社債を償還し、会社を事実上のビットコインETFに転換すべきだと主張した。",
+          "text_spa": "Peter Schiff afirmó que Strategy debería vender parte de sus tenencias de bitcoin para evitar la quiebra, usar los ingresos para reembolsar acciones preferentes y saldar deuda convertible, y transformar la empresa en un ETF de bitcoin.",
+          "source": "토큰포스트",
+          "url": "https://www.tokenpost.kr/news/cryptocurrency/458916",
+          "source_jpn": "Bloomingbit",
+          "url_jpn": "https://jp.bloomingbit.io/feed/news/127121",
+          "source_spa": "Crypto Economy",
+          "url_spa": "https://crypto-economy.com/es/peter-schiff-insta-a-michael-saylor-a-vender-bitcoin-para-evitar-la-bancarrota/",
+          "published_at_et": "2026-12-22 12:18:00 EST",
+          "added_at_kst": "2026-12-23 12:24:57 KST"
         },
         {
           "text_kor": "비트코인의 네 번째 반감기 974일째 종가는 4만6404달러로, 반감기 당일 종가 6만4979달러보다 28.6% 낮았다. 같은 시점의 종가가 반감기 당일 종가를 밑돈 것은 네 차례 주기 가운데 처음이다.",
