@@ -18979,6 +18979,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "미국 비트코인 현물 ETF에서 전날 7742만달러(약 1035억원)가 순유출되며 2거래일 연속 자금이 빠져나갔다. 비트와이즈 BITB에서 4501만달러가 유출돼 8월 28일 이후 최대 순유출을 기록했고, 블랙록 IBIT와 모건스탠리 MSBT에는 각각 순유입이 있었다.",
+          "text_eng": "U.S. spot bitcoin ETFs saw $77.42 million (about 103.5 billion won) of net outflows the previous day, the second straight trading day of withdrawals. Bitwise's BITB lost $45.01 million, its largest net outflow since Aug. 28, while BlackRock's IBIT and Morgan Stanley's MSBT recorded net inflows.",
+          "text_jpn": "米国のビットコイン現物ETFで前日、合計7742万ドルの純流出となり、2取引日連続の流出となった。ビットワイズのBITBから4501万ドルが流出し、8月28日以来最大の純流出を記録した。",
+          "text_spa": "Los ETF spot de Bitcoin de EE. UU. registraron salidas netas de 77,3 millones de dólares, mientras el ETF de Ethereum registró salidas de 32,5 millones. IBIT anotó entradas netas de 8,3 millones, y BITB registró salidas de 45 millones de dólares.",
+          "source": "블루밍비트",
+          "url": "https://bloomingbit.io/feed/news/127182",
+          "source_jpn": "ブルーミングビット",
+          "url_jpn": "https://jp.bloomingbit.io/feed/news/127182",
+          "source_spa": "Gate News",
+          "url_spa": "https://www.gate.com/es/news/detail/bitcoin-spot-etf-sees-773m-outflows-ethereum-etf-sees-325m-outflows-26443237",
+          "published_at_et": "2026-12-23 00:11:56 EST",
+          "added_at_kst": "2026-12-23 14:20:33 KST"
+        },
+        {
           "text_kor": "비트코인이 화요일 최대 10% 급반등하며 한때 5만 달러에 근접한 뒤 4만8,250달러 부근에서 거래됐다. 24시간 동안 암호화폐 시장에서 6억1,200만 달러가 넘는 청산이 발생했고, 이 가운데 약 69%가 숏 포지션이었다.",
           "text_eng": "Bitcoin rebounded as much as 10% on Tuesday, briefly approaching $50,000 before trading near $48,250. More than $612 million in crypto positions were liquidated over 24 hours, about 69% of them short positions.",
           "text_jpn": "ビットコインは火曜日に最大10％急反発し、一時5万ドルに迫った後、4万8250ドル付近で推移した。24時間の暗号資産清算は6億1200万ドルを超え、その約69％がショートポジションだった。",
@@ -18991,6 +19005,20 @@
           "url_spa": "https://es.beincrypto.com/repunte-bitcoin-recuperacion-corta-50000/",
           "published_at_et": "2026-12-22 18:55:00 EST",
           "added_at_kst": "2026-12-23 10:17:57 KST"
+        },
+        {
+          "text_kor": "세계 최대 비트코인 비축 기업 스트래티지가 6830만달러를 투입해 비트코인 1500개를 개당 평균 4만5551달러에 추가 매수했다. 이번 매수로 보유량은 총 85만5000BTC가 됐고, 매입 규모는 앞선 2주간 각각 500BTC를 샀던 것보다 세 배 늘었다.",
+          "text_eng": "Strategy, the largest corporate bitcoin holder, spent $68.3 million to buy another 1,500 bitcoin at an average of $45,551 each. The purchase lifted its holdings to 855,000 BTC and was three times the 500 BTC it bought in each of the prior two weeks.",
+          "text_jpn": "Strategyは12月14日から20日にかけて1,500BTCを約6,830万ドルで買い増し、平均取得価格は1BTCあたり4万5,551ドルだった。保有量は85万5,000BTCとなり、前週の500BTCから買い増し量を3倍に増やした。",
+          "text_spa": "Strategy compró 1.500 BTC entre el 14 y el 20 de diciembre a un precio medio de 45.551 dólares, según el formulario 8-K presentado ante la SEC el 21 de diciembre, y ya suma 855.000 bitcoins. La compra de esa semana triplicó la anterior, cuando sumó 500 bitcoins.",
+          "source": "블루밍비트",
+          "url": "https://bloomingbit.io/feed/news/127156",
+          "source_jpn": "CRYPTO TIMES",
+          "url_jpn": "https://crypto-times.jp/news-strategy-buys-1500-btc-strc-buyback-1222/",
+          "source_spa": "Territorio Blockchain",
+          "url_spa": "https://territorioblockchain.com/strategy-compra-1500-bitcoin-recompra-strc/",
+          "published_at_et": "2026-12-22 17:24:36 EST",
+          "added_at_kst": "2026-12-23 14:20:33 KST"
         },
         {
           "text_kor": "앤트로픽이 깃허브를 통해 디지털자산 지갑을 양자컴퓨팅 위협으로부터 보호하기 위한 암호학 연구 자료를 공개하면서 비트코인이 급등했다. 22일(현지시간) 뉴욕 오후 거래에서 비트코인은 장중 최대 5.7% 올라 4만7400달러선까지 올랐고, 지캐시도 장중 최대 19% 급등했다.",
