@@ -2072,6 +2072,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "독일에서 테슬라의 운전자 보조 기능 배포가 시작됐지만, 과거 이 기능을 일시불로 구매한 구형 HW3 차량 소유자들은 이번 업데이트 대상에서 빠져 여전히 기다리고 있다. 이용 대상은 4세대 주행 컴퓨터(HW4) 이상을 장착한 차량이다.",
+          "text_eng": "Tesla began rolling out its driver-assistance feature in Germany, but owners of older HW3 cars who previously bought the package outright are still waiting because they are excluded from the update. Only vehicles with HW4 or newer driving computers are eligible.",
+          "text_jpn": "ドイツでテスラの運転支援機能の配信が始まったが、過去にこの機能を一括購入した旧型HW3車両の所有者は今回のアップデート対象から外れ、依然として順番を待っている。利用できるのは第4世代の走行コンピューター（HW4）以上を搭載した車両だ。",
+          "text_spa": "Tesla comenzó a desplegar su función de asistencia a la conducción en Alemania, pero los propietarios de coches HW3 antiguos que la compraron antes con pago único siguen esperando, ya que quedan fuera de la actualización. Solo pueden usarla los vehículos con el ordenador de conducción HW4 o posterior.",
+          "source": "글로벌이코노믹",
+          "url": "https://www.g-enews.com/article/World/2026/12/202612231757188619a1f309431_1",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-23 12:00:00 EST",
+          "added_at_kst": "2026-12-24 02:17:36 KST"
+        },
+        {
           "text_kor": "수입된 중국산 테슬라에도 감독형 완전자율주행(FSD)을 허용할지를 놓고 국회 토론회에서 찬반 의견이 맞붙었다. 테슬라 차주는 내년 1분기까지 결론을 요구했고, 자동차업계는 테슬라만 예외로 인정하면 형평성 문제가 생긴다고 우려했다.",
           "text_eng": "A National Assembly debate in South Korea split over whether imported China-built Teslas should be allowed to use supervised Full Self-Driving. Tesla owners urged a decision by the first quarter of next year, while the auto industry warned that an exception only for Tesla would raise fairness issues.",
           "text_jpn": "韓国国会の討論会で、輸入された中国製テスラにも監督型の完全自動運転（FSD）を認めるかをめぐり賛否が対立した。テスラの所有者は来年第1四半期までに結論を出すよう求め、自動車業界はテスラだけを例外扱いすれば公平性の問題が生じると懸念した。",
@@ -2084,6 +2098,20 @@
           "url_spa": null,
           "published_at_et": "2026-12-23 06:24:00 EST",
           "added_at_kst": "2026-12-23 22:26:14 KST"
+        },
+        {
+          "text_kor": "테슬라가 독일 공작기계 업체 EMAG의 일부 자산을 인수하는 거래가 23일 독일 연방카르텔청의 승인을 받았다고 보도됐다. 인수 대상에는 정밀 가공·레이저 가공 설비와 관련 지식재산, 인력이 포함됐다.",
+          "text_eng": "Germany's Federal Cartel Office approved Tesla's acquisition of selected assets of German machine-tool maker EMAG on Dec. 23, according to reports. The assets include precision and laser machining equipment, as well as related intellectual property and staff.",
+          "text_jpn": "テスラがドイツの工作機械メーカーEMAGの一部資産を取得する取引が、23日にドイツ連邦カルテル庁の承認を受けたと報じられた。対象には精密加工・レーザー加工設備と関連する知的財産、人員が含まれる。",
+          "text_spa": "La Oficina Federal de Cárteles de Alemania aprobó el 23 de diciembre la adquisición por parte de Tesla de determinados activos del fabricante alemán de máquinas herramienta EMAG, según informaciones. Los activos incluyen equipos de mecanizado de precisión y láser, así como propiedad intelectual y personal relacionados.",
+          "source": "토큰포스트",
+          "url": "https://www.tokenpost.kr/news/policy/459429",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-23 04:13:28 EST",
+          "added_at_kst": "2026-12-24 02:17:36 KST"
         },
         {
           "text_kor": "지난해 미국에서 오토파일럿을 켠 테슬라 모델3를 운전하다 트럭과 충돌해 숨진 운전자의 유족이 최근 테슬라를 상대로 소송을 제기했다. 유족은 카메라가 충돌 11.2초 전에 트럭을 감지하고도 제동하거나 경고하지 않았다고 주장했다.",
@@ -3659,7 +3687,22 @@
       "close": 150.35,
       "close_time_et": "2026-12-22 16:00:01 EST",
       "currency": "USD",
-      "news": []
+      "news": [
+        {
+          "text_kor": "스페이스X 주가는 23일(현지시간) 오전 거래에서 6.1% 급등했다. 2027년 약 2500억 달러어치의 엔비디아 AI 칩을 구매할 것이라는 뉴욕타임스 보도에 더해, 댄 아이브스와 스티펠의 목표주가 상향, 스타십 두 단 완전 회수 성공이 상승을 이끌었다.",
+          "text_eng": "SpaceX shares jumped 6.1% in morning trading on Dec. 23 (local time). A New York Times report that it may buy about $250 billion of Nvidia AI chips in 2027, price-target increases by Dan Ives and Stifel, and Starship's first full recovery of both stages drove the gain.",
+          "text_jpn": "スペースXは22日、スターシップの機体とブースターを同一ミッションで回収し、軌道ロケットの完全回収に初めて成功した。株価は前日の下落から持ち直し、23日の取引開始前の時間外取引では約1.3%上昇した。",
+          "text_spa": "Las acciones de SpaceX subieron un 6,1% en la negociación de la mañana del 23 de diciembre (hora local). Impulsaron el alza un informe del New York Times según el cual podría comprar unos 250.000 millones de dólares en chips de IA de Nvidia en 2027, las subidas de precio objetivo de Dan Ives y Stifel, y la primera recuperación completa de ambas etapas de Starship.",
+          "source": "Investing.com 한국어",
+          "url": "https://kr.investing.com/news/stock-market-news/article-93CH-2218234",
+          "source_jpn": "財経新聞",
+          "url_jpn": "https://www.zaikei.co.jp/article/20261223/884067.html",
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-23 10:54:00 EST",
+          "added_at_kst": "2026-12-24 02:17:36 KST"
+        }
+      ]
     },
     "FDX": {
       "close": 305.6,
@@ -19147,6 +19190,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "비트코인의 양자컴퓨팅 보안 위협을 둘러싼 구글 검색 관심도는 직전 최고치의 약 6배, X 게시물 수는 평소의 58배 이상으로 늘었다. 미국 당국의 양자 내성 암호체계 전환 권고 이후 가상자산 업계 전반으로 관련 우려가 확산된 영향으로 분석됐다.",
+          "text_eng": "Google search interest in bitcoin's quantum-computing security threat rose to about six times its previous peak, and related posts on X increased more than 58-fold. The surge followed U.S. agencies' recommendation to transition to post-quantum cryptography, which spread concern across the crypto industry.",
+          "text_jpn": "ビットコインの量子コンピューティングによるセキュリティ脅威をめぐるGoogle検索の関心度は直前の最高値の約6倍、Xの投稿数は平常時の58倍以上に増えた。米当局による量子耐性暗号への移行勧告以降、暗号資産業界全体に懸念が広がった影響と分析された。",
+          "text_spa": "El interés en las búsquedas de Google sobre la amenaza de la computación cuántica para la seguridad de bitcoin subió a unas seis veces su máximo anterior, y las publicaciones relacionadas en X aumentaron más de 58 veces. El repunte siguió a la recomendación de agencias de EE. UU. de migrar a criptografía poscuántica, que extendió la preocupación en la industria cripto.",
+          "source": "블루밍비트",
+          "url": "https://bloomingbit.io/feed/news/127222",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-23 11:31:26 EST",
+          "added_at_kst": "2026-12-24 02:17:36 KST"
+        },
+        {
           "text_kor": "캐나다 ETF 운용사 CI글로벌애셋매니지먼트가 10,392 BTC를 단일 거래로 신규 월렛으로 옮겼다. 온체인렌즈에 따르면 약 4.86억 달러 규모이며, 기존에 추적되던 CI글로벌 지갑에는 비트코인이 남아 있지 않다.",
           "text_eng": "Canadian ETF manager CI Global Asset Management moved 10,392 BTC to a new wallet in a single transaction. Onchain Lens said the transfer was worth about $486 million and left the previously tracked CI Global wallet with no bitcoin.",
           "text_jpn": "Onchain Lensによると、CI Global Asset Managementは12月23日、保有する10,392 BTC全額を新しいウォレットに移転した。評価額は約4億8,685万ドル。",
@@ -19159,6 +19216,20 @@
           "url_spa": "https://www.gate.com/es/news/detail/ci-global-asset-management-transfers-all-10392-btc-to-new-wallet-on-26453905",
           "published_at_et": "2026-12-23 10:18:52 EST",
           "added_at_kst": "2026-12-24 00:25:03 KST"
+        },
+        {
+          "text_kor": "중국 정부가 비트코인을 비롯한 가상자산 채굴 금지 범위를 채굴기의 수입·생산·판매·수리와 채굴풀 구축·운영까지 확대하는 규제 초안을 공개했다. 국가발전개혁위원회는 내년 1월 21일까지 의견을 수렴한다.",
+          "text_eng": "China released a draft regulation that would expand its ban on crypto mining, including bitcoin, to cover the import, production, sale and repair of mining machines and the building and operation of mining pools. The National Development and Reform Commission is collecting public comments until Jan. 21, 2027.",
+          "text_jpn": "中国の国家発展改革委員会(NDRC)は、暗号資産マイニングの禁止を採掘機の製造・販売・修理やマイニングプールにも広げる草案を示し、パブリックコメントの募集を始めた。意見募集は2027年1月21日まで。",
+          "text_spa": "China estudia ampliar el alcance de sus restricciones a la minería de criptomonedas para incluir la fabricación de equipos especializados. Un borrador de la Comisión Nacional de Desarrollo y Reforma también contempla limitar la importación, venta, reparación y modificación de esas máquinas, además de la operación de pools, y recibe comentarios hasta el 21 de enero de 2027.",
+          "source": "블루밍비트",
+          "url": "https://bloomingbit.io/feed/news/127219",
+          "source_jpn": "Cryptonews 日本語",
+          "url_jpn": "https://cryptonews.com/jp/news/china-ndrc-draft-mining-ban-rigs-pools/",
+          "source_spa": "DiarioBitcoin",
+          "url_spa": "https://www.diariobitcoin.com/regulacion/china-propone-ampliar-la-prohibicion-de-mineria-de-bitcoin-a-los-fabricantes-de-equipos/",
+          "published_at_et": "2026-12-23 10:15:18 EST",
+          "added_at_kst": "2026-12-24 02:17:36 KST"
         },
         {
           "text_kor": "미국 11월 PCE 물가가 전년 대비 3.8% 올라 예상치 3.7%를 웃돈 뒤 뉴욕증시 3대 지수는 장 초반 혼조세를 보였고, 비트코인은 4만6327달러에 거래됐다. CME 페드워치는 내년 1월 연준의 기준금리 25bp 인상 확률을 85.0%로 반영했다.",
