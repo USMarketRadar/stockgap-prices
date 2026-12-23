@@ -1827,6 +1827,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "도널드 트럼프 미국 대통령이 대중 반도체 수출 통제 강화법이 시행되면 대규모 무역 전쟁을 촉발할 것이라며 부정적 입장을 밝혔다고 월스트리트저널이 보도했다. 트럼프 대통령은 블랙웰 칩과 향후 최첨단 칩은 보호해야 하지만 그 외 제품은 중국에 판매해야 한다고 말했다.",
+          "text_eng": "President Donald Trump said a law tightening semiconductor export controls on China would likely trigger a large-scale trade war, The Wall Street Journal reported. He said the U.S. should protect Nvidia's Blackwell chips and future elite chips, while selling everything else to China.",
+          "text_jpn": "トランプ米大統領は23日、ウォール・ストリート・ジャーナルに対し、米国が対中販売を制限すべきなのはエヌビディアのブラックウェルと将来の最先端チップのみで、それ以外は中国に販売すべきだと述べた。同氏は半導体輸出規制強化法案が大規模な貿易戦争、あるいはさらに悪い事態を引き起こす可能性が高いと付け加えた。",
+          "text_spa": "El presidente Donald Trump dijo que la ley que endurece los controles a la exportación de semiconductores hacia China probablemente desencadenaría una guerra comercial a gran escala, según The Wall Street Journal. Afirmó que Estados Unidos debe proteger los chips Blackwell de Nvidia y los chips de élite futuros, y vender todo lo demás a China.",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261223171400009",
+          "source_jpn": "ロイター",
+          "url_jpn": "https://www.reuters.com/jp/world/us/KOVAQEKWNFKNNLR5SHMSVZZSXM-2026-12-23/",
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-23 05:25:07 EST",
+          "added_at_kst": "2026-12-23 20:19:41 KST"
+        },
+        {
           "text_kor": "월스트리트저널은 미국 상무부가 지난해 수출통제법 위반 혐의를 받는 기업 수십 곳을 블랙리스트에 올리지 않았다고 22일(현지시간) 보도했다. 부처 간 협의체가 2025년 여름 추가를 제안한 곳 가운데 메가스피드 등은 나중에 등재됐지만, BGI그룹과 딥시크 등은 권고에도 추가되지 않았다.",
           "text_eng": "The Wall Street Journal reported on Dec. 22 (local time) that the U.S. Commerce Department did not add dozens of companies suspected of export-control violations last year to its blacklist. Among the 20 to 30 firms an interagency panel proposed adding in the summer of 2025, Megaspeed was later listed, while BGI Group and DeepSeek were recommended but not added.",
           "text_jpn": "米商務省は昨年、輸出管理法違反の疑いがある数十社をブラックリストに掲載せず、半導体の密輸に対する監視が強まる中でも措置を講じることを拒んでいたと、関係者が明らかにした。省庁間パネルは2025年夏に20～30社の追加を提案しており、メガスピードなどは後に追加された一方、BGIグループやDeepSeekなどは勧告されたものの追加されなかった。",
@@ -15648,6 +15662,20 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "중국이 미국의 첨단 AI 반도체 접근 차단 입법에 대한 보복으로 광범위한 희토류 수출 제한을 검토 중이라고 로이터통신이 소식통을 인용해 보도했다. 중국산 희토류를 포함한 외국산 반도체 제조 장비로 통제 범위를 넓힐지도 고려 중이라고 전해졌다.",
+          "text_eng": "China is considering broad rare-earth export restrictions in retaliation for U.S. legislation blocking its access to advanced AI chips, Reuters reported, citing sources. It is also weighing whether to extend controls to foreign chipmaking equipment that contains Chinese rare earths.",
+          "text_jpn": "ロイター通信は23日、米国でAI半導体の輸出規制を強化する法案が成立した場合、中国がレアアースの全面禁輸を含めた規制強化を検討していると関係者の話として伝えた。中国のレアアースを含む外国製の半導体製造装置にも規制を拡大することを検討しているという。",
+          "text_spa": "China sopesa restricciones amplias a la exportación de tierras raras, incluida una posible prohibición total, como represalia por la legislación estadounidense que limita su acceso a chips avanzados de inteligencia artificial y a equipos para fabricarlos, según personas familiarizadas con el asunto. Pekín también evalúa ampliar esos controles a equipos de fabricación de chips.",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261223171500083",
+          "source_jpn": "日本経済新聞",
+          "url_jpn": "https://www.nikkei.com/article/DGXZQOGM23A3Q0T21C26A2000000/",
+          "source_spa": "Yahoo Finanzas",
+          "url_spa": "https://es-us.finanzas.yahoo.com/noticias/china-baraja-restringir-tierras-raras-093830274.html",
+          "published_at_et": "2026-12-23 05:14:10 EST",
+          "added_at_kst": "2026-12-23 20:19:41 KST"
+        },
+        {
           "text_kor": "뉴욕증시는 22일(현지시간) 칩 수출통제법 하원 통과와 엔비디아 신용등급 강등이라는 이중 악재로 닷새 만에 하락 전환했고, 필라델피아 반도체지수는 5.68% 급락했다. 반도체 3배 레버리지 ETF SOXL은 16.7% 폭락한 36.87달러로 마감했다.",
           "text_eng": "U.S. stocks turned lower on Dec. 22 (local time) for the first time in five sessions, hit by House passage of the chip export-control bill and S&P's downgrade of Nvidia, and the Philadelphia Semiconductor Index sank 5.68%. The 3x leveraged semiconductor ETF SOXL plunged 16.7% to close at $36.87.",
           "text_jpn": "米国株は22日（現地時間）、下院での半導体輸出規制強化法案の可決とS&Pによるエヌビディアの信用格付け引き下げという二重の悪材料で5営業日ぶりに下落し、フィラデルフィア半導体株指数は5.68%急落した。半導体3倍レバレッジETFのSOXLは16.7%暴落し、36.87ドルで引けた。",
@@ -19020,6 +19048,34 @@
       "close_time_et": null,
       "currency": "USD",
       "news": [
+        {
+          "text_kor": "모건스탠리가 양자컴퓨터의 발전이 비트코인 투자 논리를 무효화하지는 않는다고 밝혔다. 비트코인의 양자컴퓨터 위협은 기술 자체보다 업그레이드를 실행하는 거버넌스 문제에 가깝고, 중앙에서 보안 업그레이드를 명령할 권한이 없어 다른 블록체인보다 대응이 늦어질 수 있다고 설명했다.",
+          "text_eng": "Morgan Stanley said advances in quantum computing do not invalidate the investment case for bitcoin. It said bitcoin's quantum threat is closer to a governance problem of executing upgrades than a technology problem, and that bitcoin may respond more slowly than other blockchains because no central authority can order a security upgrade.",
+          "text_jpn": "モルガン・スタンレーのフェリックス・ストラットマン氏は、ビットコインの量子コンピューターへの備えはイーサリアムやソラナよりやや遅れており、量子リスクは技術よりも、分散型ガバナンスで変更を実行する問題だと述べた。ビットコインにはアップグレードを命じる中央機関がないため、対応に時間がかかる可能性があるという。",
+          "text_spa": "Felix Stratmann, de Morgan Stanley, dijo que Bitcoin va algo por detrás de Ethereum y Solana en su preparación para la computación cuántica. Señaló que el riesgo cuántico de Bitcoin es más una cuestión de gobernanza que de tecnología, porque ninguna autoridad central puede ordenar una actualización.",
+          "source": "블록미디어",
+          "url": "https://www.blockmedia.co.kr/archives/1182958",
+          "source_jpn": "CoinMarketCap",
+          "url_jpn": "https://coinmarketcap.com/academy/ja/article/bitcoin-quantum-ethereum-solana-morgan-stanley",
+          "source_spa": "CoinMarketCap",
+          "url_spa": "https://coinmarketcap.com/academy/es/article/bitcoin-quantum-ethereum-solana-morgan-stanley",
+          "published_at_et": "2026-12-23 05:36:15 EST",
+          "added_at_kst": "2026-12-23 20:19:41 KST"
+        },
+        {
+          "text_kor": "비트코인 가격이 4만7000달러대로 밀리면서 주요 온체인 지표가 과거 약세장 저점에서 나타났던 수준에 도달했다. 비트코인은 지난 4일부터 실현가격을 밑돌고 있으며, 개인 투자자 중심의 레버리지 상승 베팅이 늘면서 추가 하락 위험도 남아 있다는 분석이 나왔다.",
+          "text_eng": "As bitcoin slipped into the $47,000 range, major on-chain indicators reached levels seen at past bear-market bottoms. Bitcoin has traded below its realized price since Dec. 4, and analysts said rising leveraged bullish bets by retail investors leave room for further declines.",
+          "text_jpn": "ビットコイン価格が4万7000ドル台に下落し、主要なオンチェーン指標が過去の弱気相場の底で見られた水準に達した。ビットコインは12月4日から実現価格を下回っており、個人投資家を中心にレバレッジを使った上昇への賭けが増えているため、さらなる下落リスクも残るとの分析が出た。",
+          "text_spa": "Mientras el bitcoin bajó al rango de 47.000 dólares, los principales indicadores on-chain llegaron a niveles vistos en fondos de mercados bajistas anteriores. El bitcoin cotiza por debajo de su precio realizado desde el 4 de diciembre, y los analistas advirtieron que el aumento de apuestas alcistas apalancadas de inversores minoristas deja riesgo de nuevas caídas.",
+          "source": "블록미디어",
+          "url": "https://www.blockmedia.co.kr/archives/1182799",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-23 05:35:30 EST",
+          "added_at_kst": "2026-12-23 20:19:41 KST"
+        },
         {
           "text_kor": "미국 비트코인 현물 ETF에서 전날 7742만달러(약 1035억원)가 순유출되며 2거래일 연속 자금이 빠져나갔다. 비트와이즈 BITB에서 4501만달러가 유출돼 8월 28일 이후 최대 순유출을 기록했고, 블랙록 IBIT와 모건스탠리 MSBT에는 각각 순유입이 있었다.",
           "text_eng": "U.S. spot bitcoin ETFs saw $77.42 million (about 103.5 billion won) of net outflows the previous day, the second straight trading day of withdrawals. Bitwise's BITB lost $45.01 million, its largest net outflow since Aug. 28, while BlackRock's IBIT and Morgan Stanley's MSBT recorded net inflows.",
