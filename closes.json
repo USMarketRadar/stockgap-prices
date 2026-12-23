@@ -1827,6 +1827,34 @@
       "currency": "USD",
       "news": [
         {
+          "text_kor": "월스트리트저널은 미국 상무부가 지난해 수출통제법 위반 혐의를 받는 기업 수십 곳을 블랙리스트에 올리지 않았다고 22일(현지시간) 보도했다. 부처 간 협의체가 2025년 여름 추가를 제안한 곳 가운데 메가스피드 등은 나중에 등재됐지만, BGI그룹과 딥시크 등은 권고에도 추가되지 않았다.",
+          "text_eng": "The Wall Street Journal reported on Dec. 22 (local time) that the U.S. Commerce Department did not add dozens of companies suspected of export-control violations last year to its blacklist. Among the 20 to 30 firms an interagency panel proposed adding in the summer of 2025, Megaspeed was later listed, while BGI Group and DeepSeek were recommended but not added.",
+          "text_jpn": "米商務省は昨年、輸出管理法違反の疑いがある数十社をブラックリストに掲載せず、半導体の密輸に対する監視が強まる中でも措置を講じることを拒んでいたと、関係者が明らかにした。省庁間パネルは2025年夏に20～30社の追加を提案しており、メガスピードなどは後に追加された一方、BGIグループやDeepSeekなどは勧告されたものの追加されなかった。",
+          "text_spa": "The Wall Street Journal informó el 22 de diciembre (hora local) que el Departamento de Comercio de EE.UU. no incluyó el año pasado en su lista negra a decenas de empresas sospechosas de violar los controles de exportación. De las 20 a 30 compañías que un panel interinstitucional propuso añadir en el verano de 2025, Megaspeed fue incluida más tarde, mientras que BGI Group y DeepSeek fueron recomendadas pero no añadidas.",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261223127300009",
+          "source_jpn": "ダイヤモンド・オンライン（WSJ）",
+          "url_jpn": "https://diamond.jp/articles/-/406759",
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-23 01:19:16 EST",
+          "added_at_kst": "2026-12-23 18:19:30 KST"
+        },
+        {
+          "text_kor": "디인포메이션은 22일(현지시간) 미국의 수출통제를 피해 엔비디아 AI 서버를 고장 난 전자폐기물로 위장해 중국에 빼돌리는 신종 밀수 수법이 중국 암시장 공급의 주된 통로가 됐다고 보도했다. 일부 밀수업자는 한국 데이터센터의 엔비디아 서버를 빼낸 뒤 화재로 칩이 소실된 것처럼 신고하겠다는 계획을 들었다고 주장했다.",
+          "text_eng": "The Information reported on Dec. 22 (local time) that disguising Nvidia AI servers as broken electronic waste has become a main channel for supplying China's black market while evading U.S. export controls. Some smugglers said they had heard of a plan to remove Nvidia servers from a data center in South Korea and then report the chips as destroyed in a fire.",
+          "text_jpn": "米IT専門メディアThe Informationは22日（現地時間）、米国の輸出規制を逃れるためエヌビディアのAIサーバーを故障した電子廃棄物に偽装して中国に密輸する新たな手口が、中国の闇市場への主な供給ルートになったと報じた。一部の密輸業者は、韓国のデータセンターからエヌビディア製サーバーを持ち出した後、火災でチップが焼失したように届け出る計画を聞いたと主張した。",
+          "text_spa": "The Information informó el 22 de diciembre (hora local) que disfrazar servidores de IA de Nvidia como residuos electrónicos averiados se ha convertido en una vía principal para abastecer el mercado negro chino, eludiendo los controles de exportación de EE.UU. Algunos contrabandistas afirmaron haber oído un plan para sacar servidores de Nvidia de un centro de datos en Corea del Sur y luego declarar los chips destruidos en un incendio.",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261223119600009",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-23 00:54:15 EST",
+          "added_at_kst": "2026-12-23 18:19:30 KST"
+        },
+        {
           "text_kor": "월가 투자 전문가 제프 킬버그는 사법 리스크와 반도체 수출규제 강화에도 엔비디아 주가 급락이 매력적인 매수 기회라고 평가했다. 10월 6일 최고치 239.24달러 대비 약 43% 하락했고, 2028회계연도 예상 EPS 기준 PER은 8배를 소폭 웃도는 수준이라고 설명했다.",
           "text_eng": "Wall Street investor Jeff Kilburg said Nvidia's sharp decline offers an attractive buying opportunity despite legal risks and tighter chip export controls. He noted the stock is down about 43% from its Oct. 6 high of $239.24 and trades at just over 8 times fiscal 2028 expected EPS.",
           "text_jpn": "米ウォール街の投資家ジェフ・キルバーグ氏は、司法リスクや半導体輸出規制の強化にもかかわらず、エヌビディア株の急落は魅力的な買いの好機だと評価した。10月6日の最高値239.24ドルから約43%下落し、2028年度予想EPS基準のPERは8倍をわずかに上回る水準だと説明した。",
@@ -1987,6 +2015,20 @@
       "close_time_et": "2026-12-22 16:00:00 EST",
       "currency": "USD",
       "news": [
+        {
+          "text_kor": "지난해 미국에서 오토파일럿을 켠 테슬라 모델3를 운전하다 트럭과 충돌해 숨진 운전자의 유족이 최근 테슬라를 상대로 소송을 제기했다. 유족은 카메라가 충돌 11.2초 전에 트럭을 감지하고도 제동하거나 경고하지 않았다고 주장했다.",
+          "text_eng": "The family of a driver who died last year in the U.S. when his Tesla Model 3, with Autopilot engaged, collided with a truck has recently sued Tesla. The family alleges the cameras detected the truck 11.2 seconds before impact but the car neither braked nor warned the driver.",
+          "text_jpn": "米イリノイ州の医師サイード・イマム氏（44）が2025年5月、オートパイロットを作動させたテスラのモデル3で走行中、進路に割り込んだ大型トレーラーの下に潜り込み死亡した事故で、遺族が21日、ウィル郡巡回裁判所に過失致死訴訟を提起した。訴状は、車載カメラが衝突の11・2秒前にトレーラーを検知し横断を予測しながら、警告も制動も行わなかったと主張する。",
+          "text_spa": "La demanda contra Tesla por la muerte del doctor Syed Imam sostiene que el Autopilot de su Model 3 detectó el camión que cruzaba la carretera 11,2 segundos antes del impacto, sin frenar ni avisar a su conductor. Su viuda presentó una demanda enmendada el lunes 21 de diciembre en el condado de Will, Illinois, por muerte por negligencia y fraude.",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261223115300009",
+          "source_jpn": "BigGo ファイナンス",
+          "url_jpn": "https://finance.biggo.jp/news/16dd0b32-7918-49c1-99a5-8edc48c923c0",
+          "source_spa": "Tecnología Geek",
+          "url_spa": "https://tecnologiageek.com/demanda-contra-tesla-autopilot/",
+          "published_at_et": "2026-12-23 00:39:51 EST",
+          "added_at_kst": "2026-12-23 18:19:30 KST"
+        },
         {
           "text_kor": "유럽자동차제조업협회(ACEA) 통계에 따르면 테슬라의 11월 EU 신차 등록은 2만9183대로 전년 동월보다 140.7% 급증했고, 영국·EFTA를 포함한 유럽 전체로는 3만8923대로 70.7% 늘었다. 다만 영국과 EFTA 국가에서는 약 8.7% 감소했고, 중국 비야디는 유럽 전체에서 테슬라보다 많은 4만2275대를 등록했다.",
           "text_eng": "ACEA data showed Tesla's November new-car registrations in the EU jumped 140.7% year over year to 29,183, and rose 70.7% to 38,923 across Europe including the UK and EFTA. Registrations in the UK and EFTA fell about 8.7%, and China's BYD registered 42,275 vehicles across Europe, more than Tesla.",
@@ -18991,6 +19033,34 @@
           "url_spa": "https://www.gate.com/es/news/detail/bitcoin-spot-etf-sees-773m-outflows-ethereum-etf-sees-325m-outflows-26443237",
           "published_at_et": "2026-12-23 00:11:56 EST",
           "added_at_kst": "2026-12-23 14:20:33 KST"
+        },
+        {
+          "text_kor": "탈중앙화 무기한 선물 거래소 하이퍼리퀴드의 주요 고래 6개 주소가 23일 4만8000달러와 5만달러 구간에 총 1918만달러 규모의 매도 주문을 걸어둔 것으로 나타났다. 4만8040~4만8143달러에는 롱 보유자 3명의 약 968만5000달러 익절 주문이 몰렸고, 5만달러 부근에도 익절·숏 전환용 매도 주문이 배치됐다.",
+          "text_eng": "Six major whale addresses on the decentralized perpetual futures exchange Hyperliquid placed a total of $19.18 million in sell orders around $48,000 and $50,000 on Dec. 23. About $9.685 million of take-profit orders from three long holders clustered at $48,040 to $48,143, and more sell orders for profit-taking or a shift to shorts sat near $50,000.",
+          "text_jpn": "分散型無期限先物取引所Hyperliquidの主要なクジラ6アドレスが23日、4万8000ドルと5万ドル付近に合計1918万ドル規模の売り注文を出していることが分かった。4万8040～4万8143ドルにはロング保有者3人による約968万5000ドルの利益確定注文が集まり、5万ドル付近にも利益確定やショート転換のための売り注文が置かれた。",
+          "text_spa": "Seis direcciones de grandes ballenas en el exchange descentralizado de futuros perpetuos Hyperliquid colocaron el 23 de diciembre órdenes de venta por un total de 19,18 millones de dólares en torno a los 48.000 y 50.000 dólares. Unos 9,685 millones de dólares en órdenes de toma de ganancias de tres tenedores de posiciones largas se concentraron entre 48.040 y 48.143 dólares, y cerca de 50.000 dólares había más órdenes de venta para tomar ganancias o pasar a cortos.",
+          "source": "블록미디어",
+          "url": "https://www.blockmedia.co.kr/archives/1182731",
+          "source_jpn": null,
+          "url_jpn": null,
+          "source_spa": null,
+          "url_spa": null,
+          "published_at_et": "2026-12-22 22:34:45 EST",
+          "added_at_kst": "2026-12-23 18:19:30 KST"
+        },
+        {
+          "text_kor": "비트고 보고서에 따르면 미국 비트코인 현물 ETF에서 기관투자자 보유 비중은 9월 말 기준 27.6%로 역대 최대치를 기록했다. 기관은 3분기에 약 4만9229 BTC를 순매수해 3분기 연속 순매도를 끊었고, 은행은 보유량이 72% 늘어 처음으로 헤지펀드를 제치고 2위에 올랐다.",
+          "text_eng": "Institutions held about 356,500 BTC in U.S. spot bitcoin ETFs as of Sept. 30, 2026, a record 27.6% share, according to a BitGo report cited by Crypto Briefing. Institutions added about 49,229 BTC net in the third quarter, ending three straight quarters of net selling, and banks' holdings rose 72% to overtake hedge funds for second place.",
+          "text_jpn": "BitGoが12月22日に発表した報告書によると、2026年9月30日時点で機関投資家が米国現物ビットコインETFを約35.65万BTC相当（約297.8億ドル）保有し、総保有量の27.6%を占めて過去最高となった。第3四半期には約4万9229BTC相当を純増して3四半期連続の純売り越しから転じ、銀行は保有量が前四半期比72%増えて初めてヘッジファンドを上回り2位に浮上した。",
+          "text_spa": "A 30 de septiembre de 2026, los inversores institucionales poseían aproximadamente 356.500 BTC en ETF de bitcoin al contado de EE. UU., el 27,6 % del total, un máximo histórico. En el tercer trimestre aumentaron sus posiciones netas en unos 49.229 BTC, poniendo fin a tres trimestres consecutivos de ventas netas, y los bancos elevaron sus tenencias un 72 %, superando por primera vez a los fondos de cobertura.",
+          "source": "블록미디어",
+          "url": "https://www.blockmedia.co.kr/archives/1182725",
+          "source_jpn": "PANews",
+          "url_jpn": "https://www.panewslab.com/ja/articles/01a2a0e9-4268-7021-a3cb-e149cc3884cd",
+          "source_spa": "WEEX",
+          "url_spa": "https://www.weex.com/es-ES/news/detail/institutions-holdings-of-us-spot-bitcoin-etfs-hit-a-record-high-with-banks-surpassing-hedge-funds-for-the-first-time-hc9dzx2lcyrnejmnhmd29lmv",
+          "published_at_et": "2026-12-22 22:31:27 EST",
+          "added_at_kst": "2026-12-23 18:19:30 KST"
         },
         {
           "text_kor": "지난해 초 비트코인 강세장 정점과 올해 약세장을 예견했던 분석가 렉트 캐피털은 2027년이 새로운 강세장에 앞서 비트코인이 바닥을 다지는 해가 될 것이라고 전망했다. 직전 약세장이 시작된 4만6000달러 부근이 이번 하락장의 주요 지지선이 될지도 관심사다.",
