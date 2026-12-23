@@ -1,0 +1,35 @@
+name: Update US regular closes
+
+on:
+  schedule:
+    - cron: "30 21 * * 1-5"
+    - cron: "30 22 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-closes
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - name: Fetch latest completed U.S. regular closes
+        run: python3 scripts/update_closes.py
+      - name: Commit closes.json when it changed
+        run: |
+          if git diff --quiet -- closes.json; then
+            echo "closes.json unchanged; nothing to commit."
+            exit 0
+          fi
+          close_date=$(python3 -c "import json; print(json.load(open('closes.json'))['close_date'])")
+          git config user.name "USMarketRadar"
+          git config user.email "tipradaradmin@gmail.com"
+          git add closes.json
+          git commit -m "Update US regular close ${close_date}"
+          git push
