@@ -6,6 +6,9 @@ from Yahoo Finance's chart endpoint, and rewrites closes.json only when a
 newer close date is available with sufficient coverage. Existing per-ticker
 news arrays are preserved.
 """
+import base64
+import hashlib
+import hmac
 import json
 import os
 import sys
@@ -16,6 +19,7 @@ import urllib.request
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CLOSES_PATH = os.path.join(ROOT, "closes.json")
@@ -99,6 +103,105 @@ def fetch_ticker(ticker, now_ts):
         return ticker, None, str(error)
 
 
+BITGET_BASE = "https://api.bitget.com"
+ET = ZoneInfo("America/New_York")
+
+
+def bitget_credentials():
+    key = os.environ.get("BITGET_API_KEY")
+    secret = os.environ.get("BITGET_SECRET_KEY")
+    passphrase = os.environ.get("BITGET_PASSPHRASE")
+    if key and secret and passphrase:
+        return key, secret, passphrase
+    return None
+
+
+def bitget_get(path, params, credentials):
+    key, secret, passphrase = credentials
+    query = urllib.parse.urlencode(params)
+    timestamp = str(int(time.time() * 1000))
+    prehash = timestamp + "GET" + path + "?" + query
+    sign = base64.b64encode(
+        hmac.new(secret.encode(), prehash.encode(), hashlib.sha256).digest()
+    ).decode()
+    request = urllib.request.Request(
+        BITGET_BASE + path + "?" + query,
+        headers={
+            "ACCESS-KEY": key,
+            "ACCESS-SIGN": sign,
+            "ACCESS-TIMESTAMP": timestamp,
+            "ACCESS-PASSPHRASE": passphrase,
+            "locale": "en-US",
+            "Accept": "application/json",
+        },
+    )
+    with urllib.request.urlopen(request, timeout=20) as response:
+        return json.loads(response.read().decode("utf-8"))
+
+
+def parse_candle_date(value):
+    if value is None:
+        return None
+    text = str(value)
+    if text.isdigit():
+        ts = int(text)
+        if ts > 10_000_000_000:
+            ts //= 1000
+        return datetime.fromtimestamp(ts, tz=ET).date()
+    try:
+        return datetime.fromisoformat(text.replace("Z", "+00:00")).astimezone(ET).date()
+    except ValueError:
+        return None
+
+
+def fetch_bitget_close(ticker, credentials):
+    """Latest completed regular-session daily close from Bitget Stock+."""
+    symbol = ticker.replace(".", ".") + ".US"
+    payload = bitget_get(
+        "/api/v3/stockplus/market/candlestick",
+        {
+            "symbol": symbol,
+            "period": "Day",
+            "count": 5,
+            "adjustType": "NoAdjust",
+            "tradeSessions": "Intraday",
+        },
+        credentials,
+    )
+    if payload.get("code") != "00000":
+        raise RuntimeError(f"Bitget {payload.get('code')}: {payload.get('msg')}")
+    now_et = datetime.now(ET)
+    best = None
+    for candle in payload.get("data") or []:
+        if not isinstance(candle, dict):
+            continue
+        date = parse_candle_date(candle.get("timestamp"))
+        close = candle.get("close")
+        if date is None or close in (None, ""):
+            continue
+        if date > now_et.date():
+            continue
+        if date == now_et.date() and (now_et.hour, now_et.minute) < (16, 5):
+            continue  # today's regular session not finished yet
+        tz_name = "EDT" if date and datetime(date.year, date.month, date.day, tzinfo=ET).utcoffset() == timedelta(hours=-4) else "EST"
+        candidate = (
+            date.isoformat(),
+            round(float(close), 4),
+            f"{date.isoformat()} 16:00:00 {tz_name}",
+            "USD",
+        )
+        if best is None or candidate[0] > best[0]:
+            best = candidate
+    return best
+
+
+def fetch_ticker_bitget(ticker, credentials):
+    try:
+        return ticker, fetch_bitget_close(ticker, credentials), None
+    except Exception as error:
+        return ticker, None, str(error)
+
+
 def main():
     with open(CLOSES_PATH, encoding="utf-8") as handle:
         existing = json.load(handle)
@@ -111,14 +214,28 @@ def main():
 
     results = {}
     failures = []
-    with ThreadPoolExecutor(max_workers=WORKERS) as pool:
-        futures = [pool.submit(fetch_ticker, t, now_ts) for t in tickers]
-        for future in as_completed(futures):
-            ticker, bar, error = future.result()
-            if bar:
-                results[ticker] = bar
-            else:
-                failures.append((ticker, error))
+    credentials = bitget_credentials()
+    remaining = tickers
+    if credentials:
+        remaining = []
+        with ThreadPoolExecutor(max_workers=5) as pool:
+            futures = [pool.submit(fetch_ticker_bitget, t, credentials) for t in tickers]
+            for future in as_completed(futures):
+                ticker, bar, error = future.result()
+                if bar:
+                    results[ticker] = bar
+                else:
+                    remaining.append(ticker)
+        print(f"bitget_stockplus fetched={len(results)}/{len(tickers)}")
+    if remaining:
+        with ThreadPoolExecutor(max_workers=WORKERS) as pool:
+            futures = [pool.submit(fetch_ticker, t, now_ts) for t in remaining]
+            for future in as_completed(futures):
+                ticker, bar, error = future.result()
+                if bar:
+                    results.setdefault(ticker, bar)
+                else:
+                    failures.append((ticker, error))
 
     if not results:
         print(f"No closes fetched; {len(failures)} failures", file=sys.stderr)
@@ -165,7 +282,7 @@ def main():
 
     payload = {
         "close_date": target_date,
-        "source": "yahoo_finance_chart.daily_close",
+        "source": "bitget_stockplus.daily_close" if credentials else "yahoo_finance_chart.daily_close",
         "fetched_at_kst": datetime.now(KST).isoformat(),
         "quotes": quotes,
     }
