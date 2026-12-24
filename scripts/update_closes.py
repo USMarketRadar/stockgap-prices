@@ -135,8 +135,12 @@ def bitget_get(path, params, credentials):
             "Accept": "application/json",
         },
     )
-    with urllib.request.urlopen(request, timeout=20) as response:
-        return json.loads(response.read().decode("utf-8"))
+    try:
+        with urllib.request.urlopen(request, timeout=20) as response:
+            return json.loads(response.read().decode("utf-8"))
+    except urllib.error.HTTPError as error:
+        body = error.read().decode("utf-8", "replace")[:300]
+        raise RuntimeError(f"HTTP {error.code}: {body}") from None
 
 
 def parse_candle_date(value):
