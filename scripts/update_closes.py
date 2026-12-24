@@ -218,6 +218,7 @@ def main():
     remaining = tickers
     if credentials:
         remaining = []
+        bitget_errors = []
         with ThreadPoolExecutor(max_workers=5) as pool:
             futures = [pool.submit(fetch_ticker_bitget, t, credentials) for t in tickers]
             for future in as_completed(futures):
@@ -226,7 +227,11 @@ def main():
                     results[ticker] = bar
                 else:
                     remaining.append(ticker)
+                    if error and len(bitget_errors) < 5:
+                        bitget_errors.append((ticker, error[:200]))
         print(f"bitget_stockplus fetched={len(results)}/{len(tickers)}")
+        if bitget_errors:
+            print(f"bitget sample errors: {bitget_errors}")
     if remaining:
         with ThreadPoolExecutor(max_workers=WORKERS) as pool:
             futures = [pool.submit(fetch_ticker, t, now_ts) for t in remaining]
