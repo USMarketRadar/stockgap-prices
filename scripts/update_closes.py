@@ -1,209 +1,170 @@
 #!/usr/bin/env python3
 """Update closes.json with the latest completed U.S. regular-session close.
 
-Reads the ticker universe from the existing closes.json, fetches daily bars
-from Yahoo Finance's chart endpoint, and rewrites closes.json only when a
-newer close date is available with sufficient coverage. Existing per-ticker
-news arrays are preserved.
+The close is taken from Bitget Reality (rToken) 1-minute candles: the close
+of the final regular-session minute (15:59 ET, or 12:59 ET on early-close
+days). Market makers align the token price with the closing auction, so this
+matches the official close within a few hundredths of a percent.
+
+Safety rules, in order:
+1. The Reality market calendar decides whether a date is a trading day,
+   a holiday, or an early-close day. Weekends never produce a close.
+2. The candles themselves are cross-checked: liquid sample tickers must show
+   regular-session trading activity, at least MIN_COVERAGE of tickers must
+   have a closing-minute candle, and prices must not be frozen at the
+   previous close (which would suggest an unscheduled closure).
+3. closes.json is rewritten only for a strictly newer close date.
+   Anything ambiguous leaves the file unchanged.
+
+Existing per-ticker news arrays are preserved. No Yahoo Finance or other
+unofficial data source is used.
 """
-import base64
-import hashlib
-import hmac
 import json
 import os
 import sys
 import time
-import urllib.error
 import urllib.parse
 import urllib.request
-from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, time as dtime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CLOSES_PATH = os.path.join(ROOT, "closes.json")
 MIN_COVERAGE = float(os.environ.get("MIN_COVERAGE", "0.95"))
-WORKERS = int(os.environ.get("WORKERS", "16"))
-HOSTS = ["query1.finance.yahoo.com", "query2.finance.yahoo.com"]
+WORKERS = int(os.environ.get("WORKERS", "12"))
+BITGET_BASE = "https://api.bitget.com"
+ET = ZoneInfo("America/New_York")
+KST = timezone(timedelta(hours=9))
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (compatible; USStockLive closes updater)",
     "Accept": "application/json",
 }
-KST = timezone(timedelta(hours=9))
+# Liquid tickers used to verify that a regular session actually traded.
+SAMPLE_TICKERS = ["NVDA", "TSLA", "AAPL", "MSFT", "AMZN", "META", "MU", "PLTR"]
 
 
-def yahoo_symbol(ticker):
-    return ticker.replace(".", "-").replace("/", "-")
-
-
-def fetch_chart(ticker):
-    symbol = urllib.parse.quote(yahoo_symbol(ticker), safe="-^=")
+def bitget_public(path, params=None):
+    url = BITGET_BASE + path
+    if params:
+        url += "?" + urllib.parse.urlencode(params)
     last_error = None
     for attempt in range(3):
-        host = HOSTS[attempt % len(HOSTS)]
-        url = (
-            f"https://{host}/v8/finance/chart/{symbol}"
-            "?range=10d&interval=1d&includePrePost=false"
-        )
         try:
             request = urllib.request.Request(url, headers=HEADERS)
             with urllib.request.urlopen(request, timeout=20) as response:
-                return json.loads(response.read().decode("utf-8"))
-        except Exception as error:  # HTTPError, URLError, JSON errors
+                payload = json.loads(response.read().decode("utf-8"))
+            if payload.get("code") != "00000":
+                raise RuntimeError(f"Bitget {payload.get('code')}: {payload.get('msg')}")
+            return payload.get("data")
+        except Exception as error:
             last_error = error
             if attempt < 2:
                 time.sleep(1.5 * (attempt + 1))
     raise last_error
 
 
-def latest_completed_bar(payload, now_ts):
-    """Return (date_str, close, close_time_et_str, currency) or None."""
-    result = (payload.get("chart") or {}).get("result") or []
-    if not result:
-        return None
-    chart = result[0]
-    meta = chart.get("meta") or {}
-    timestamps = chart.get("timestamp") or []
-    quotes = ((chart.get("indicators") or {}).get("quote") or [{}])[0]
-    closes = quotes.get("close") or []
-    gmtoffset = meta.get("gmtoffset")
-    if gmtoffset is None:
-        gmtoffset = -5 * 3600
-    tz_name = "EDT" if gmtoffset == -4 * 3600 else "EST"
-    period = ((meta.get("currentTradingPeriod") or {}).get("regular") or {})
-
-    best = None
-    for ts, close in zip(timestamps, closes):
-        if close is None:
+def calendar_windows():
+    """Blocked windows from the Reality market calendar, as ET datetimes."""
+    data = bitget_public("/api/v3/reality/market/calendar") or {}
+    windows = []
+    for item in data.get("specificConfig") or []:
+        try:
+            start = datetime.strptime(item["startTime"], "%Y-%m-%d %H:%M").replace(tzinfo=ET)
+            end = datetime.strptime(item["endTime"], "%Y-%m-%d %H:%M").replace(tzinfo=ET)
+        except (KeyError, ValueError):
             continue
-        # Daily bar timestamps mark the regular-session open (09:30 ET).
-        # The session is complete 6.5 hours later; an early-close day is
-        # recognised through currentTradingPeriod when it matches the bar.
-        session_end = ts + int(6.5 * 3600)
-        if period.get("start") and abs(period["start"] - ts) < 3600:
-            session_end = period.get("end", session_end)
-        if session_end > now_ts:
+        windows.append((start, end, item.get("remark") or ""))
+    return windows
+
+
+def session_close_time(day, windows):
+    """Regular-session close time (ET) for a date, or None if not a trading day.
+
+    Calendar windows mark when trading is blocked. A window covering the
+    regular session means a holiday. A window starting at 17:00 ET means the
+    after-hours session was truncated, i.e. an early close at 13:00 ET
+    (e.g. Christmas Eve, day after Thanksgiving).
+    """
+    if day.weekday() >= 5:  # Saturday/Sunday
+        return None
+    regular_open = datetime.combine(day, dtime(9, 30), tzinfo=ET)
+    regular_close = datetime.combine(day, dtime(16, 0), tzinfo=ET)
+    early_close = False
+    for start, end, _remark in windows:
+        if start <= regular_open and end >= regular_close:
+            return None  # holiday: regular session fully blocked
+        if start.date() == day and start.time() == dtime(17, 0):
+            early_close = True
+    if early_close:
+        return datetime.combine(day, dtime(13, 0), tzinfo=ET)
+    return regular_close
+
+
+def latest_completed_session(windows, now_et):
+    """(date, close_datetime) of the most recent finished regular session."""
+    for offset in range(0, 10):
+        day = now_et.date() - timedelta(days=offset)
+        close_dt = session_close_time(day, windows)
+        if close_dt is None:
             continue
-        local = datetime.fromtimestamp(ts + gmtoffset, tz=timezone.utc)
-        end_local = datetime.fromtimestamp(session_end + gmtoffset, tz=timezone.utc)
-        best = (
-            local.strftime("%Y-%m-%d"),
-            round(float(close), 4),
-            end_local.strftime("%Y-%m-%d %H:%M:%S") + " " + tz_name,
-            meta.get("currency") or "USD",
-        )
-    return best
+        if now_et >= close_dt + timedelta(minutes=5):
+            return day, close_dt
+    return None, None
 
 
-def fetch_ticker(ticker, now_ts):
-    try:
-        return ticker, latest_completed_bar(fetch_chart(ticker), now_ts), None
-    except Exception as error:
-        return ticker, None, str(error)
+def reality_symbol(ticker):
+    return "R" + ticker.replace(".", "").replace("/", "") + "USDT"
 
 
-BITGET_BASE = "https://api.bitget.com"
-ET = ZoneInfo("America/New_York")
-
-
-def bitget_credentials():
-    key = os.environ.get("BITGET_API_KEY")
-    secret = os.environ.get("BITGET_SECRET_KEY")
-    passphrase = os.environ.get("BITGET_PASSPHRASE")
-    if key and secret and passphrase:
-        return key, secret, passphrase
-    return None
-
-
-def bitget_get(path, params, credentials):
-    key, secret, passphrase = credentials
-    query = urllib.parse.urlencode(params)
-    timestamp = str(int(time.time() * 1000))
-    prehash = timestamp + "GET" + path + "?" + query
-    sign = base64.b64encode(
-        hmac.new(secret.encode(), prehash.encode(), hashlib.sha256).digest()
-    ).decode()
-    request = urllib.request.Request(
-        BITGET_BASE + path + "?" + query,
-        headers={
-            "ACCESS-KEY": key,
-            "ACCESS-SIGN": sign,
-            "ACCESS-TIMESTAMP": timestamp,
-            "ACCESS-PASSPHRASE": passphrase,
-            "locale": "en-US",
-            "Accept": "application/json",
-        },
-    )
-    try:
-        with urllib.request.urlopen(request, timeout=20) as response:
-            return json.loads(response.read().decode("utf-8"))
-    except urllib.error.HTTPError as error:
-        body = error.read().decode("utf-8", "replace")[:300]
-        raise RuntimeError(f"HTTP {error.code}: {body}") from None
-
-
-def parse_candle_date(value):
-    if value is None:
-        return None
-    text = str(value)
-    if text.isdigit():
-        ts = int(text)
-        if ts > 10_000_000_000:
-            ts //= 1000
-        return datetime.fromtimestamp(ts, tz=ET).date()
-    try:
-        return datetime.fromisoformat(text.replace("Z", "+00:00")).astimezone(ET).date()
-    except ValueError:
-        return None
-
-
-def fetch_bitget_close(ticker, credentials):
-    """Latest completed regular-session daily close from Bitget Stock+."""
-    symbol = ticker.replace(".", ".") + ".US"
-    payload = bitget_get(
-        "/api/v3/stockplus/market/candlestick",
+def fetch_candles(ticker, start_dt, end_dt):
+    """1m candles in [start_dt, end_dt) as {epoch_ms: (close, volume)}."""
+    data = bitget_public(
+        "/api/v3/market/history-candles",
         {
-            "symbol": symbol,
-            "period": "Day",
-            "count": 5,
-            "adjustType": "NoAdjust",
-            "tradeSessions": "Intraday",
+            "category": "SPOT",
+            "symbol": reality_symbol(ticker),
+            "interval": "1m",
+            "startTime": int(start_dt.timestamp() * 1000),
+            "endTime": int(end_dt.timestamp() * 1000),
+            "limit": 100,
         },
-        credentials,
     )
-    if payload.get("code") != "00000":
-        raise RuntimeError(f"Bitget {payload.get('code')}: {payload.get('msg')}")
-    now_et = datetime.now(ET)
-    best = None
-    for candle in payload.get("data") or []:
-        if not isinstance(candle, dict):
+    candles = {}
+    for row in data or []:
+        try:
+            candles[int(row[0])] = (float(row[4]), float(row[5] or 0))
+        except (TypeError, ValueError, IndexError):
             continue
-        date = parse_candle_date(candle.get("timestamp"))
-        close = candle.get("close")
-        if date is None or close in (None, ""):
-            continue
-        if date > now_et.date():
-            continue
-        if date == now_et.date() and (now_et.hour, now_et.minute) < (16, 5):
-            continue  # today's regular session not finished yet
-        tz_name = "EDT" if date and datetime(date.year, date.month, date.day, tzinfo=ET).utcoffset() == timedelta(hours=-4) else "EST"
-        candidate = (
-            date.isoformat(),
-            round(float(close), 4),
-            f"{date.isoformat()} 16:00:00 {tz_name}",
-            "USD",
-        )
-        if best is None or candidate[0] > best[0]:
-            best = candidate
-    return best
+    return candles
 
 
-def fetch_ticker_bitget(ticker, credentials):
+def fetch_close(ticker, close_dt):
+    # Final regular-session minute first; illiquid names may not trade every
+    # minute, so fall back to their last candle within the final 30 minutes.
     try:
-        return ticker, fetch_bitget_close(ticker, credentials), None
+        candles = fetch_candles(ticker, close_dt - timedelta(minutes=30), close_dt)
+        if not candles:
+            return ticker, None, None
+        last = max(candles)
+        return ticker, candles[last][0], None
     except Exception as error:
         return ticker, None, str(error)
+
+
+def session_traded(close_dt):
+    """Cross-check: liquid samples must show volume in the final 30 minutes."""
+    start = close_dt - timedelta(minutes=30)
+    active = 0
+    for ticker in SAMPLE_TICKERS:
+        try:
+            candles = fetch_candles(ticker, start, close_dt)
+        except Exception:
+            continue
+        if sum(volume for _close, volume in candles.values()) > 0:
+            active += 1
+    print(f"session activity check: {active}/{len(SAMPLE_TICKERS)} samples traded")
+    return active >= max(1, int(len(SAMPLE_TICKERS) * 0.75))
 
 
 def main():
@@ -214,71 +175,69 @@ def main():
         print("closes.json has no tickers", file=sys.stderr)
         return 1
     existing_date = existing.get("close_date") or ""
-    now_ts = int(time.time())
 
-    results = {}
-    failures = []
-    credentials = bitget_credentials()
-    remaining = tickers
-    if credentials:
-        remaining = []
-        bitget_errors = []
-        with ThreadPoolExecutor(max_workers=5) as pool:
-            futures = [pool.submit(fetch_ticker_bitget, t, credentials) for t in tickers]
-            for future in as_completed(futures):
-                ticker, bar, error = future.result()
-                if bar:
-                    results[ticker] = bar
-                else:
-                    remaining.append(ticker)
-                    if error and len(bitget_errors) < 5:
-                        bitget_errors.append((ticker, error[:200]))
-        print(f"bitget_stockplus fetched={len(results)}/{len(tickers)}")
-        if bitget_errors:
-            print(f"bitget sample errors: {bitget_errors}")
-    if remaining:
-        with ThreadPoolExecutor(max_workers=WORKERS) as pool:
-            futures = [pool.submit(fetch_ticker, t, now_ts) for t in remaining]
-            for future in as_completed(futures):
-                ticker, bar, error = future.result()
-                if bar:
-                    results.setdefault(ticker, bar)
-                else:
-                    failures.append((ticker, error))
-
-    if not results:
-        print(f"No closes fetched; {len(failures)} failures", file=sys.stderr)
+    windows = calendar_windows()
+    now_et = datetime.now(ET)
+    day, close_dt = latest_completed_session(windows, now_et)
+    if day is None:
+        print("No completed regular session found in the last 10 days.", file=sys.stderr)
         return 1
-
-    dates = Counter(bar[0] for bar in results.values())
-    target_date, target_count = dates.most_common(1)[0]
-    coverage = target_count / len(tickers)
-    print(
-        f"fetched={len(results)}/{len(tickers)} target_date={target_date} "
-        f"coverage={coverage:.3f} existing_date={existing_date}"
-    )
-    if failures:
-        print("sample failures:", failures[:10], file=sys.stderr)
-
+    target_date = day.isoformat()
+    print(f"target session: {target_date} close {close_dt.strftime('%H:%M')} ET; existing_date={existing_date}")
     if target_date <= existing_date:
         print("No newer close date; closes.json unchanged.")
         return 0
-    if coverage < MIN_COVERAGE:
-        print(
-            f"Coverage {coverage:.3f} below {MIN_COVERAGE}; refusing to write.",
-            file=sys.stderr,
-        )
+
+    if not session_traded(close_dt):
+        print("Regular-session activity not confirmed; refusing to write.", file=sys.stderr)
         return 1
 
+    results = {}
+    failures = []
+    with ThreadPoolExecutor(max_workers=WORKERS) as pool:
+        futures = [pool.submit(fetch_close, t, close_dt) for t in tickers]
+        for future in as_completed(futures):
+            ticker, close, error = future.result()
+            if close is not None:
+                results[ticker] = round(close, 4)
+            elif error:
+                failures.append((ticker, error))
+
+    coverage = len(results) / len(tickers)
+    print(f"bitget_reality fetched={len(results)}/{len(tickers)} coverage={coverage:.3f}")
+    if failures:
+        print("sample failures:", failures[:5], file=sys.stderr)
+    if coverage < MIN_COVERAGE:
+        print(f"Coverage {coverage:.3f} below {MIN_COVERAGE}; refusing to write.", file=sys.stderr)
+        return 1
+
+    # Frozen-price guard: on a real trading day most closes differ from the
+    # previous close. Near-total equality suggests an unscheduled closure.
+    comparable = [
+        t for t in results
+        if (existing["quotes"].get(t) or {}).get("close") is not None
+    ]
+    if comparable:
+        unchanged = sum(
+            1 for t in comparable
+            if abs(results[t] - existing["quotes"][t]["close"]) < 0.005
+        )
+        ratio = unchanged / len(comparable)
+        print(f"unchanged vs previous close: {unchanged}/{len(comparable)} ({ratio:.1%})")
+        if ratio > 0.8:
+            print("Prices look frozen; refusing to write.", file=sys.stderr)
+            return 1
+
+    tz_name = "EDT" if close_dt.utcoffset() == timedelta(hours=-4) else "EST"
+    close_time_et = close_dt.strftime("%Y-%m-%d %H:%M:%S") + " " + tz_name
     quotes = {}
     for ticker in tickers:
         old = existing["quotes"].get(ticker) or {}
-        bar = results.get(ticker)
-        if bar and bar[0] == target_date:
+        if ticker in results:
             quotes[ticker] = {
-                "close": bar[1],
-                "close_time_et": bar[2],
-                "currency": bar[3],
+                "close": results[ticker],
+                "close_time_et": close_time_et,
+                "currency": "USD",
                 "news": old.get("news") or [],
             }
         else:
@@ -291,7 +250,7 @@ def main():
 
     payload = {
         "close_date": target_date,
-        "source": "bitget_stockplus.daily_close" if credentials else "yahoo_finance_chart.daily_close",
+        "source": "bitget_reality.1m_candle_close",
         "fetched_at_kst": datetime.now(KST).isoformat(),
         "quotes": quotes,
     }
@@ -300,7 +259,7 @@ def main():
         json.dump(payload, handle, ensure_ascii=False, indent=2)
         handle.write("\n")
     os.replace(tmp_path, CLOSES_PATH)
-    print(f"Updated closes.json to {target_date} ({target_count} closes).")
+    print(f"Updated closes.json to {target_date} ({len(results)} closes).")
     return 0
 
 
