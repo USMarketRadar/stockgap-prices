@@ -20,6 +20,10 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - name: Fetch latest completed U.S. regular closes
+        env:
+          BITGET_API_KEY: ${{ secrets.BITGET_API_KEY }}
+          BITGET_SECRET_KEY: ${{ secrets.BITGET_SECRET_KEY }}
+          BITGET_PASSPHRASE: ${{ secrets.BITGET_PASSPHRASE }}
         run: python3 scripts/update_closes.py
       - name: Commit closes.json when it changed
         run: |
