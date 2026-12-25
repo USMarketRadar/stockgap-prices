@@ -3,21 +3,17 @@
   "currency": "USD",
   "metric": "buy_sell_settlement",
   "period": "day",
-  "asOf": "2026-12-22",
-  "tradeDate": "2026-12-21",
+  "asOf": "2026-12-23",
+  "tradeDate": "2026-12-22",
   "source": "KSD SEIBro / 고래픽 (Grpick)",
-  "sourceUrl": "https://grpick.com/whales/korean-retail?date=2026-12-21",
+  "sourceUrl": "https://grpick.com/whales/korean-retail?date=2026-12-22",
   "rows": [
-    {
-      "ticker": "ANT",
-      "amount": null
-    },
     {
       "ticker": "SOXL",
       "amount": null
     },
     {
-      "ticker": "MU",
+      "ticker": "ANT",
       "amount": null
     },
     {
@@ -29,7 +25,11 @@
       "amount": null
     },
     {
-      "ticker": "IONQ",
+      "ticker": "GOOGL",
+      "amount": null
+    },
+    {
+      "ticker": "MU",
       "amount": null
     },
     {
@@ -37,7 +37,7 @@
       "amount": null
     },
     {
-      "ticker": "TQQQ",
+      "ticker": "CBRS",
       "amount": null
     },
     {
@@ -45,7 +45,7 @@
       "amount": null
     },
     {
-      "ticker": "GOOGL",
+      "ticker": "SPCX",
       "amount": null
     }
   ]
