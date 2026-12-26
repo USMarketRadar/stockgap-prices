@@ -3,33 +3,13 @@
   "currency": "USD",
   "metric": "buy_sell_settlement",
   "period": "day",
-  "asOf": "2026-12-23",
-  "tradeDate": "2026-12-22",
+  "asOf": "2026-12-24",
+  "tradeDate": "2026-12-23",
   "source": "KSD SEIBro / 고래픽 (Grpick)",
-  "sourceUrl": "https://grpick.com/whales/korean-retail?date=2026-12-22",
+  "sourceUrl": "https://grpick.com/whales/korean-retail?date=2026-12-23",
   "rows": [
     {
       "ticker": "SOXL",
-      "amount": null
-    },
-    {
-      "ticker": "ANT",
-      "amount": null
-    },
-    {
-      "ticker": "NVDA",
-      "amount": null
-    },
-    {
-      "ticker": "TSLA",
-      "amount": null
-    },
-    {
-      "ticker": "GOOGL",
-      "amount": null
-    },
-    {
-      "ticker": "MU",
       "amount": null
     },
     {
@@ -37,15 +17,35 @@
       "amount": null
     },
     {
-      "ticker": "CBRS",
+      "ticker": "NVDA",
       "amount": null
     },
     {
-      "ticker": "PLTR",
+      "ticker": "ANT",
       "amount": null
     },
     {
-      "ticker": "SPCX",
+      "ticker": "MU",
+      "amount": null
+    },
+    {
+      "ticker": "BBUS",
+      "amount": null
+    },
+    {
+      "ticker": "GOOGL",
+      "amount": null
+    },
+    {
+      "ticker": "TSLA",
+      "amount": null
+    },
+    {
+      "ticker": "QQQ",
+      "amount": null
+    },
+    {
+      "ticker": "QBTS",
       "amount": null
     }
   ]
